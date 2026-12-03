@@ -15,6 +15,10 @@ export function validateCareers(data) {
     ids.add(c.id);
     for(const k of ['name','region','role','stack','status','eligibility','military','deadline','note'])if(typeof c[k]!=='string')fail(k);
     if(!c.name||!isDate(c.checked)||c.checked>data.lastResearchDate||!careerStatuses.includes(c.status)||typeof c.candidate!=='boolean')fail('company conditions');
+    if(c.deadlineSort!==undefined){
+      const s=c.deadlineSort;
+      if(!s||typeof s.source!=='string'||!Array.isArray(s.dates)||!s.dates.length||!s.dates.every(isDate)||new Set(s.dates).size!==s.dates.length)fail('deadline sort dates');
+    }
     if(!Array.isArray(c.links)||c.links.some(x=>typeof x.label!=='string'||!safeLink(x.url)))fail('company links');
   }
   const events=new Set();
@@ -43,14 +47,88 @@ export const regionGroups = {
   '부산권': ['부산', '김해', '양산', '창원', '울산'],
   '대구권': ['대구', '경산', '영천', '칠곡', '구미', '청도'],
 };
-export function selectCompanies(data,{view='all',query='',status='',region='',stack='',sort='priority',saved=new Set()}={}) {
+export const careerToday=(now=Date.now())=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Seoul'}).format(now);
+const fullDate=String.raw`\b\d{4}[-./]\d{1,2}[-./]\d{1,2}(?!\d)`;
+const shortDate=String.raw`(?:\d{4}[-./])?\d{1,2}[-./]\d{1,2}(?!\d)`;
+const time=String.raw`(?:\s+\d{1,2}:\d{2})?`;
+const dateValue=(year,month,day)=>{
+  const value=[year,month,day].map((part,i)=>String(Number(part)).padStart(i===0?4:2,'0')).join('-');
+  return isDate(value)?value:null;
+};
+function parseAbsoluteDate(text){
+  const parts=text.split(/[-./]/);
+  return parts.length===3?dateValue(...parts):null;
+}
+function rangeEnd(start,end){
+  const parts=end.split(/[-./]/);
+  if(parts.length===3){
+    const date=parseAbsoluteDate(end);
+    return date&&date>=start?date:null;
+  }
+  const [year]=start.split('-');
+  const sameYear=dateValue(year,...parts);
+  if(!sameYear)return null;
+  return sameYear<start?dateValue(Number(year)+1,...parts):sameYear;
+}
+// Older research records store narrative deadline descriptions rather than
+// machine-readable dates. Read only explicit application dates and ranges.
+// Never treat a publication/check date or a designation/entry date as a deadline.
+export function parseCareerDeadlines(value){
+  const text=value.replace(/(\d{4})\s*년\s*(\d{1,2})\s*월\s*(\d{1,2})\s*일/g,'$1-$2-$3');
+  const dates=new Set();
+  const add=date=>{if(date)dates.add(date);};
+  const range=new RegExp(`(${fullDate})${time}(?:\\s*(?:등록|게시|접수\\s*시작|시작))?\\s*[~∼～〜]\\s*(${shortDate})`,'g');
+  const prefixed=new RegExp(`(?:마감(?:일|기한)?|접수\\s*종료일)\\s*(?:은|는|이|가|:)?\\s*(${fullDate})`,'g');
+  const suffixed=new RegExp(`(${fullDate})${time}\\s*(?:마감|(?:지원|접수)\\s*(?:마감|종료\\s*예정)|까지\\s*(?:지원|접수)|(?:로|까지)\\s*(?:연장|변경|단축))`,'g');
+  // An exact date (optionally with a time) immediately following a posting
+  // number is a common abbreviated deadline notation in the older records.
+  const posting=new RegExp(`\\b\\d{5,10}\\s*(?:은|는|:)\\s*(${fullDate})${time}(?=\\s*(?:,|$))`,'g');
+  for(let clause of text.split(/(?:[。;\n]|\.(?:\s+|$)|\s+\/\s+)/)){
+    clause=clause.trim();
+    const changed=clause.split(/이었으나|였으나|이었지만|였지만|에서|→/);
+    if(changed.length>1&&/(?:연장|변경|단축)/.test(changed.at(-1)))clause=changed.at(-1).trim();
+    if(/^(?:기존|이전|과거|구\s)/.test(clause))continue;
+    if(/(?:이전|과거)\s*(?:확인|기록|경로|마감)|기한\s*경과|연장\s*미확인|마감(?:된|되었습니다|되었|됐|\s*표시|\s*기록|\s*유지|으로\s*확인)|종료\s*(?:문구|확인|기록|됨|되었)|조기\s*(?:마감|종료)(?!\s*가능)|미검증|최종\s*(?:지정|선정)|입사(?:일|\s*예정)/.test(clause))continue;
+    for(const match of clause.matchAll(range)){
+      const start=parseAbsoluteDate(match[1]);
+      if(start)add(rangeEnd(start,match[2]));
+    }
+    for(const pattern of [prefixed,suffixed,posting]){
+      for(const match of clause.matchAll(pattern))add(parseAbsoluteDate(match[1]));
+    }
+  }
+  return [...dates].sort();
+}
+export function nextCareerDeadline(company,today=careerToday()) {
+  if(company.status==='재공고 감시')return null;
+  // Prefer precise normalized dates when provided, but fall back to the
+  // current public description for legacy records or unmatched metadata.
+  const s=company.deadlineSort;
+  const dates=s?.source===company.deadline&&Array.isArray(s.dates)?s.dates:parseCareerDeadlines(company.deadline);
+  return dates.filter(d=>isDate(d)&&d>=today).sort()[0]??null;
+}
+export function selectCompanies(data,{view='all',query='',status='',region='',stack='',sort='priority',saved=new Set(),today=careerToday()}={}) {
   const q=query.trim().toLocaleLowerCase();
-  return data.companies.filter(c=>
+  const companies=data.companies.filter(c=>
     (view!=='candidates'||c.candidate)&&(view!=='saved'||saved.has(c.id))&&
     (!status||c.status===status)&&(!region||(regionGroups[region]||[region]).some(city=>c.region.includes(city)))&&
     (!stack||(stack==='java'?/java|spring|kotlin/i.test(c.stack):stack==='node'?/node|nest|typescript|express/i.test(c.stack):/C\+\+|C#|C\/C|게임|보안|OS|Python|QA|SE\b/i.test(c.stack+' '+c.role)))&&
     (!q||[c.name,c.region,c.role,c.stack,c.eligibility,c.military,c.note].join(' ').toLocaleLowerCase().includes(q))
-  ).sort((a,b)=>sort==='name'?a.name.localeCompare(b.name,'ko'):sort==='checked'?b.checked.localeCompare(a.checked)||a.name.localeCompare(b.name,'ko'):careerStatuses.indexOf(a.status)-careerStatuses.indexOf(b.status)||b.checked.localeCompare(a.checked)||a.name.localeCompare(b.name,'ko'));
+  );
+  const byName=(a,b)=>a.name.localeCompare(b.name,'ko');
+  const byChecked=(a,b)=>b.checked.localeCompare(a.checked)||byName(a,b);
+  const byPriority=(a,b)=>careerStatuses.indexOf(a.status)-careerStatuses.indexOf(b.status)||byChecked(a,b);
+  if(sort==='deadline'){
+    // Compare upcoming dates only; do not guess from publication dates,
+    // old platform deadlines, or unverified search results in the text.
+    const dates=new Map(companies.map(c=>[c.id,nextCareerDeadline(c,today)]));
+    return companies.sort((a,b)=>{
+      const x=dates.get(a.id),y=dates.get(b.id);
+      if(x&&y)return x.localeCompare(y)||byPriority(a,b);
+      return x?-1:y?1:byPriority(a,b);
+    });
+  }
+  return companies.sort(sort==='name'?byName:sort==='checked'?byChecked:byPriority);
 }
 export async function loadCareers({fetcher=fetch,now=Date.now()}={}) {
   const paths=['https://raw.githubusercontent.com/minuk1749/it-opportunity-board/main/careers.json?t='+Math.floor(now/60000),'./careers.json'];

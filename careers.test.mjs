@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {validateCareers,selectCompanies,loadCareers,safeLink} from './career-utils.js';
+import {validateCareers,selectCompanies,careerToday,nextCareerDeadline,parseCareerDeadlines,loadCareers,safeLink} from './career-utils.js';
 import {nextScheduledRun,updateIsOverdue} from './catalog-utils.js';
 const data=JSON.parse(readFileSync(new URL('careers.json',import.meta.url),'utf8'));
 const filterFixture={companies:[{...data.companies[0],id:'sample',name:'예시기업',region:'서울',stack:'Java Spring',status:'지원 검토',candidate:true},{...data.companies[0],id:'watch',name:'감시기업',region:'수원',stack:'Python',status:'재공고 감시',candidate:false}]};
@@ -25,6 +25,72 @@ test('search combines region, technology and status without hiding history',()=>
   assert.equal(result.length,1);assert.equal(result[0].id,'sample');
   assert.equal(selectCompanies(filterFixture,{query:'예시기업',region:'화성'}).length,0);
   assert(selectCompanies(filterFixture,{status:'재공고 감시'}).length>0);
+});
+const deadlineCompany=(id,deadline,dates,overrides={})=>({
+  ...filterFixture.companies[0],id,name:id,deadline,
+  deadlineSort:dates?{source:deadline,dates}:undefined,...overrides
+});
+test('deadline sort uses the nearest remaining application deadline, with undated and expired records last',()=>{
+  const today='2026-12-03';
+  const later=deadlineCompany('later','2026-11-03~2027-01-02',['2027-01-02']);
+  const multiple=deadlineCompany('multiple','12-06 및 12-24 접수 마감, 별도 11-30 기한 경과',['2026-12-24','2026-11-30','2026-12-06']);
+  const dueToday=deadlineCompany('today','2026-12-03 마감',['2026-12-03'],{status:'조건 확인'});
+  const expired=deadlineCompany('expired','2026-11-30 마감',['2026-11-30']);
+  const rolling=deadlineCompany('rolling','2026-11-30 확인: 상시채용',null);
+  const undated=deadlineCompany('undated','마감일 미표시 · 최종 선정 2026년 12월 10일 예정',null);
+  const closed=deadlineCompany('closed','2026-12-04 예정이나 조기 마감',['2026-12-04'],{status:'재공고 감시'});
+  const stale=deadlineCompany('stale','2026-11-30로 변경',['2026-11-30'],{deadlineSort:{source:'이전 2026-12-05',dates:['2026-12-05']}});
+  const companies=[later,expired,rolling,multiple,undated,dueToday,closed,stale];
+  const original=structuredClone(companies);
+  const list=selectCompanies({companies},{sort:'deadline',today});
+  assert.deepEqual(list.slice(0,3).map(c=>c.id),['today','multiple','later']);
+  assert(list.slice(3).every(c=>nextCareerDeadline(c,today)===null));
+  assert.equal(nextCareerDeadline(multiple,'2026-12-07'),'2026-12-24');
+  assert.equal(nextCareerDeadline(multiple,'2026-12-25'),null);
+  assert.deepEqual(companies,original);
+  assert.deepEqual(selectCompanies({companies},{sort:'deadline',today,view:'saved',saved:new Set(['multiple','later']),region:'서울',stack:'java'}).map(c=>c.id),['multiple','later']);
+});
+test('deadline date boundary follows the Korean calendar, not UTC',()=>{
+  const company=deadlineCompany('sample','2026-12-03 마감',['2026-12-03']);
+  const before=careerToday(Date.parse('2026-12-03T14:59:59Z'));
+  const after=careerToday(Date.parse('2026-12-03T15:00:00Z'));
+  assert.equal(before,'2026-12-03');
+  assert.equal(after,'2026-12-04');
+  assert.equal(nextCareerDeadline(company,before),'2026-12-03');
+  assert.equal(nextCareerDeadline(company,after),null);
+});
+test('legacy narrative deadlines work without a data migration',()=>{
+  const examples=[
+    ['신규 공고: 2026-11-03~2027-01-02. 기존 2026-12-11 마감은 이전 확인 기록.',['2027-01-02']],
+    ['원문 2026-11-19 등록~12-31(11/23 확인), 홈페이지 지원.',['2026-12-31']],
+    ['공고 2026-12-29 08:00~01-05 23:59.',['2027-01-05']],
+    ['공고 마감은 2026년 12월 18일. 2026-11-30 게시.',['2026-12-18']],
+    ['기존 마감일 2026-12-04에서 2026-12-31로 연장.',['2026-12-31']],
+    ['2026-11-01~2026-12-31이었으나 2026-11-30 마감으로 변경.',['2026-11-30']],
+    ['공고 2026-10-20~12-19, 채용 시 조기 종료 가능.',['2026-12-19']],
+    ['공고 12345678은 2026-12-24 23:59, 별도 공고 23456789는 2026-12-25 23:59.',['2026-12-24','2026-12-25']],
+    ['2026-12-10 공식 원문 확인·상시채용. 최종 지정 2026년 12월 15일 예정. 입사일 2027-01-01. 절대 마감일 없음.',[]],
+    ['2026-12-20 마감된 공고. 기존 2026-12-22 마감 유지. 검색 2026-12-30 마감 · 원문 미검증.',[]],
+    ['2026-02-30 마감. 공고 2026-12-18~2026-12-10.',[]],
+  ];
+  for(const [text,expected] of examples)assert.deepEqual(parseCareerDeadlines(text),expected,text);
+  const company=deadlineCompany('legacy','접수 마감은 2026-12-18.',null);
+  assert.equal(nextCareerDeadline(company,'2026-12-03'),'2026-12-18');
+  company.deadlineSort={source:'이전 설명',dates:['2026-12-04']};
+  assert.equal(nextCareerDeadline(company,'2026-12-03'),'2026-12-18');
+  assert.equal(nextCareerDeadline(company,'2026-12-19'),null);
+});
+test('optional deadline metadata is validated and stale metadata never affects ordering',()=>{
+  const fixture=structuredClone(data),company=fixture.companies[0];
+  company.deadlineSort={source:company.deadline,dates:['2026-02-30']};
+  assert.throws(()=>validateCareers(fixture),/deadline sort dates/);
+  company.deadlineSort={source:company.deadline,dates:['2027-01-03','2027-01-03']};
+  assert.throws(()=>validateCareers(fixture),/deadline sort dates/);
+  company.deadlineSort={source:'previous deadline',dates:['2027-01-03']};
+  assert.equal(validateCareers(fixture),fixture);
+  assert.equal(nextCareerDeadline(company,'2026-12-03'),null);
+  delete company.deadlineSort;
+  assert.equal(validateCareers(fixture),fixture);
 });
 test('weekly schedule remains separate from the three-day event schedule',()=>{
   const now=Date.parse('2026-11-07T12:00:00+09:00');
