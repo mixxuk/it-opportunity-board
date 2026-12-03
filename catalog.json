@@ -1,6 +1,6 @@
 {
-  "verifiedAt": "2026-11-30",
-  "note": "서울·경기 대면과 한국에서 참여 가능한 온라인 IT 행사 조사. 주최기관·대학·교육기관 공고를 우선 확인하고 개발 행사·공모전 포털과 Devpost·itch.io·Kaggle을 대조했다. 각 항목의 마지막 확인일과 미공개·접근 제한 표기를 함께 참고. 모집 전이거나 검색에서 확인되지 않은 행사가 있을 수 있다.",
+  "verifiedAt": "2026-12-03",
+  "note": "서울·경기 오프라인 및 한국에서 참가할 수 있는 온라인 IT 행사를 조사했다. 주최기관·학교·교육기관·고용24·새싹 공고와 국내외 행사 플랫폼(데브이벤트, 데이콘, Devpost, 링크커리어, 위비티·씽유 등)을 대조했다. 일부 원문 접근 제한 또는 일정·자격 미공개는 항목별 확인일과 확인 필요로 표기. 검색에 노출되지 않은 행사와 추후 모집 공고가 있을 수 있다.",
   "items": [
     {
       "id": "oba-run",
@@ -559,7 +559,7 @@
           "label": "공고 · 신청 페이지"
         }
       ],
-      "lastVerifiedAt": "2026-11-30",
+      "lastVerifiedAt": "2026-12-03",
       "status": "open"
     },
     {
@@ -587,8 +587,8 @@
           "label": "공고 · 신청 페이지"
         }
       ],
-      "lastVerifiedAt": "2026-11-27",
-      "status": "open"
+      "lastVerifiedAt": "2026-12-03",
+      "status": "closed"
     },
     {
       "id": "sesac-semi",
@@ -779,8 +779,8 @@
           "label": "공식 모집요강 재확인"
         }
       ],
-      "lastVerifiedAt": "2026-11-30",
-      "status": "open"
+      "lastVerifiedAt": "2026-12-03",
+      "status": "closed"
     },
     {
       "id": "sesac-gangbuk",
@@ -815,29 +815,33 @@
           "label": "공고 · 신청 페이지"
         }
       ],
-      "lastVerifiedAt": "2026-11-30",
+      "lastVerifiedAt": "2026-12-03",
       "status": "open"
     },
     {
       "id": "sesac-guro",
-      "name": "SeSAC · AI 데이터 분석 / 프로덕트 마케팅",
+      "name": "SeSAC 구로 DX 3기 · AI 프로덕트 마케터 실전 취업",
       "category": "bootcamp",
       "fields": [
         "ai",
         "product"
       ],
-      "deadline": "2026-11-29",
-      "deadlineTime": "마감 시각 미공개",
+      "deadline": "2026-12-08",
+      "deadlineTime": "마감 시각 미공개(KST)",
       "location": "서울 · 구로",
       "mode": "offline",
       "eligibility": "기초지식 보유 만 15세 이상 서울시민 또는 서울 거소자, 수료 직후 취·창업 활동 희망자. 서울 소재 대학생 등 별도 10% 선발 경로 있음. 휴학생·졸업 잔여학기 조건은 기관 확인.",
-      "summary": "AI 데이터 분석과 프로덕트 마케팅 중 선택해 실무 프로젝트와 취업 준비를 진행해요.",
+      "summary": "AI를 활용해 프로덕트 마케팅을 기획하고 실제 광고 집행 프로젝트를 진행한다.",
       "team": "개인 지원 · 교육 중 팀 프로젝트 인원은 과정별 확인",
-      "period": "분석 2026.12.15–2027.03.05 / 마케팅 12.14–03.12",
+      "period": "2026.12.14~2027.03.12, 320시간",
       "cost": "교육비 무료 · 예치금 10만원(80% 이수 등 반환 기준). 내일배움카드 필요 여부 미명시.",
-      "caution": "모집 일정 확인. 휴학생·잔여 학기 허용 및 수료 직후 취업 요건, 거주 증빙은 과정별 선발기관 확인 필요. 내일배움카드 필요 여부는 해당 요강에 명시적으로 확인되지 않음.",
+      "caution": "기존 구로 묶음 모집 중 프로덕트 마케팅 과정의 공식 개별 페이지에서 추가 모집 확인. 데이터 분석 과정의 접수 재개 여부는 확인되지 않음. 휴학생, 수료 직후 취업, 거주증빙 및 내일배움카드 여부 확인.",
       "uncertain": true,
       "sources": [
+        {
+          "label": "새싹 최신 공식 개별 과정·신청",
+          "url": "https://sesac.seoul.kr/sesac/course/offline/courseDetail.do?crsSn=1440"
+        },
         {
           "url": "https://sesac.seoul.kr/sesac/board/B000000016/postDetailFormLoad.do?pstSn=6507",
           "label": "공고 · 신청 페이지"
@@ -847,8 +851,8 @@
           "label": "공식 모집요강 재확인"
         }
       ],
-      "lastVerifiedAt": "2026-11-30",
-      "status": "closed"
+      "lastVerifiedAt": "2026-12-03",
+      "status": "open"
     },
     {
       "id": "sesac-dobong",
@@ -896,7 +900,7 @@
           "url": "https://sesac.seoul.kr/sesac/course/offline/courseDetail.do?crsSn=1224"
         }
       ],
-      "lastVerifiedAt": "2026-11-30",
+      "lastVerifiedAt": "2026-12-03",
       "status": "open"
     },
     {
@@ -1153,7 +1157,7 @@
       "team": "1–3인",
       "period": "대표자 오프라인 행사 2027.01.08 · 결선 2027.02",
       "cost": "공고 확인",
-      "caution": "11/27에도 공식 DAKER 개별 신청 화면은 접근 실패. 대학·운영사 보완 공고에서 기존 12/21 10:00 및 학생·일반인 참가 조건을 확인, 이전 확인일 유지. 현재 접수 상태와 필수 교육·결선 장소 확인 필요.",
+      "caution": "11/27에도 공식 DAKER 개별 신청 화면은 접근 실패. 대학·운영사 보완 공고에서 기존 12/21 10:00 및 학생·일반인 참가 조건을 확인, 이전 확인일 유지. 현재 접수 상태와 필수 교육·결선 장소 확인 필요. 주최 페이지 본문 접근 제한, 대학 공지 및 DEV EVENT에서 동일 접수일 재확인.",
       "uncertain": true,
       "sources": [
         {
@@ -1169,7 +1173,7 @@
           "url": "https://discuss.pytorch.kr/t/hai-hecto-ai-x-wallet-service-challenge-12-21/12303"
         }
       ],
-      "lastVerifiedAt": "2026-11-03",
+      "lastVerifiedAt": "2026-12-03",
       "status": "open"
     },
     {
@@ -1213,7 +1217,7 @@
       "caution": "11월 12일 공식 규정에서 12/4 17:00 EST로 접수 연장 확인. 한국은 별도 제외국 아님, 필수 해외 방문 없음. 휴학생 학생 인정 및 상금 수령 조건 확인 필요. 규정의 링크 유지 기한 11/25는 연장 일정과 충돌하므로 운영자 확인.",
       "uncertain": true,
       "status": "open",
-      "lastVerifiedAt": "2026-11-27",
+      "lastVerifiedAt": "2026-12-03",
       "id": "launchpad-2026",
       "name": "LaunchPad Hacks",
       "category": "hackathon",
@@ -1250,7 +1254,7 @@
       "caution": "11월 21일 공식 대회 상단에서 12/9 17:00 EST로 연장 확인. 규칙 본문에는 이전 11/22 마감·11/24 링크 유지 기한이 남아 있으나 Devpost 일정 우선 조항이 있음. 휴학생 학생 인정·연장 후 심사 일정 확인 필요.",
       "uncertain": true,
       "status": "open",
-      "lastVerifiedAt": "2026-11-27",
+      "lastVerifiedAt": "2026-12-03",
       "id": "safespace-2026",
       "name": "SafeSpace Hacks",
       "category": "hackathon",
@@ -1320,7 +1324,7 @@
       "caution": "공식 개별 페이지에서 모집·교육 기간 확인. 상세 선발 자격·휴학생 허용·비용 조건 일부는 이미지/별도 요강으로 확인 필요. 11월 21일 공식 개별 과정에서 모집 마감 연장(2026-11-29) 확인.",
       "uncertain": true,
       "status": "open",
-      "lastVerifiedAt": "2026-11-30",
+      "lastVerifiedAt": "2026-12-03",
       "id": "sesac-aws-advanced-2026",
       "name": "SeSAC · AWS 클라우드 AI 심화",
       "category": "bootcamp",
@@ -1352,7 +1356,7 @@
       "caution": "11월 21일 공식 상단에서 모집 마감 11/22→12/6 연장 확인. 교육기간 상단은 12/21–2027/3/19이나 상세 본문에는 이전 12/14 시작 일정이 남아 최종 시간표 확인 필요. 휴학생·잔여학기·예치금·내일배움카드 조건은 운영기관 확인.",
       "uncertain": true,
       "status": "open",
-      "lastVerifiedAt": "2026-11-27",
+      "lastVerifiedAt": "2026-12-03",
       "id": "sesac-gwangjin-ai-commerce-2026",
       "name": "SeSAC · AI 자동화 글로벌커머스",
       "category": "bootcamp",
@@ -1412,7 +1416,7 @@
       "caution": "새싹 공식 신청 목록과 과정 공고에서 12/13 연장 확인. 휴학생·잔여 학기 인정, 취·창업 의사, 거주 증빙은 과정 운영기관 확인 필요.",
       "uncertain": true,
       "status": "open",
-      "lastVerifiedAt": "2026-11-27",
+      "lastVerifiedAt": "2026-12-03",
       "id": "sesac-gangdong-ai-pm-2026",
       "name": "SeSAC · 데이터 활용 AI PM",
       "category": "bootcamp",
@@ -1439,8 +1443,8 @@
       "cost": "학생·일반부 참가비 명시 확인 필요 · 기업부 20만원",
       "caution": "공식 ‘11/30 자정’ 표기의 0시·24시 해석은 확인 필요. 시상식 참석 요건 등 신청 전 공고 확인.",
       "uncertain": true,
-      "status": "open",
-      "lastVerifiedAt": "2026-11-30",
+      "status": "closed",
+      "lastVerifiedAt": "2026-12-03",
       "id": "mk-ai-ad-2026",
       "name": "제3회 매경 AI 광고 공모전",
       "category": "contest",
@@ -1568,7 +1572,7 @@
     },
     {
       "status": "open",
-      "lastVerifiedAt": "2026-11-27",
+      "lastVerifiedAt": "2026-12-03",
       "uncertain": true,
       "category": "hackathon",
       "mode": "online",
@@ -1601,7 +1605,7 @@
     },
     {
       "status": "open",
-      "lastVerifiedAt": "2026-11-27",
+      "lastVerifiedAt": "2026-12-03",
       "uncertain": true,
       "category": "hackathon",
       "mode": "online",
@@ -1634,7 +1638,7 @@
     },
     {
       "status": "open",
-      "lastVerifiedAt": "2026-11-27",
+      "lastVerifiedAt": "2026-12-03",
       "uncertain": true,
       "category": "hackathon",
       "mode": "online",
@@ -1897,7 +1901,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-27"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "genhacks-2026",
@@ -1936,7 +1940,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-27"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "codeit-fullstack-20261229",
@@ -2177,7 +2181,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-30"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "gender-fair-ai-2026",
@@ -2318,7 +2322,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-30"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "kpii-ai-service-2026",
@@ -2355,8 +2359,8 @@
           "url": "https://linkareer.com/activity/359841"
         }
       ],
-      "status": "open",
-      "lastVerifiedAt": "2026-11-30"
+      "status": "closed",
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "kiat-growth-ai-video-2026",
@@ -2451,7 +2455,7 @@
           "url": "https://file.aichallenge4all.or.kr/master100_s4/1793575366349_AI_%EB%8B%AC%EC%9D%B8_%EA%BF%80%ED%8C%81_%EC%B1%8C%EB%A6%B0%EC%A7%80_%EC%8B%9C%EC%A6%8C4_%EC%B0%B8%EA%B0%80%EC%8B%A0%EC%B2%AD%EC%84%9C.pdf"
         }
       ],
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-11-27"
     },
     {
@@ -2594,7 +2598,7 @@
       ]
     },
     {
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-11-30",
       "id": "firebase-hybrid-ai-2026",
       "name": "Google #BuildHybridAI2026 · Firebase Hybrid AI Hackathon",
@@ -2628,7 +2632,7 @@
     },
     {
       "status": "open",
-      "lastVerifiedAt": "2026-11-30",
+      "lastVerifiedAt": "2026-12-03",
       "id": "reddit-game-of-day-2026",
       "name": "Reddit’s Game of the Day Hackathon 2026",
       "category": "hackathon",
@@ -2660,7 +2664,7 @@
     },
     {
       "status": "open",
-      "lastVerifiedAt": "2026-11-27",
+      "lastVerifiedAt": "2026-12-03",
       "id": "arbiter-hacks-v1-2026",
       "name": "ArbiterHacks V1",
       "category": "hackathon",
@@ -2835,7 +2839,7 @@
     },
     {
       "status": "open",
-      "lastVerifiedAt": "2026-11-27",
+      "lastVerifiedAt": "2026-12-03",
       "id": "cau-ai-play-2026",
       "name": "중앙대학교 2026 AI 플레이 콘텐츠 제작 공모전",
       "category": "contest",
@@ -2901,7 +2905,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-27"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "neo4j-relate-2026",
@@ -2933,7 +2937,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-27"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "aiffel-ai-agent-4-2026",
@@ -3079,7 +3083,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-27"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "nia-one-window-idea-2026",
@@ -3115,8 +3119,8 @@
           "url": "https://thinkyou.co.kr/contest/68218/"
         }
       ],
-      "status": "open",
-      "lastVerifiedAt": "2026-11-30"
+      "status": "closed",
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "sjcu-generative-ai-agent-2026",
@@ -3181,8 +3185,8 @@
           "url": "https://dev-event.vercel.app/event/detail/3529"
         }
       ],
-      "status": "open",
-      "lastVerifiedAt": "2026-11-30"
+      "status": "closed",
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "gdg-cloud-pangyo-devfest-2026",
@@ -3276,8 +3280,8 @@
           "url": "https://dev-event.vercel.app/event/detail/3609"
         }
       ],
-      "status": "open",
-      "lastVerifiedAt": "2026-11-24"
+      "status": "closed",
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "orangepark-mvp-2026",
@@ -3308,8 +3312,8 @@
           "url": "https://dev-event.vercel.app/event/detail/3604"
         }
       ],
-      "status": "open",
-      "lastVerifiedAt": "2026-11-30"
+      "status": "closed",
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "hsk-horizon-seoul-2026",
@@ -3342,7 +3346,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-30"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "trippups-hackon-game-2026",
@@ -3374,7 +3378,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-27"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "superb-bdai-vision-2027",
@@ -3411,7 +3415,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-30"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "frontier26-devpost-2026",
@@ -3421,16 +3425,16 @@
         "ai",
         "product"
       ],
-      "deadline": "2026-12-12",
-      "deadlineTime": "13:45 KST · Devpost 제출 화면(12/11 23:45 EST), 규정 본문의 AoE 표기와 상충",
+      "deadline": "2026-12-25",
+      "deadlineTime": "13:45 KST (12/24 23:45 EST) · Devpost 공식 일정표 기준",
       "location": "해외 주최, 전 과정 온라인",
       "mode": "online",
       "summary": "AI를 활용한 문제 해결 아이디어 또는 실제 작동하는 시제품을 제출하는 온라인 해커톤입니다.",
       "eligibility": "만 13세 이상 국제 모집. 대한민국 참가 제외 조항이나 해외 방문 요건은 확인되지 않음. Devpost 학생 전용 표시와 규정이 달라 휴학생 및 수상 조건 확인 필요.",
       "team": "개인 또는 팀, 최대 인원 확인 필요",
-      "period": "12/4~11 미국 동부시간 기준, 심사 온라인",
+      "period": "12/4~12/25 KST 제출, 12/25~2027/1/4 KST 심사",
       "cost": "참가비 확인 필요",
-      "caution": "신청 링크가 열려 있음. 제출 화면의 더 이른 마감 시각 기준으로 준비 권장. 휴학생·팀 상한 확인 필요.",
+      "caution": "공식 일정표가 12/24 23:45 EST 제출 마감으로 변경. 본문 일부는 기존 12/11 안내. 휴학생 학생 증빙과 팀 조건 확인 필요.",
       "uncertain": true,
       "sources": [
         {
@@ -3442,12 +3446,12 @@
           "url": "https://frontier26.devpost.com/rules"
         },
         {
-          "label": "Devpost 제출 일정",
+          "label": "Devpost 공식 갱신 시간표",
           "url": "https://frontier26.devpost.com/details/dates"
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-27"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "syntax-hacks-2026",
@@ -3483,7 +3487,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-27"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "cosmo-hacks-2026",
@@ -3516,7 +3520,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-27"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "likelion-java-spring-29-2026",
@@ -3617,7 +3621,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-27"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "sesac-gangseo-commercial-ai-2026",
@@ -3701,7 +3705,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-27"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "sesac-gangseo-ai-performance-2026",
@@ -3729,7 +3733,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-27"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "sesac-eunpyeong-uxui-2026",
@@ -3757,7 +3761,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-27"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "sesac-eunpyeong-ai-agent-data-2026",
@@ -3785,17 +3789,17 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-27"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "sesac-seongdong-ai-analysis-2026",
-      "name": "SeSAC 성동 DX 7기 · AI 데이터 분석 실전",
+      "name": "SeSAC 성동 DX 7기 · 전Z전능 서비스 기획·데이터 분석 실전",
       "category": "bootcamp",
       "fields": [
         "ai",
         "product"
       ],
-      "deadline": "2026-12-01",
+      "deadline": "2026-12-15",
       "deadlineTime": "마감 시각 미공개(KST)",
       "location": "서울 성동캠퍼스 대면",
       "mode": "offline",
@@ -3804,16 +3808,20 @@
       "team": "개인 지원, 팀 실습 구성은 과정별 확인 필요",
       "period": "2026.12.23~2027.04.07",
       "cost": "수강료 무료, 예치금 10만 원(반환 기준 충족 시 반환). 공고상 내일배움카드 요구 없음.",
-      "caution": "과정별 휴학생 증빙·복학 일정 및 선착순 변경 여부 확인 필요.",
+      "caution": "개별 공고의 최신 연장 일정 기준. AI 서비스 기획과 데이터 분석 트랙 명칭이 함께 표기됨. 휴학생·거주 증빙, 잔여학기 및 수료 직후 취업 조건 확인.",
       "uncertain": true,
       "sources": [
+        {
+          "label": "새싹 최신 공식 개별 과정·신청",
+          "url": "https://sesac.seoul.kr/sesac/course/offline/courseDetail.do?crsSn=1198"
+        },
         {
           "label": "주최·운영기관 공식 공고",
           "url": "https://sesac.seoul.kr/sesac/board/B000000016/postDetailFormLoad.do?cPage=1&pstSn=6547&searchCampusSeCd=&searchPostCn=&searchPostNm="
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-27"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "sesac-jungnang-ai-fintech-2026",
@@ -3823,7 +3831,7 @@
         "ai",
         "product"
       ],
-      "deadline": "2026-12-01",
+      "deadline": "2026-12-15",
       "deadlineTime": "마감 시각 미공개(KST)",
       "location": "서울 중랑캠퍼스 대면",
       "mode": "offline",
@@ -3836,12 +3844,16 @@
       "uncertain": true,
       "sources": [
         {
+          "label": "새싹 최신 공식 개별 과정·신청",
+          "url": "https://sesac.seoul.kr/sesac/course/offline/courseDetail.do?crsSn=1150"
+        },
+        {
           "label": "주최·운영기관 공식 공고",
           "url": "https://sesac.seoul.kr/sesac/board/B000000016/postDetailFormLoad.do?cPage=1&pstSn=6521&searchCampusSeCd=&searchPostCn=&searchPostNm="
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-27"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "sesac-jungnang-ai-commerce-2026",
@@ -3851,7 +3863,7 @@
         "ai",
         "product"
       ],
-      "deadline": "2026-12-01",
+      "deadline": "2026-12-15",
       "deadlineTime": "마감 시각 미공개(KST)",
       "location": "서울 중랑캠퍼스 대면",
       "mode": "offline",
@@ -3864,12 +3876,16 @@
       "uncertain": true,
       "sources": [
         {
+          "label": "새싹 최신 공식 개별 과정·신청",
+          "url": "https://sesac.seoul.kr/sesac/course/offline/courseDetail.do?crsSn=1148"
+        },
+        {
           "label": "주최·운영기관 공식 공고",
           "url": "https://sesac.seoul.kr/sesac/board/B000000016/postDetailFormLoad.do?cPage=1&pstSn=6521&searchCampusSeCd=&searchPostCn=&searchPostNm="
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-27"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "sesac-jungnang-ai-fashion-2026",
@@ -3879,7 +3895,7 @@
         "ai",
         "product"
       ],
-      "deadline": "2026-12-01",
+      "deadline": "2026-12-15",
       "deadlineTime": "마감 시각 미공개(KST)",
       "location": "서울 중랑캠퍼스 대면",
       "mode": "offline",
@@ -3892,12 +3908,16 @@
       "uncertain": true,
       "sources": [
         {
+          "label": "새싹 최신 공식 개별 과정·신청",
+          "url": "https://sesac.seoul.kr/sesac/course/offline/courseDetail.do?crsSn=1146"
+        },
+        {
           "label": "주최·운영기관 공식 공고",
           "url": "https://sesac.seoul.kr/sesac/board/B000000016/postDetailFormLoad.do?cPage=1&pstSn=6521&searchCampusSeCd=&searchPostCn=&searchPostNm="
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-27"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "sesac-gwangjin-ai-product-design-2026",
@@ -3907,18 +3927,22 @@
         "ai",
         "product"
       ],
-      "deadline": "2026-12-02",
+      "deadline": "2026-12-11",
       "deadlineTime": "마감 시각 미공개(KST)",
       "location": "서울 광진캠퍼스 대면",
       "mode": "offline",
       "summary": "AI를 활용한 서비스 기획과 UX/UI 프로토타이핑을 중심으로 포트폴리오를 만드는 과정입니다.",
       "eligibility": "만 15세 이상 서울시민(주소 등록) 또는 서울 거소자 중 기초역량을 갖추고 수료 직후 취·창업 의사가 있는 사람. 서울 밖 거주자의 서울 소재 대학 소속 예외는 과정별 10% 이내로 안내되며, 휴학생의 증빙과 복학 일정·잔여 학기 조건은 확인 필요.",
       "team": "개인 지원, 팀 실습 구성은 과정별 확인 필요",
-      "period": "2026.12.21~2027.03.19, 평일 10:00~18:00",
+      "period": "2026.12.21~2027.03.19",
       "cost": "수강료 무료, 예치금 10만 원(반환 기준 충족 시 반환). 공고상 내일배움카드 요구 없음.",
       "caution": "과정별 휴학생 증빙·복학 일정 및 선착순 변경 여부 확인 필요.",
       "uncertain": true,
       "sources": [
+        {
+          "label": "새싹 최신 공식 개별 과정·신청",
+          "url": "https://sesac.seoul.kr/sesac/course/offline/courseDetail.do?crsSn=1245"
+        },
         {
           "label": "주최·운영기관 공식 공고",
           "url": "https://sesac.seoul.kr/sesac/board/B000000016/postDetailFormLoad.do?cPage=1&pstSn=6742&searchCampusSeCd=&searchPostCn=&searchPostNm="
@@ -3929,7 +3953,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-27"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "sesac-geumcheon-ai-brand-marketing-2026",
@@ -4017,8 +4041,8 @@
           "url": "https://dev-event.vercel.app/event/detail/3617"
         }
       ],
-      "status": "open",
-      "lastVerifiedAt": "2026-11-30"
+      "status": "closed",
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "national-smartcity-ai-2026",
@@ -4050,7 +4074,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-30"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "saaskr-game-awards-2026",
@@ -4083,13 +4107,13 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-30"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "deadlineTime": "23:59 KST",
       "uncertain": true,
-      "status": "upcoming",
-      "lastVerifiedAt": "2026-11-30",
+      "status": "open",
+      "lastVerifiedAt": "2026-12-03",
       "id": "melloy-student-ai-chat-1-2026",
       "name": "제1회 멜로이 대학생 AI 채팅 콘텐츠 공모전",
       "category": "contest",
@@ -4137,7 +4161,7 @@
       "team": "팀 인원·공동 출품 여부 확인 필요",
       "period": "접수 10/30~12/13, 결과 12/23, 시상 12/29",
       "cost": "플랫폼 유료 크레딧 사용 시 별도 비용 발생 가능",
-      "caution": "필수 방문 여부 및 IP별 활용 범위와 시상식 조건 확인 필요.",
+      "caution": "필수 방문 여부 및 IP별 활용 범위와 시상식 조건 확인 필요. 12/3 공식 본문 접근 제한으로 이전 확인일과 일정 유지.",
       "sources": [
         {
           "label": "주최 플랫폼",
@@ -4269,7 +4293,7 @@
       "deadlineTime": "마감 시각 미공개(KST) · 12/21 개강 이후로 표시되어 실제 최종 등록일 확인 필요",
       "uncertain": true,
       "status": "open",
-      "lastVerifiedAt": "2026-11-30",
+      "lastVerifiedAt": "2026-12-03",
       "id": "sist-cloudnative-backend-20261221",
       "name": "쌍용교육센터 AI·클라우드 네이티브 백엔드 취업 부트캠프 · 12월",
       "category": "bootcamp",
@@ -4369,7 +4393,7 @@
       "caution": "휴학생 자격, 팀 상한 확인 필요.",
       "status": "open",
       "uncertain": true,
-      "lastVerifiedAt": "2026-11-27"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "cs4all-build4all-2026",
@@ -4405,7 +4429,7 @@
       "caution": "휴학생의 학생 자격 인정과 상금 지급 조건 확인 필요.",
       "status": "open",
       "uncertain": true,
-      "lastVerifiedAt": "2026-11-27"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "silicon-valley-buildathon-2026",
@@ -4441,7 +4465,7 @@
       "caution": "휴학생 자격과 팀 상한 확인 필요.",
       "status": "open",
       "uncertain": true,
-      "lastVerifiedAt": "2026-11-27"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "ryze-hacks-2026",
@@ -4478,7 +4502,7 @@
       "caution": "휴학생 학생 자격과 일부 경품 배송 조건 확인 필요.",
       "status": "open",
       "uncertain": true,
-      "lastVerifiedAt": "2026-11-27"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "godot-wild-jam-100-2026",
@@ -4506,7 +4530,7 @@
       "caution": "등록 버튼은 공개됐으며 제작·제출은 지정 기간에 진행.",
       "status": "open",
       "uncertain": true,
-      "lastVerifiedAt": "2026-11-30"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "hgl-first-steps-game-jam-2026",
@@ -4538,7 +4562,7 @@
       "caution": "별도 등록 최종 시각과 경품 수령 요건 확인 필요.",
       "status": "open",
       "uncertain": true,
-      "lastVerifiedAt": "2026-11-30"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "kwater-ai-agent-5-2026",
@@ -4570,7 +4594,7 @@
       "caution": "시상식 위치와 수상팀 참석 요건 확인 필요.",
       "status": "open",
       "uncertain": true,
-      "lastVerifiedAt": "2026-11-30"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "kalis-ai-open-data-2026",
@@ -4595,9 +4619,9 @@
           "url": "https://bigtori.kalis.or.kr/contest/ai-idea-contest"
         }
       ],
-      "caution": "",
+      "caution": " 12/3 공식 본문 접근 제한으로 이전 확인일과 일정 유지.",
       "status": "open",
-      "uncertain": false,
+      "uncertain": true,
       "lastVerifiedAt": "2026-11-30"
     },
     {
@@ -4638,12 +4662,16 @@
         {
           "label": "공고·접수 시간 비교",
           "url": "https://moabol.co.kr/c/84eb55f783"
+        },
+        {
+          "label": "현재 공고 보완",
+          "url": "https://devevent.app/event/detail/3637"
         }
       ],
       "caution": "공고 이미지를 우선 확인. 마감 시각, 팀 상한, 시상 참석 조건 확인 필요.",
       "status": "open",
       "uncertain": true,
-      "lastVerifiedAt": "2026-11-30"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "odal-career-portfolio-2026",
@@ -4668,9 +4696,9 @@
         }
       ],
       "caution": "지원서에 오달 포트폴리오 포맷 사용.",
-      "status": "open",
+      "status": "closed",
       "uncertain": true,
-      "lastVerifiedAt": "2026-11-30"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "likelion-nlp-7-2026",
@@ -4700,7 +4728,7 @@
           "url": "https://m.work24.go.kr/hr/h/a/1100/selectIssuGudn.do"
         }
       ],
-      "caution": "휴학생·이전 KDT 수료·유관 경험 등 단기심화 선발 조건 확인 필요.",
+      "caution": "휴학생·이전 KDT 수료·유관 경험 등 단기심화 선발 조건 확인 필요. 12/3 공식 본문 접근 제한으로 이전 확인일과 일정 유지.",
       "status": "open",
       "uncertain": true,
       "lastVerifiedAt": "2026-11-27"
@@ -4739,7 +4767,7 @@
       "caution": "공식 상단 12/18과 본문 개강 전 수시접수·온오프믹스 12/21 17:00이 상충해 12/18 기준으로 표시. 추가 접수 여부와 휴학생 조건 확인 필요.",
       "status": "open",
       "uncertain": true,
-      "lastVerifiedAt": "2026-11-27"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "bespin-multicloud-7-2026",
@@ -4844,7 +4872,7 @@
       "caution": "외부 게시의 12/15와 달리 새싹 공식 신청 페이지는 12/13. 휴학·거소 증빙 확인 필요.",
       "status": "open",
       "uncertain": true,
-      "lastVerifiedAt": "2026-11-30"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "sesac-seongbuk-healthcare-pm-6-2026",
@@ -4881,12 +4909,12 @@
       "caution": "최신 개별 신청 페이지에는 12/13, 이전 공고에는 11/29로 표시. 마감 시각·휴학생 증빙·잔여 학기 조건은 확인 필요.",
       "status": "open",
       "uncertain": true,
-      "lastVerifiedAt": "2026-11-30"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "status": "open",
       "uncertain": true,
-      "lastVerifiedAt": "2026-11-30",
+      "lastVerifiedAt": "2026-12-03",
       "id": "swyp-app-8-2026",
       "name": "스위프 앱 8기 · 앱 개발·출시 팀 프로젝트",
       "category": "bootcamp",
@@ -4982,7 +5010,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-30"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "mobis-robotics-challenge-2027",
@@ -5022,7 +5050,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-30"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "github-game-off-2026",
@@ -5053,8 +5081,8 @@
           "url": "https://itch.io/jam/game-off-2026"
         }
       ],
-      "status": "open",
-      "lastVerifiedAt": "2026-11-30"
+      "status": "closed",
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "idealab-hacks-2026",
@@ -5086,7 +5114,7 @@
           "url": "https://idealab-hacks.devpost.com/rules"
         }
       ],
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-11-30"
     },
     {
@@ -5119,7 +5147,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-30"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "estcamp-front-20-2026",
@@ -5138,7 +5166,7 @@
       "period": "2026.12.22~2027.05.10",
       "cost": "정가 13,213,200원. 과정 안내 기준 카드 적용 시 자부담 최대 500,000원. 실제 부담액은 개인별 확인.",
       "summary": "웹 프론트엔드와 AI 도구 활용을 학습하고 단계별 실무 프로젝트로 포트폴리오를 만든다.",
-      "caution": "내일배움카드와 KDT 수강 자격 필요. 잔여 학기 산정과 기존 KDT 참여에 따른 지원 가능 여부 확인.",
+      "caution": "내일배움카드와 KDT 수강 자격 필요. 잔여 학기 산정과 기존 KDT 참여에 따른 지원 가능 여부 확인. 20기는 운영기관 공식 메인 페이지에서 접수일을 재확인.",
       "uncertain": true,
       "sources": [
         {
@@ -5155,7 +5183,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-30"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "seoul-local-brand-ai-shortform-2026",
@@ -5187,7 +5215,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-30"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "siadaff-hidden-korea-2027",
@@ -5219,7 +5247,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-30"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "google-physical-engineering-agent-kaggle-2027",
@@ -5291,7 +5319,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-30"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "regenesis-game-over-2026",
@@ -5318,8 +5346,8 @@
           "url": "https://itch.io/jam/game-over-2026"
         }
       ],
-      "status": "open",
-      "lastVerifiedAt": "2026-11-30"
+      "status": "closed",
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "estcamp-ai-human-10-2026",
@@ -5355,7 +5383,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-30"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "ovo-hack-48-2026",
@@ -5388,7 +5416,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-30"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "sjcu-ai-daily-service-2-2026",
@@ -5421,7 +5449,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-11-30"
+      "lastVerifiedAt": "2026-12-03"
     },
     {
       "id": "sesac-dobong-manufacturing-ai-6-2026",
@@ -5431,8 +5459,8 @@
         "ai",
         "product"
       ],
-      "deadline": "2026-12-14",
-      "deadlineTime": "마감 시각 미공개(KST) · 최신 공식 목록 기준",
+      "deadline": "2026-12-13",
+      "deadlineTime": "마감 시각 미공개(KST) · 최신 개별 공고 기준",
       "location": "서울 · 도봉",
       "mode": "offline",
       "eligibility": "만 15세 이상 서울 거주 또는 서울 생활권 증빙 등 과정별 요건. 교육 후 취업 의지 필요. 휴학생 지원 가능 여부는 과정별 확인.",
@@ -5440,7 +5468,7 @@
       "team": "개인 지원 · 교육 중 팀 프로젝트 인원은 과정별 확인",
       "period": "2026.12.21~2027.05.31",
       "cost": "전액 무료 · 예치금 별도, 금액·반환은 과정별 확인",
-      "caution": "공식 도봉 과정 목록 최신본은 12/14, 개별 페이지는 11/29 표시. 개별 신청 페이지에서 접수 상태·휴학 또는 복학 일정·잔여 학기·거주 증빙과 카드 요건 확인 필요.",
+      "caution": "최신 공식 개별 페이지는 12/13, 이전 공식 목록 12/14와 상이. 이른 마감일을 기준으로 안내. 휴학·잔여학기·거주 증빙·카드 요건 확인.",
       "uncertain": true,
       "sources": [
         {
@@ -5456,8 +5484,501 @@
           "label": "공고 · 신청 페이지"
         }
       ],
-      "lastVerifiedAt": "2026-11-30",
+      "lastVerifiedAt": "2026-12-03",
       "status": "open"
+    },
+    {
+      "id": "yapp-goorm-yappkathon-29-2026",
+      "name": "YAPP × goorm 얍커톤 29TH",
+      "category": "hackathon",
+      "fields": [
+        "ai",
+        "web",
+        "product"
+      ],
+      "deadline": "2026-12-05",
+      "deadlineTime": "23:59 KST · DEV EVENT 접수란 기준, 공식 본문은 날짜 표기",
+      "location": "서울 성동구 아키스케치 성수 3층",
+      "mode": "offline",
+      "eligibility": "AI를 활용해 바이브 코딩할 수 있는 누구나. YAPP 회원이 아닌 외부 참가자도 가능. 학적·졸업·연령·소속 대학·거주지 제한이 없어 휴학생도 가능.",
+      "team": "개인 신청, 현장 4인 랜덤 매칭. 외부 70명 선발",
+      "period": "11/28~12/5 신청, 12/11 발표, 12/12 보증금 납부, 12/19 09:00~21:00 행사",
+      "cost": "무료, 보증금 3만원(환급 기준 공식 FAQ 확인)",
+      "summary": "크리스마스 및 당일 추가 주제로 팀을 구성해 AI를 활용한 웹 서비스를 하루 동안 기획·개발·배포한다. 상위 5팀은 YAPP 30기 서류 면제 혜택.",
+      "caution": "실제 마감 시각과 보증금 환급 기준 확인.",
+      "uncertain": true,
+      "sources": [
+        {
+          "label": "주최기관 공식 공고·지원",
+          "url": "https://www.yapp.co.kr/hackathon"
+        },
+        {
+          "label": "DEV EVENT 접수 시각",
+          "url": "https://devevent.app/event/detail/3658"
+        }
+      ],
+      "status": "open",
+      "lastVerifiedAt": "2026-12-03"
+    },
+    {
+      "id": "extriver-hack-the-audience-2026",
+      "name": "Hack the Audience 2026 · Extriver Creator-to-CEO",
+      "category": "hackathon",
+      "fields": [
+        "web",
+        "ai",
+        "product"
+      ],
+      "deadline": "2026-12-05",
+      "deadlineTime": "23:59 KST · DEV EVENT 표기, 공식 날짜의 시간대 확인 필요",
+      "location": "글로벌 온라인 개발·제출·발표",
+      "mode": "online",
+      "eligibility": "개발·디자인·기획·마케팅·데이터 분석에 관심 있는 누구나. 대학생·예비 창업자 참여 가능, 학적·학년·졸업·소속 대학 제한 미표기. 한국에서 참여 가능 범위는 공고 기준.",
+      "team": "개인 또는 최대 3인 팀",
+      "period": "11/5~12/5 참여·제출, 이후 심사",
+      "cost": "참가비 무료. 스폰서 크레딧은 한정 및 변동 가능",
+      "summary": "콘텐츠 크리에이터의 팔로워가 사용할 실제 디지털 서비스를 개발하고 상용화 가능성을 겨룬다.",
+      "caution": "주최 공식 일정은 12/5이고 링커리어 접수란은 12/6 표기. 먼저 공식 페이지에서 제출 시한·조기 마감 여부 확인. 해외 의무 방문 공고에 없음.",
+      "uncertain": true,
+      "sources": [
+        {
+          "label": "주최기관 공식 신청",
+          "url": "https://extriver.com/event1/"
+        },
+        {
+          "label": "DEV EVENT 접수 안내",
+          "url": "https://devevent.app/event/detail/3552"
+        },
+        {
+          "label": "국내 모집 안내",
+          "url": "https://linkareer.com/activity/358769"
+        }
+      ],
+      "status": "open",
+      "lastVerifiedAt": "2026-12-03"
+    },
+    {
+      "id": "maekyung-aladdinx-ai-startup-2027",
+      "name": "매경 AladdinX AI 창업경진대회",
+      "category": "contest",
+      "fields": [
+        "ai",
+        "web",
+        "product"
+      ],
+      "deadline": "2026-12-20",
+      "deadlineTime": "마감 시각 미공개(KST) · 선착순 1,000명",
+      "location": "1·2차 온라인, 최종 서울 매일경제 대강당 현장",
+      "mode": "hybrid",
+      "eligibility": "나이·직업·전공·개발 경험 제한 없이 누구나. 휴학생 지원 가능, 학교·거주지·학년·졸업 조건 없음.",
+      "team": "개인만, 본인 1계정",
+      "period": "12/1~12/20 신청, 2027/1/4~17 1차, 2/1~14 2차, 3/12 14:00~17:00 결선",
+      "cost": "무료, 단계별 AI 제작 크레딧 지원",
+      "summary": "AI 앱 제작 도구로 실제 서비스를 만들어 출시·평가하는 창업 경진대회. 결선 진출자 10명은 현장에서 새 앱을 제작한다.",
+      "caution": "선착순 조기 종료 가능. 결선은 신청자 본인 현장 참여 필수.",
+      "uncertain": false,
+      "sources": [
+        {
+          "label": "주최기관 공식 공고·신청",
+          "url": "https://challenge.aladdinx.app/"
+        },
+        {
+          "label": "공모 요강 보완",
+          "url": "https://thinkyou.co.kr/extAct/68386/"
+        }
+      ],
+      "status": "open",
+      "lastVerifiedAt": "2026-12-03"
+    },
+    {
+      "id": "kitpa-undergrad-it-paper-winter-2027",
+      "name": "한국정보기술진흥원 2027 동계 대학생 IT 논문경진대회",
+      "category": "contest",
+      "fields": [
+        "ai",
+        "web",
+        "product",
+        "hardware"
+      ],
+      "deadline": "2027-01-15",
+      "deadlineTime": "18:00 KST · 공식 PDF 기준, 웹 본문 23:59와 상이",
+      "location": "전 과정 온라인, 우수 논문 발표회 Zoom",
+      "mode": "online",
+      "eligibility": "2026년 2학기 대학 재학·휴학·학사유예 중이며 최종 발표 기준 만 30세 이하. 수료·졸업자·대학원생 제외. 특정 학교·학년·거주지 조건 없음.",
+      "team": "개인 또는 최대 3인, 타 학교 팀 구성 가능",
+      "period": "11/2~2027/1/15 접수, 1/30 온라인 우수논문 발표회",
+      "cost": "접수비 120,000원",
+      "summary": "AI·빅데이터·IT융합 등 기술 주제를 연구하고 논문으로 제출하는 대학생 경진대회. 선정 논문은 온라인으로 발표하고 학술지 게재 대상이 된다.",
+      "caution": "서로 다른 공식 마감 시각 중 이른 18:00을 적용. 최신 접수 화면에서 확인. 타 저널지 중복 게재 제한.",
+      "uncertain": true,
+      "sources": [
+        {
+          "label": "한국정보기술진흥원 공식 안내·원서접수",
+          "url": "https://kitpa.org/research/conference/2027w"
+        },
+        {
+          "label": "대학생 세부 대회요강 PDF",
+          "url": "https://kitpa.org/storage/763e69e3-8162-4c40-97ab-857ffddd6a65.pdf"
+        }
+      ],
+      "status": "open",
+      "lastVerifiedAt": "2026-12-03"
+    },
+    {
+      "id": "programmers-backend-advanced-10-2026",
+      "name": "프로그래머스 백엔드 단기심화 데브코스 10기 · Spring AI·MSA",
+      "category": "bootcamp",
+      "fields": [
+        "web",
+        "ai",
+        "cloud"
+      ],
+      "deadline": "2026-12-17",
+      "deadlineTime": "마감 시각 미공개(KST)",
+      "location": "온라인 수업 후 서울 서초 프로그래머스 강의장(남부터미널역 인근) 대면 프로젝트",
+      "mode": "hybrid",
+      "eligibility": "국민내일배움카드 소지 또는 발급 가능자, 고용보험 가입되지 않은 미취업자, 09~18시 수업 참석, Spring 기초 및 API 구현·팀 프로젝트 경험. 휴학생은 잔여 수업연한 및 카드 자격 확인 필요. 졸업예정 요건은 명시되지 않음.",
+      "team": "개인 선발 후 팀 프로젝트, 팀 인원 미공개",
+      "period": "2026.12.21~2027.02.24. 온라인 12/21~1/21, 대면 1/22~2/24",
+      "cost": "약 500만원 상당 국비지원, 자부담 30만원(모집 안내). 수강 등록 전 내일배움카드 필요. 기존 KDT 수료자도 심화과정 지원 가능.",
+      "summary": "Java·Spring 경험자를 대상으로 MSA, CI/CD, Spring AI 등을 실무형 프로젝트로 학습하고 포트폴리오를 강화하는 10주 교육.",
+      "caution": "휴학 학적의 카드 발급 가능 여부와 남은 수업연한 산정, 고용보험 가입 여부 및 전일제 참석 확인.",
+      "uncertain": true,
+      "sources": [
+        {
+          "label": "프로그래머스 공식 10기 신청",
+          "url": "https://school.programmers.co.kr/learn/courses/26822/26822-10%EA%B8%B0-k-digital-training-%EC%8B%AC%ED%99%94-spring-ai%EC%99%80-msa%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B0%9C%EB%B0%9C"
+        },
+        {
+          "label": "운영기관 등록 공고",
+          "url": "https://linkareer.com/activity/366273"
+        },
+        {
+          "label": "고용24 카드 발급 안내",
+          "url": "https://m.work24.go.kr/hr/h/a/1100/selectIssuGudn.do"
+        }
+      ],
+      "status": "open",
+      "lastVerifiedAt": "2026-12-03"
+    },
+    {
+      "id": "ktcloud-aidc-infra-2-2026",
+      "name": "kt cloud AI 데이터센터 인프라 엔지니어 양성과정 2회차",
+      "category": "bootcamp",
+      "fields": [
+        "cloud",
+        "hardware",
+        "ai"
+      ],
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59 KST · 온오프믹스 별도 접수 기준, 일부 모집 채널 12/9",
+      "location": "서울 서초구 강남대로 365 대면 강의",
+      "mode": "offline",
+      "eligibility": "국민내일배움카드 발급 가능, 전일 참여 가능자. 공식 FAQ는 졸업까지 수업연한이 2년 이내 남은 대학생 신청 가능이라고 안내. 휴학생은 카드 심사 및 복학 일정 확인 필요. 고졸·비전공자 가능.",
+      "team": "개인 신청, 교육 중 팀 프로젝트",
+      "period": "2026.12.29~2027.06.30, 평일 09:30~18:30, 960시간",
+      "cost": "수강료 0원(정부지원 17,424,000원 공고 기준). 국민내일배움카드 필요. 개인별 자부담 확인.",
+      "summary": "서버·네트워크, GPU 인프라, 데이터센터 운영을 배워 팀 실무 프로젝트를 완성하는 과정이다.",
+      "caution": "공식 페이지의 전체 마감 시각 미공개. 온오프믹스 채널별 기한 상이(12/9·12/28), 조기 마감 가능. 휴학생 카드 및 대면 출석 확인.",
+      "uncertain": true,
+      "sources": [
+        {
+          "label": "kt cloud 공식 모집·신청",
+          "url": "https://www.ktcloudaicampus.com/"
+        },
+        {
+          "label": "고용24 훈련 상세",
+          "url": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?crseTracseSe=C0061&tracseId=AIG20260000581133&tracseTme=2&trainstCstmrId=500045581284"
+        },
+        {
+          "label": "12/28 접수 공고",
+          "url": "https://m.onoffmix.com/event/354109"
+        },
+        {
+          "label": "12/9 접수 채널",
+          "url": "https://onoffmix.com/event/354414"
+        }
+      ],
+      "status": "open",
+      "lastVerifiedAt": "2026-12-03"
+    },
+    {
+      "id": "sunnyhacks-jan-2027",
+      "name": "SunnyHacks Jan 2027 · 학생 온라인 해커톤",
+      "category": "hackathon",
+      "fields": [
+        "web",
+        "ai",
+        "hardware",
+        "product"
+      ],
+      "deadline": "2027-02-01",
+      "deadlineTime": "16:45 KST (1/31 23:45 PST)",
+      "location": "글로벌 온라인, 한국에서 참여 가능",
+      "mode": "online",
+      "eligibility": "만 13세 이상 학생. 한국은 Devpost의 표준 제외 지역에 해당하지 않음. 휴학생 학생 자격 증빙은 확인 필요. 학교·학년·졸업 조건 별도 없음.",
+      "team": "개인 또는 최대 4명",
+      "period": "2027/1/15 제작 시작(현지), 1/26 02:00~2/1 16:45 KST 제출 기간",
+      "cost": "무료",
+      "summary": "새해에 사람들의 새로운 시작을 돕는 웹·앱·게임·AI 및 하드웨어 프로젝트를 개발하는 학생 해커톤.",
+      "caution": "학생 한정이므로 휴학생 인정 여부 확인. 등록 가능, 빌드 시작일 전 작업은 주최 규칙 참조. 해외 현장 참석 요구 없음.",
+      "uncertain": true,
+      "sources": [
+        {
+          "label": "Devpost 공식 대회·신청",
+          "url": "https://sunnyhacks-jan-2027.devpost.com/"
+        },
+        {
+          "label": "공식 규칙",
+          "url": "https://sunnyhacks-jan-2027.devpost.com/rules"
+        },
+        {
+          "label": "공식 시간표",
+          "url": "https://sunnyhacks-jan-2027.devpost.com/details/dates"
+        }
+      ],
+      "status": "open",
+      "lastVerifiedAt": "2026-12-03"
+    },
+    {
+      "id": "cognizant-open-agentic-web-2027",
+      "name": "Cognizant Open Agentic Web Challenge",
+      "category": "hackathon",
+      "fields": [
+        "web",
+        "ai"
+      ],
+      "deadline": "2027-01-12",
+      "deadlineTime": "01:00 KST (1/11 08:00 PST)",
+      "location": "글로벌 온라인 Devpost",
+      "mode": "online",
+      "eligibility": "거주국 성년 이상 개인·팀·단체. 한국은 공식 제외 지역에 해당하지 않음. 학생·휴학생 포함, 학년·졸업·대학 제한 없음.",
+      "team": "개인·팀·조직, 상한 공고에 미표기",
+      "period": "2026/11/12~2027/1/12 KST 접수·제출, 1월 심사·결과 발표",
+      "cost": "Devpost 등록 무료. 외부 서비스 비용은 참가 방식에 따라 발생 가능",
+      "summary": "오픈 웹 기술을 바탕으로 AI 에이전트와 연계되는 작동 가능한 웹 사이트를 만들어 제출한다.",
+      "caution": "영어 제출 또는 영어 번역 필요. 해외 현장 참석 요구는 공식 규정에 없음.",
+      "uncertain": false,
+      "sources": [
+        {
+          "label": "Devpost 공식 접수",
+          "url": "https://cognizant-agenticweb.devpost.com/"
+        },
+        {
+          "label": "공식 대회 규칙",
+          "url": "https://cognizant-agenticweb.devpost.com/rules"
+        }
+      ],
+      "status": "open",
+      "lastVerifiedAt": "2026-12-03"
+    },
+    {
+      "id": "slay-hacks-2026",
+      "name": "SLAY HACKS 2026",
+      "category": "hackathon",
+      "fields": [
+        "ai",
+        "web",
+        "product"
+      ],
+      "deadline": "2026-12-26",
+      "deadlineTime": "07:00 KST (12/25 17:00 EST) · Devpost 표기, 본문 12/7과 상이",
+      "location": "글로벌 온라인 Devpost",
+      "mode": "online",
+      "eligibility": "Devpost 자격란 학생 한정. 한국은 표준 제외 지역이 아님. 휴학생의 학생 증빙 및 정확한 연령 기준 확인 필요. 학교·학년·졸업 제한 별도 미표기.",
+      "team": "개인 또는 팀(상한 확인 필요)",
+      "period": "11/7~12/26 KST 제출 일정 표시, 본문 12/7 제출일과 상이",
+      "cost": "참가비 공고에 미표기",
+      "summary": "AI를 활용해 일상이나 사회 문제를 해결하는 프로젝트를 만드는 온라인 해커톤.",
+      "caution": "공식 페이지 상단 마감과 본문 일정에 차이가 있으며 본문은 Devpost 시간표를 우선한다고 안내. 12/7 전에 신청·제출 여부 확인. 해외 방문 요구 없음.",
+      "uncertain": true,
+      "sources": [
+        {
+          "label": "Devpost 공식 등록",
+          "url": "https://slayy-hacks.devpost.com/"
+        },
+        {
+          "label": "대회 공식 일정",
+          "url": "https://slayy-hacks.devpost.com/details/dates"
+        }
+      ],
+      "status": "open",
+      "lastVerifiedAt": "2026-12-03"
+    },
+    {
+      "id": "codefest-305-dec-2026",
+      "name": "305 CodeFest December 2026 · 온라인 세션",
+      "category": "hackathon",
+      "fields": [
+        "web",
+        "ai",
+        "product"
+      ],
+      "deadline": "2027-01-01",
+      "deadlineTime": "13:45 KST (12/31 23:45 EST) · 온라인 세션 일정 별도 확인",
+      "location": "글로벌 온라인 세션 B. 미국 대면 세션 A 선택 불필요",
+      "mode": "online",
+      "eligibility": "거주국 자격을 충족하는 학생, 글로벌 표준 제외지역 외 참가 가능. 한국 가능. 휴학생 증빙, 연령 등 세부 조건 확인 필요. 특정 대학 제한 미표기.",
+      "team": "개인 또는 팀, 보상 항목은 최대 4명 기준. 전체 팀 상한 확인 필요",
+      "period": "12월 대회, 2027/1/1 KST 제출 마감. 온라인 라이브 데모 일정 확인 필요",
+      "cost": "참가비 공고에 미표기",
+      "summary": "학생 참가자가 새로운 소프트웨어 프로젝트를 만들어 시연하는 행사이며 별도 온라인 세션으로 참여 가능하다.",
+      "caution": "온라인 세션을 신청해야 하며 라이브 데모 필요. 미국 현장 세션 상품과 온라인 세션 수상 조건 차이 있음.",
+      "uncertain": true,
+      "sources": [
+        {
+          "label": "Devpost 공식 신청·세션별 요강",
+          "url": "https://305codefestdec2026.devpost.com/"
+        },
+        {
+          "label": "주최기관 공식 세부 안내",
+          "url": "https://codecrunchglobal.vercel.app/hackathons/305-hackathon-series"
+        }
+      ],
+      "status": "open",
+      "lastVerifiedAt": "2026-12-03"
+    },
+    {
+      "id": "seonbom-ai-expo-1-2026",
+      "name": "제1회 선봄 AI 박람회 · AI 서비스·부업 상품 공모전",
+      "category": "contest",
+      "fields": [
+        "ai",
+        "web",
+        "product"
+      ],
+      "deadline": "2026-12-14",
+      "deadlineTime": "마감 시각 확인 필요(KST) · 공고 날짜 기준",
+      "location": "작품 접수·온라인 투표·결과 온라인",
+      "mode": "online",
+      "eligibility": "AI로 만든 서비스나 디지털 상품을 보유한 누구나. 학적·나이·학년·학교·졸업·거주 제한 미표기, 휴학생 지원 가능.",
+      "team": "개인·팀 세부 인원 확인 필요",
+      "period": "12/1~14 출품, 12/15~21 투표, 12/22 결과",
+      "cost": "무료, 회원가입 불필요",
+      "summary": "사용해 볼 수 있는 AI 제작 웹 서비스·디지털 상품의 주소를 제출하고 방문자 투표를 통해 순위를 결정한다.",
+      "caution": "공식 접수 페이지 본문 접근 제한, 모집 안내의 주소와 접수일 확인. 마감 시간·팀 기준 확인.",
+      "uncertain": true,
+      "sources": [
+        {
+          "label": "주최기관 공식 출품 링크",
+          "url": "https://seonbom.com/apply?from=expo"
+        },
+        {
+          "label": "공고 게재본",
+          "url": "https://linkareer.com/activity/368357"
+        },
+        {
+          "label": "상세 안내",
+          "url": "https://hackable.co.kr/project/ai-contest/1661-je-1-hoe-seonbom-ai-bakramhoe-ai-ro-mandeun-seobiseu-bueop-sangpum-gongmojeon-2026"
+        }
+      ],
+      "status": "open",
+      "lastVerifiedAt": "2026-12-03"
+    },
+    {
+      "id": "nexmuse-ai-music-video-2027",
+      "name": "NEXMUSE 2027 글로벌 AI 뮤직비디오 공모전",
+      "category": "contest",
+      "fields": [
+        "ai",
+        "product"
+      ],
+      "deadline": "2026-12-28",
+      "deadlineTime": "23:59 KST · 보완 공고 기준, 공식 FAQ는 날짜 표기",
+      "location": "온라인 YouTube 공개 영상 제출, 시상식 장소 추후 안내",
+      "mode": "online",
+      "eligibility": "국내외 개인·팀. 만 19세 이상은 일반부로 지원하므로 성인 휴학생 가능. 학교·학년·졸업 제한 없음. 성인과 미성년자 혼합 팀 불가.",
+      "team": "개인 또는 팀, 팀 상한 확인 필요",
+      "period": "9/21~12/28 접수, 2027/1/4~11 심사, 1/18 예선 결과, 1/30 시상",
+      "cost": "참가비 공식 안내에서 확인 필요",
+      "summary": "AI 기술을 활용한 뮤직비디오를 만들어 공개 YouTube 영상으로 접수하는 글로벌 창작대회다.",
+      "caution": "시상식 지역·필수 참석 여부와 팀 상한, 참가비, 최종 마감 시각 확인.",
+      "uncertain": true,
+      "sources": [
+        {
+          "label": "공식 공고·참가 신청",
+          "url": "https://nexmuse.kr/"
+        },
+        {
+          "label": "주최기관 공식 FAQ",
+          "url": "https://nexmuse.kr/community/faq"
+        },
+        {
+          "label": "보완 접수 시각",
+          "url": "https://contest.486studio.com/contests/2027/nexmuse-ai-%EB%AE%A4%EC%A7%81%EB%B9%84%EB%94%94%EC%98%A4"
+        }
+      ],
+      "status": "open",
+      "lastVerifiedAt": "2026-12-03"
+    },
+    {
+      "id": "sesac-yangcheon-ai-pm-3-2026",
+      "name": "SeSAC 양천 3기 · 데이터 분석 기반 AI 서비스 기획·PM",
+      "category": "bootcamp",
+      "fields": [
+        "ai",
+        "web",
+        "product"
+      ],
+      "deadline": "2026-12-08",
+      "deadlineTime": "마감 시각 미공개(KST)",
+      "location": "서울 양천 캠퍼스 대면",
+      "mode": "offline",
+      "eligibility": "만 15세 이상 서울시민 및 서울 거소자, 즉시 취업 희망자. 타지역 거주 서울 소재 대학생 등 정원의 일부 별도 선발 경로. 휴학생의 증빙·잔여학기·취업 요건 확인 필요.",
+      "team": "개인 선발 후 프로젝트, 팀 인원 확인 필요",
+      "period": "2026.12.21~2027.03.30",
+      "cost": "교육비 무료, 예치금 반환 조건 있음. 내일배움카드 필요 여부 별도 확인.",
+      "summary": "데이터 분석과 AI 기반 서비스 기획을 학습하고 직접 서비스 프로젝트를 구현하는 인턴 연계 과정이다.",
+      "caution": "이전 양천 묶음 항목의 기획 과정으로, 현재 별도 접수 일정 확인. 휴학 및 거주·취업 조건 확인.",
+      "uncertain": true,
+      "sources": [
+        {
+          "label": "새싹 공식 개별 과정·신청",
+          "url": "https://sesac.seoul.kr/sesac/course/offline/courseDetail.do?crsSn=1462"
+        },
+        {
+          "label": "양천 최초 통합 공고",
+          "url": "https://sesac.seoul.kr/sesac/board/B000000016/postDetailFormLoad.do?pstSn=6488"
+        }
+      ],
+      "status": "open",
+      "lastVerifiedAt": "2026-12-03"
+    },
+    {
+      "id": "joongang-ai-shift-dec-2026",
+      "name": "중앙정보기술인재개발원 AI Shift 서비스 개발자 부트캠프 · 12월 개강",
+      "category": "bootcamp",
+      "fields": [
+        "ai",
+        "web"
+      ],
+      "deadline": "2026-12-14",
+      "deadlineTime": "마감 시각 미공개(KST) · 등록 공고 표기는 개강 이후",
+      "location": "서울 마포구 및 실시간 온라인. 평일 화·수·목 온라인, 토요일 대면",
+      "mode": "hybrid",
+      "eligibility": "AI 서비스에 관심 있는 예비 개발자·전환 희망자. 내일배움카드 발급/소지 필요. 휴학생은 잔여 수업연한 및 실제 출석 가능 여부 확인. 별도 학교·졸업·학년 요건 미표기.",
+      "team": "개인 지원, 팀 프로젝트 인원 확인 필요",
+      "period": "2026.12.08~2027.02.13 총 139시간, 평일 야간 및 토요일",
+      "cost": "총 1,196,230원, 카드 지원 90%, 자부담 10%(약 12만원) 안내.",
+      "summary": "기초 개발 역량을 활용해 AI 서비스 설계·구현·배포를 학습하는 혼합훈련 과정이다.",
+      "caution": "공식 개강 12/8, 링커리어 접수란 12/14로 상이. 개강 전에 실제 모집·합류 가능 여부 문의. 카드 및 휴학 요건 확인.",
+      "uncertain": true,
+      "sources": [
+        {
+          "label": "기관 공식 강의 시간표·신청",
+          "url": "https://choongang.co.kr/allclass.do"
+        },
+        {
+          "label": "기관 등록 과정 공고",
+          "url": "https://linkareer.com/activity/360439"
+        },
+        {
+          "label": "고용24 카드 안내",
+          "url": "https://m.work24.go.kr/hr/h/a/1100/selectIssuGudn.do"
+        }
+      ],
+      "status": "open",
+      "lastVerifiedAt": "2026-12-03"
     }
   ],
   "updateMode": "scheduled",
@@ -5467,8 +5988,16 @@
     "timeZone": "Asia/Seoul",
     "anchorAt": "2026-11-06T09:00:00+09:00"
   },
-  "lastResearchAt": "2026-11-30T00:32:06.000Z",
+  "lastResearchAt": "2026-12-03T00:42:21.000Z",
   "updateHistory": [
+    {
+      "date": "2026-12-03",
+      "kind": "research",
+      "summary": "신규 14개 · 변경 15개 · 모집 종료 15개. YAPP·프로그래머스 백엔드 심화 등 신규 모집과 새싹 과정 연장·재모집, FRONTIER 일정 변경 반영.",
+      "added": 14,
+      "changed": 15,
+      "closed": 15
+    },
     {
       "date": "2026-11-30",
       "kind": "research",
