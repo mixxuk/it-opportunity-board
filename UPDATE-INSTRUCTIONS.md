@@ -11,11 +11,11 @@ This file describes the data contract for the user's authorized recurring resear
 
 ## Research
 
-Research IT hackathons, bootcamps and contests broadly, across all technical fields. Include activities accessible to university students or students on leave in Seoul, Gyeonggi, or online from South Korea. Distinguish application online from actual required attendance. Exclude new entries requiring attendance outside the allowed regions; keep uncertain attendance cases clearly marked. Verify Korean participation restrictions for international online events.
+Research IT hackathons, bootcamps, contests and inter-university IT/development clubs broadly, across all technical fields. Include activities accessible to university students or students on leave in Seoul, Gyeonggi, or online from South Korea. Distinguish application online from actual required attendance. Exclude new entries requiring attendance outside the allowed regions; keep uncertain attendance cases clearly marked. Verify Korean participation restrictions for international online events.
 
 Use organizer announcements and current rules first; supplement with university notices, Dacon, Devpost, Linkareer, Wevity, Thinkgood, OnOffMix and Dev-Event. Revisit current active sources; look for new opportunities. Do not infer a future edition or silently change a year. Do not assume every possible event was found.
 
-Check deadline date/time in Asia/Seoul, eligibility for students on leave, remaining semesters, graduation conditions, school/region/age restrictions, team size, cost, dates, location and mandatory attendance. For bootcamps also check training-card/KDT conditions and full-time attendance. Summaries should be 1–2 Korean sentences.
+Check deadline date/time in Asia/Seoul, eligibility for students on leave, remaining semesters, graduation conditions, school/region/age restrictions, team size, cost, dates, location and mandatory attendance. For bootcamps also check training-card/KDT conditions and full-time attendance. For clubs, check official recruitment pages for SOPT, YAPP, DND, CMC, UMC (including Soongsil), Mash-Up, DEPROMEET, COTATO, KUSITMS, IT's TIME, Pirogramming, Prography, ZECT, DDD, 9oormthon UNIV, Cloud Club, NEXTERS and other clubs. Check recruitment cohort, specific positions and tech stacks (especially Java/Spring backend), leave-of-absence eligibility, university restrictions, mandatory attendance, activity period, fees/deposit, team projects, code review and deployment experience, selection process. Monitor future recruitment without inferring dates or listing closed cohorts as active. Summaries should be 1–2 Korean sentences.
 
 ## Catalog contract
 
@@ -29,7 +29,7 @@ Each item retains these required fields:
 |---|---|
 | id | Stable ASCII slug, lowercase letters/digits/underscore/hyphen, max 80 characters; preserve existing IDs |
 | name, summary, eligibility | Nonempty Korean strings; proper names may be in their original language |
-| category | `hackathon`, `bootcamp`, or `contest` |
+| category | `hackathon`, `bootcamp`, `contest`, or `club` |
 | fields | Nonempty array from `ai`, `web`, `cloud`, `security`, `product`, `hardware` |
 | deadline | Valid YYYY-MM-DD; date-only cutoffs must not invent a time |
 | deadlineTime | Korean explanatory string; for known times start with HH:mm in KST |
