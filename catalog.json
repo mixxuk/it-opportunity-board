@@ -5979,6 +5979,168 @@
       ],
       "status": "open",
       "lastVerifiedAt": "2026-12-03"
+    },
+    {
+      "category": "club",
+      "status": "open",
+      "lastVerifiedAt": "2026-12-06",
+      "id": "dnd-16",
+      "name": "DND 16기 개발자·디자이너 모집",
+      "fields": [
+        "web",
+        "product"
+      ],
+      "deadline": "2026-12-07",
+      "deadlineTime": "00:00 KST (12/6 밤 종료)",
+      "location": "전국 온라인 참여 가능 · 팀 모임 자율",
+      "mode": "online",
+      "eligibility": "연령·직업 제한 없음(휴학생 가능). 개인 프로젝트를 진행할 수 있는 수준의 기술 숙련도 필요.",
+      "summary": "8주간 개발자·디자이너가 팀을 이뤄 웹·앱 사이드 프로젝트를 완성합니다. 백엔드 20명 선발 예정, 기술스택은 팀 내 협의.",
+      "team": "6명 (프론트 2, 백엔드 2, 디자인 2) · 개인 지원",
+      "period": "8주 · 겨울 기수 1~2월 활동, OT/중간/최종 발표",
+      "cost": "무료",
+      "caution": "공식 모집 마감은 12월 7일 00:00이므로 12월 6일 중 지원해야 함. 평균 주 4~6일 활동 시간 고려. 세부 16기 활동일 및 기술스택 확인.",
+      "uncertain": false,
+      "sources": [
+        {
+          "label": "DND 공식 홈페이지 · 모집 일정 및 FAQ",
+          "url": "https://dnd.ac/"
+        }
+      ]
+    },
+    {
+      "category": "club",
+      "status": "open",
+      "lastVerifiedAt": "2026-12-06",
+      "id": "plot-4-2026",
+      "name": "PLOT(플롯) 4기",
+      "fields": [
+        "ai"
+      ],
+      "deadline": "2026-12-13",
+      "deadlineTime": "23:59 KST",
+      "location": "서울 주요 대학가",
+      "mode": "offline",
+      "eligibility": "서울·수도권 대학생 및 휴학생, 전공과 코딩 경험 무관.",
+      "summary": "Python 기반 데이터 분석 스터디, 실습 프로젝트 및 공모전 도전과 포트폴리오 제작.",
+      "team": "숙련도 및 관심 분야별 분반",
+      "period": "2026년 12월 말~2027년 6월 · 주 1회 정기 스터디 및 조별 활동",
+      "cost": "회비 없음",
+      "caution": "모집 인원은 공고 상단 25명, 상세 30명으로 상이하므로 원문 확인.",
+      "uncertain": true,
+      "sources": [
+        {
+          "label": "운영진 모집 공고",
+          "url": "https://linkareer.com/activity/367951"
+        },
+        {
+          "label": "홈페이지",
+          "url": "https://univ-plot.site"
+        }
+      ]
+    },
+    {
+      "category": "club",
+      "status": "open",
+      "lastVerifiedAt": "2026-12-06",
+      "id": "oneclick-union-winter-2026",
+      "name": "원클릭 유니온 겨울방학 추가 기수",
+      "fields": [
+        "web",
+        "ai",
+        "product"
+      ],
+      "deadline": "2026-12-20",
+      "deadlineTime": "공고 플랫폼 기준 · 마감 시각 미공개",
+      "location": "서울 강남·홍대·신도림 등 스터디룸",
+      "mode": "offline",
+      "eligibility": "수도권 대학(원) 재학·휴학생, 전공·경험 무관. 학교당 최대 5명.",
+      "summary": "AI를 활용한 웹·앱 제작 및 서비스 배포를 목표로 하는 바이브 코딩 모임. 직접 백엔드 구현 중심은 아님.",
+      "team": "30명 모집 · 개인 지원",
+      "period": "격주 토요일 오후, 6회(약 3개월)",
+      "cost": "회비 없음 · 대관료 N분의 1 · AI 구독 선택",
+      "caution": "실제 지원 마감 시각 및 겨울 참여 일정 확인 필요. 서버 개발 역량을 기르려면 직접 구현 중심 동아리 우선.",
+      "uncertain": true,
+      "sources": [
+        {
+          "label": "운영진 모집 공고",
+          "url": "https://linkareer.com/activity/355920"
+        },
+        {
+          "label": "홈페이지",
+          "url": "https://oneclick-link.vercel.app/"
+        }
+      ]
+    },
+    {
+      "category": "club",
+      "status": "open",
+      "lastVerifiedAt": "2026-12-06",
+      "id": "df-winter-2027",
+      "name": "DF(Data First) 2027 겨울 시즌",
+      "fields": [
+        "ai"
+      ],
+      "deadline": "2026-12-23",
+      "deadlineTime": "23:59 KST",
+      "location": "서울 소재 대학 강의실 및 강남역 스터디룸",
+      "mode": "offline",
+      "eligibility": "서울권 활동 가능 대학 재·휴학생. Python 데이터분석/AI 프로젝트 참여 역량, 6개월 이상 활동 가능해야 함.",
+      "summary": "연습·실전 데이터 분석/AI 프로젝트 또는 논문 작성 정기 세션에 참여하고 경진대회 등을 준비합니다.",
+      "team": "약 10명 모집 · 프로젝트/논문 활동 선택",
+      "period": "2026.12.31부터 6개월 이상 · 방학 목 17시/학기 중 목 19시",
+      "cost": "시즌당 약 2.5만원",
+      "caution": "Python 실전 역량 조건과 6개월 일정 확인.",
+      "uncertain": false,
+      "sources": [
+        {
+          "label": "운영진 모집 공고",
+          "url": "https://linkareer.com/activity/351152"
+        },
+        {
+          "label": "공식 홈페이지",
+          "url": "https://www.dfisdatafirst.com/"
+        },
+        {
+          "label": "지원서",
+          "url": "https://forms.gle/iNz6XoF19Y4giU1x6"
+        }
+      ]
+    },
+    {
+      "category": "club",
+      "status": "open",
+      "lastVerifiedAt": "2026-12-06",
+      "id": "tobigs-27-2026",
+      "name": "투빅스(TOBIG’s) 27기",
+      "fields": [
+        "ai"
+      ],
+      "deadline": "2026-12-27",
+      "deadlineTime": "23:59 KST (59초까지)",
+      "location": "서울 소재 대학 강의실",
+      "mode": "offline",
+      "eligibility": "1년간 성실히 활동할 수 있는 대학(원)생. 휴학생 자격 명시 없음(확인 필요).",
+      "summary": "AI·데이터 정규 세션 및 DE/DA/AI 심화 세션, 팀 컨퍼런스 프로젝트와 데이터톤을 진행합니다.",
+      "team": "정규 트랙 및 심화 팀별 활동 · 개인 지원",
+      "period": "2027년 1월~2028년 1월 · 격주 토 14~18시 정규 세션, 나머지 주 심화 세션",
+      "cost": "학기당 5만원 + 보증금 1만원",
+      "caution": "2027.1.9 OT와 1.30 컨퍼런스 오프라인 참석 필수. 휴학생 자격 확인 필요.",
+      "uncertain": true,
+      "sources": [
+        {
+          "label": "27기 모집 공고",
+          "url": "https://linkareer.com/activity/367789"
+        },
+        {
+          "label": "공식 모집 Notion",
+          "url": "https://pentagonal-howler-e2a.notion.site/tobigs27"
+        },
+        {
+          "label": "홈페이지",
+          "url": "https://www.datamarket.ai.kr/"
+        }
+      ]
     }
   ],
   "updateMode": "scheduled",
@@ -5990,6 +6152,14 @@
   },
   "lastResearchAt": "2026-12-03T00:42:21.000Z",
   "updateHistory": [
+    {
+      "date": "2026-12-06",
+      "kind": "setup",
+      "summary": "연합 개발 동아리 카테고리 추가 및 동아리 공고 5건 별도 조사·등록. 기존 행사 전체 재조사일은 유지.",
+      "added": 5,
+      "changed": 0,
+      "closed": 0
+    },
     {
       "date": "2026-12-03",
       "kind": "research",
