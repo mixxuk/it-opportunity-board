@@ -10,7 +10,7 @@ export function validateCatalog(value) {
     ids.add(item.id);
     for (const key of ['name','summary','eligibility','deadlineTime','location','team','period','cost','caution']) if (typeof item[key] !== 'string') fail(key);
     if (!item.name.trim() || !item.summary.trim() || !item.eligibility.trim()) fail('empty content');
-    if (!['hackathon','bootcamp','contest'].includes(item.category) || !['online','offline','hybrid'].includes(item.mode)) fail('category or mode');
+    if (!['hackathon','bootcamp','contest','club'].includes(item.category) || !['online','offline','hybrid'].includes(item.mode)) fail('category or mode');
     if (!isDate(item.deadline) || typeof item.uncertain !== 'boolean') fail('deadline or uncertain');
     if (!Array.isArray(item.fields) || !item.fields.length || !item.fields.every(key=>['ai','web','cloud','security','product','hardware'].includes(key))) fail('fields');
     if (!Array.isArray(item.sources) || !item.sources.length || item.sources.some(source=>typeof source.label !== 'string' || typeof source.url !== 'string' || !source.url.startsWith('https://') || new URL(source.url).protocol !== 'https:')) fail('sources');
