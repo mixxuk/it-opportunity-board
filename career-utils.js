@@ -131,7 +131,7 @@ export function selectCompanies(data,{view='all',query='',status='',region='',st
   return companies.sort(sort==='name'?byName:sort==='checked'?byChecked:byPriority);
 }
 export async function loadCareers({fetcher=fetch,now=Date.now()}={}) {
-  const paths=['https://raw.githubusercontent.com/minuk1749/it-opportunity-board/main/careers.json?t='+Math.floor(now/60000),'./careers.json'];
+  const paths=['https://raw.githubusercontent.com/mixxuk/it-opportunity-board/main/careers.json?t='+Math.floor(now/60000),'./careers.json'];
   let error;
   for(let i=0;i<paths.length;i++){
     try{

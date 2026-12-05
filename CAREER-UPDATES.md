@@ -1,7 +1,7 @@
 # 산업기능요원 채용 조사 → 사이트 갱신
 
-대상 저장소: minuk1749/it-opportunity-board, main
-사이트: https://raw.githack.com/minuk1749/it-opportunity-board/main/index.html#/careers
+대상 저장소: mixxuk/it-opportunity-board, main
+사이트: https://raw.githack.com/mixxuk/it-opportunity-board/main/index.html#/careers
 
 채용은 기존 매주 월요일 오전 9시 전후(한국시간) 일정으로 실행한다. 행사 조사(3일마다)와 별도이며 일정 변경·중복 작업 생성은 하지 않는다.
 

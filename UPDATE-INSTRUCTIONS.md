@@ -4,7 +4,7 @@ This file describes the data contract for the user's authorized recurring resear
 
 ## Destination and access
 
-- Repository: `minuk1749/it-opportunity-board`, branch `main`, data file `catalog.json`.
+- Repository: `mixxuk/it-opportunity-board`, branch `main`, data file `catalog.json`.
 - Use the connected GitHub app, not a browser login, personal computer, local filesystem, or token embedded in code. The update must work with the website closed.
 - Read this file and the current `catalog.json` from GitHub at the start of each run. Retain the returned file blob SHA for an optimistic update. Do not use a previous chat's copy as the current baseline.
 - Existing recurring schedule: every three days from 2026-11-06, approximately 09:00 Asia/Seoul. The schedule is managed by ChatGPT, not by the visitor's browser or a GitHub cron file.
@@ -71,7 +71,7 @@ Count meaningful event changes, not mere timestamp changes. Top-level `note` sho
 
 ## Website delivery
 
-The stable preview is https://raw.githack.com/minuk1749/it-opportunity-board/main/index.html . The frontend fetches the public GitHub `main/catalog.json` directly first, with a same-site fallback. It checks for new data when loaded, every five minutes while visible and not editing/searching, and when the tab becomes visible again. Source-proxy caches can briefly delay code changes. Routine catalog updates require no site rebuild. If GitHub Pages is enabled later, the same data source works there.
+The stable preview is https://raw.githack.com/mixxuk/it-opportunity-board/main/index.html . The frontend fetches the public GitHub `main/catalog.json` directly first, with a same-site fallback. It checks for new data when loaded, every five minutes while visible and not editing/searching, and when the tab becomes visible again. Source-proxy caches can briefly delay code changes. Routine catalog updates require no site rebuild. If GitHub Pages is enabled later, the same data source works there.
 
 The displayed next time is an approximate schedule derived from the saved three-day anchor, not proof that a background run succeeded. A missed update is flagged after 24 hours. Preserve the last good data on malformed JSON or network failure. Do not modify site code or scheduling configuration during ordinary research runs.
 

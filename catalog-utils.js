@@ -46,7 +46,7 @@ export function updateIsOverdue(catalog,now=Date.now()) {
   return due>=Date.parse(catalog.automation.anchorAt) && now-due>86400000 && last<due;
 }
 export async function loadCatalog({fetcher=fetch,now=Date.now()}={}) {
-  const paths=[`https://raw.githubusercontent.com/minuk1749/it-opportunity-board/main/catalog.json?t=${Math.floor(now/60000)}`,'./catalog.json'];
+  const paths=[`https://raw.githubusercontent.com/mixxuk/it-opportunity-board/main/catalog.json?t=${Math.floor(now/60000)}`,'./catalog.json'];
   let lastError;
   for(let i=0;i<paths.length;i++) {
     try {

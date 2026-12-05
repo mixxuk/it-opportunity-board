@@ -26,7 +26,7 @@ test('invalid updates are rejected before rendering',()=>{
 test('latest repository data is preferred over cached site data',async()=>{
   const calls=[];
   const result=await loadCatalog({now:0,fetcher:async(url,options)=>{calls.push({url,options});return {ok:true,json:async()=>data};}});
-  assert.equal(result.fallback,false);assert.equal(calls.length,1);assert(calls[0].url.startsWith('https://raw.githubusercontent.com/minuk1749/it-opportunity-board/main/catalog.json'));assert.equal(calls[0].options.cache,'no-store');
+  assert.equal(result.fallback,false);assert.equal(calls.length,1);assert(calls[0].url.startsWith('https://raw.githubusercontent.com/mixxuk/it-opportunity-board/main/catalog.json'));assert.equal(calls[0].options.cache,'no-store');
 });
 test('a network or malformed-data failure safely falls back',async()=>{
   let calls=0;
