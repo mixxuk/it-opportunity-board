@@ -1,9 +1,9 @@
 {
-  "revision": 8,
-  "updatedAt": "2026-12-09T03:35:46+09:00",
+  "revision": 9,
+  "updatedAt": "2026-12-09T04:56:04+09:00",
   "lastResearchDate": "2026-12-09",
   "importedAt": "2026-10-28",
-  "coverage": "병무청 산업기능요원 정보처리·게임S/W·애니메이션·통신기기·영상게임 5개 업종 801개 사업장을 지역별로 대조했다. 기존 희망지역 및 판교 판별용 성남 사업장 612곳 중 보충역 배정 필터에 포함된 512곳(지역 일치 465, 판교권 도로 28, 성남 추가 확인 19)을 회사명별로 검색했다. 병역일터 전체 채용 목록 485건을 대조하고 기업 채용 페이지·공식 접수처·공개 채용공고와 보충역 박람회의 직무 및 신입 급여를 확인했다. 512곳 중 자사 홈페이지나 회사가 지정한 채용 경로를 열어 링크를 제공한 곳은 467곳이다. 나머지 45곳은 자사 채용 경로를 직접 확인하지 못했다. 병역일터나 구인 사이트에서 확인한 직무는 별도로 수록했다. 명부는 사업장 단위이며 실제 직무·신입 모집·신규 편입과 별개다. 성남 주소만으로 판교 근무를 확정하지 않았다. 급여는 신입 공고 제시액이고 상여·학력 조건은 원문 표기를 따랐다.",
+  "coverage": "병무청 산업기능요원 정보처리·게임S/W·애니메이션·통신기기·영상게임 5개 업종 801개 사업장을 지역별로 대조했다. 기존 희망지역 및 판교 판별용 성남 사업장 612곳 중 보충역 배정 필터에 포함된 512곳(지역 일치 465, 판교권 도로 28, 성남 추가 확인 19)을 회사명별로 검색했다. 병역일터 전체 채용 목록 485건을 대조하고 기업 채용 페이지·공식 접수처·공개 채용공고와 보충역 박람회의 직무 및 신입 급여를 확인했다. 512곳 중 자사 홈페이지나 회사가 지정한 채용 경로를 열어 링크를 제공한 곳은 467곳이다. 나머지 45곳은 자사 채용 경로를 직접 확인하지 못했다. 병역일터나 구인 사이트에서 확인한 직무는 별도로 수록했다. 명부는 사업장 단위이며 실제 직무·신입 모집·신규 편입과 별개다. 성남 주소만으로 판교 근무를 확정하지 않았다. 급여는 신입 공고 제시액이고 상여·학력 조건은 원문 표기를 따랐다.\n초봉 금액이 비어 있던 145곳의 신입 공고와 기업별 초임 자료를 검색해 59곳에 금액을 추가했다. 채용 카드 163곳 중 해당 직무 신입 제시액 19곳, 과거 공고·기업 전체 등 참고 초봉 58곳, 금액 미확인 86곳이다. 금액의 적용 연도와 조회일을 구분했다. 스타트업 68곳 중 62곳은 비교할 수 있는 공개 투자 단계를 확인했다. 투자 라운드는 직원 수가 아닌 공개 투자 이력을 뜻한다.",
   "companies": [
     {
       "id": "mg",
@@ -47,7 +47,13 @@
         "hiring": "dated",
         "hiringUrl": "https://xn--ok0bo8ff0e5b053afmbh9mnllikartl1bhh4rt9es73a8hflz9b.kr/pages/job_detail.php?id=247",
         "hiringChecked": "2026-12-09",
-        "hiringUntil": "2026-12-11"
+        "hiringUntil": "2026-12-11",
+        "funding": {
+          "stage": "seed",
+          "label": "시드 (2017.03)",
+          "source": "https://thevc.kr/mgsolutions/fundings",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -293,11 +299,18 @@
         "roleType": "mixed",
         "classificationNote": "좀비고등학교 등 자체 게임을 제작·운영하며 게임 클라이언트와 서버를 함께 모집한다.",
         "evidenceUrl": "https://www.innoforest.co.kr/company/CP00017693/%EC%96%B4%EC%8D%B8%ED%94%BC%EC%8A%A4",
-        "segment": "other",
+        "segment": "startup",
         "segmentEvidenceUrl": "https://thevc.kr/awesomepiece",
         "hiring": "open",
         "hiringUrl": "https://recruit.awesomepiece.com/jobs/industrial-technical-personnel",
-        "hiringChecked": "2026-12-09"
+        "hiringChecked": "2026-12-09",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "pre-A",
+          "label": "프리 A (2010년, THE VC)",
+          "source": "https://thevc.kr/awesomepiece/fundings",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -340,7 +353,14 @@
         "segmentEvidenceUrl": "https://thevc.kr/fetching",
         "hiring": "until-filled",
         "hiringChecked": "2026-12-09",
-        "hiringUrl": "https://www.rallit.com/positions/3063/페칭-패션-플랫폼-node-js-백엔드-개발자-주니어-보충역"
+        "hiringUrl": "https://www.rallit.com/positions/3063/페칭-패션-플랫폼-node-js-백엔드-개발자-주니어-보충역",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "pre-A",
+          "label": "프리 A (2021.04)",
+          "source": "https://thevc.kr/fetching/fundings",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -401,7 +421,14 @@
         "evidenceUrl": "https://thevc.kr/nudgehealthcare",
         "segment": "startup",
         "segmentEvidenceUrl": "https://thevc.kr/nudgehealthcare",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "B",
+          "label": "시리즈 B (2024.07)",
+          "source": "https://thevc.kr/nudgehealthcare/fundings",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -444,7 +471,13 @@
         "segmentEvidenceUrl": "https://ansancci.korcham.net/file/dext5uploaddata/2026/%E2%98%85MotorSense%20%EC%A0%9C%ED%92%88%EC%86%8C%EA%B0%9C%EC%84%9C_v2.0.pdf#page=4",
         "hiring": "open",
         "hiringUrl": "https://epapyruscareer.oopy.io/20ebf070-3d09-8041-8b48-fe96d6984ea7",
-        "hiringChecked": "2026-12-09"
+        "hiringChecked": "2026-12-09",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,840만원 · 잡코리아 기업 신입사원 초임 (직무·자료 연도 미표기)",
+          "source": "https://www.jobkorea.co.kr/company/43670006/salary/",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -477,7 +510,13 @@
         "evidenceUrl": "https://data.kosw.or.kr/egovdata/cop/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000071&nttId=4734",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/eactive",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "salary": {
+          "label": "2,800~3,000만원 · 2026 보충역 Java 신입, 이공계 대졸 이상 · 퇴직연금",
+          "source": "https://xn--ok0bo8ff0e5b053afmbh9mnllikartl1bhh4rt9es73a8hflz9b.kr/pages/job_detail.php?id=312",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -521,7 +560,13 @@
         "hiring": "dated",
         "hiringUrl": "https://work.mma.go.kr/caisBYIS/search/cygonggogeomsaekView.do?byjjeopche_cd=120120182&cygonggo_no=2000000435903",
         "hiringChecked": "2026-12-09",
-        "hiringUntil": "2026-12-31"
+        "hiringUntil": "2026-12-31",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "2,800만원 · 잡코리아 기업 대졸 초임 (직무·자료 연도 미표기)",
+          "source": "https://www.jobkorea.co.kr/Company/1648015/Salary?C_IDX=4444",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -602,7 +647,13 @@
         "roleType": "other",
         "classificationNote": "고객사별 ERP 구축과 시스템 운영·유지보수를 제공한다.",
         "evidenceUrl": "https://www.bosystems.co.kr/about.jsp",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,000만~3,200만원 · 2026년 보충역 ERP 신입 개발·유지보수 공고. 대학 휴학 이상, 11월 30일 마감",
+          "source": "https://ksearch.co.kr/job/2000001531900",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -647,7 +698,14 @@
         "evidenceUrl": "https://thevc.kr/branchandbound",
         "segment": "startup",
         "segmentEvidenceUrl": "https://thevc.kr/branchandbound",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "seed",
+          "label": "시드 (2022.05)",
+          "source": "https://thevc.kr/branchandbound/fundings",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -699,7 +757,14 @@
         "hiring": "dated",
         "hiringUrl": "https://work.mma.go.kr/caisBYIS/search/cygonggogeomsaekView.do?byjjeopche_cd=120260082&cygonggo_no=2000001549321",
         "hiringChecked": "2026-12-09",
-        "hiringUntil": "2026-12-31"
+        "hiringUntil": "2026-12-31",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "seed",
+          "label": "시드 (2026.05)",
+          "source": "https://thevc.kr/asteromorph/fundings",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -747,7 +812,13 @@
         "hiring": "dated",
         "hiringChecked": "2026-12-09",
         "hiringUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50208561",
-        "hiringUntil": "2026-12-19"
+        "hiringUntil": "2026-12-19",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,400만원 · 잡코리아 기업 대졸 초임 (직무·자료 연도 미표기)",
+          "source": "https://m.jobkorea.co.kr/company/43377585?Oem_Code=C1",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -782,7 +853,19 @@
         "segmentEvidenceUrl": "https://thevc.kr/codeit?source=ranking",
         "hiring": "rolling",
         "hiringChecked": "2026-12-09",
-        "hiringUrl": "https://careers.codeit.com/c/VhocmZxWah?back=true"
+        "hiringUrl": "https://careers.codeit.com/c/VhocmZxWah?back=true",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "pre-IPO",
+          "label": "프리 IPO (2025.09)",
+          "source": "https://thevc.kr/codeit/fundings",
+          "asOf": "2026-12-09"
+        },
+        "salaryReference": {
+          "label": "3,104만원 · 잡코리아 기업 대졸 초임 (직무·자료 연도 미표기)",
+          "source": "https://www.jobkorea.co.kr/company/45190814/Info",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -881,7 +964,13 @@
         "hiring": "dated",
         "hiringUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50487588",
         "hiringChecked": "2026-12-07",
-        "hiringUntil": "2027-01-04"
+        "hiringUntil": "2027-01-04",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,400만원 · 잡코리아 기업 대졸 초임 (직무·자료 연도 미표기)",
+          "source": "https://www.jobkorea.co.kr/company/43376824",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -963,7 +1052,8 @@
         "roleType": "backend",
         "classificationNote": "에듀테크 솔루션 개발사이며 과거 백엔드 채용 이력을 추적한다.",
         "evidenceUrl": "https://www.nextlearn.kr/ko",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -992,7 +1082,19 @@
         "segment": "startup",
         "segmentEvidenceUrl": "https://thevc.kr/uniquegoodcompany",
         "roleType": "backend",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "A",
+          "label": "시리즈 A (2022.05)",
+          "source": "https://thevc.kr/uniquegoodcompany/fundings",
+          "asOf": "2026-12-09"
+        },
+        "salaryReference": {
+          "label": "4,000만원 · 잡코리아 기업 대졸 초임 (직무·자료 연도 미표기)",
+          "source": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/34084365",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -1024,7 +1126,8 @@
         "evidenceUrl": "https://www.jobkorea.co.kr/company/42134779",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/dejay",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -1095,7 +1198,19 @@
         "segmentEvidenceUrl": "https://thevc.kr/paytalab",
         "hiring": "rolling",
         "hiringUrl": "https://recruit.passorder.co.kr/c/XZ4WHRTjx8",
-        "hiringChecked": "2026-12-09"
+        "hiringChecked": "2026-12-09",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "B",
+          "label": "시리즈 B (2022.02)",
+          "source": "https://thevc.kr/paytalab/fundings",
+          "asOf": "2026-12-09"
+        },
+        "salaryReference": {
+          "label": "3,194만원 · 자소설닷컴 기업 전체 초봉(공공데이터 기반). 적용 연도·직무 미표기",
+          "source": "https://jasoseol.com/companies/15296",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -1128,7 +1243,19 @@
         "evidenceUrl": "https://buzzni.com/",
         "segment": "startup",
         "segmentEvidenceUrl": "https://thevc.kr/buzzni",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "A",
+          "label": "시리즈 A (2015.06, 단계 확인된 투자)",
+          "source": "https://thevc.kr/buzzni/fundings",
+          "asOf": "2026-12-09"
+        },
+        "salaryReference": {
+          "label": "약 5,000만원 · 2022.05 개발 직군 신입 공채, 회사 발표",
+          "source": "https://buzzni.com/news/329",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -1165,7 +1292,8 @@
         "evidenceUrl": "https://corp.gamen.com/company/introduce",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/gamen",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -1193,7 +1321,19 @@
         "evidenceUrl": "https://kr.linkedin.com/company/yolocorp",
         "segment": "startup",
         "segmentEvidenceUrl": "https://thevc.kr/yolo",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "A",
+          "label": "시리즈 A (2022.06)",
+          "source": "https://thevc.kr/yolo/fundings",
+          "asOf": "2026-12-09"
+        },
+        "salaryReference": {
+          "label": "2,800만원 · 잡코리아 기업 대졸 초임 (직무·자료 연도 미표기)",
+          "source": "https://m.jobkorea.co.kr/Recruit/Co_Read/C/30296565",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -1224,7 +1364,14 @@
         "segmentEvidenceUrl": "https://thevc.kr/tickle",
         "hiring": "closed",
         "hiringChecked": "2026-12-09",
-        "hiringUrl": "https://www.wanted.co.kr/wd/63780"
+        "hiringUrl": "https://www.wanted.co.kr/wd/63780",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "pre-A",
+          "label": "프리 A (2021.07)",
+          "source": "https://thevc.kr/tickle/fundings",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -1259,7 +1406,14 @@
         "roleType": "backend",
         "hiring": "closed",
         "hiringChecked": "2026-12-09",
-        "hiringUrl": "https://www.wanted.co.kr/wd/227156"
+        "hiringUrl": "https://www.wanted.co.kr/wd/227156",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "seed",
+          "label": "시드 (2020.06)",
+          "source": "https://thevc.kr/standbylab/fundings",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -1292,7 +1446,8 @@
         "evidenceUrl": "https://www.gala.biz/ko",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/galalab",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -1375,7 +1530,8 @@
         "hiring": "dated",
         "hiringUrl": "https://work.mma.go.kr/caisBYIS/search/cygonggogeomsaekView.do?byjjeopche_cd=120190476&cygonggo_no=2000001558889",
         "hiringChecked": "2026-12-09",
-        "hiringUntil": "2026-12-31"
+        "hiringUntil": "2026-12-31",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -1399,7 +1555,8 @@
         "evidenceUrl": "https://www.nexol.co.kr/ko/",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/nexolsystem",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -1423,7 +1580,8 @@
         "segment": "other",
         "evidenceUrl": "https://md-x.ai/company/about/mdx",
         "segmentEvidenceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50340486",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -1468,7 +1626,19 @@
         "evidenceUrl": "https://thevc.kr/aiderx",
         "segment": "startup",
         "segmentEvidenceUrl": "https://thevc.kr/aiderx",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "pre-A",
+          "label": "프리 시리즈 A (2026.01)",
+          "source": "https://www.mt.co.kr/future/2026/01/13/2026011309355651736",
+          "asOf": "2026-12-09"
+        },
+        "salaryReference": {
+          "label": "5,000만원 · 2026년 마감된 주니어 SW 엔지니어 공고. 신입·경력 2년 이하에 단일 금액 표기, 주 40시간",
+          "source": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=54309987",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -1513,7 +1683,8 @@
         "evidenceUrl": "https://www.mobilio.io/ko/",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/mobilio",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -1552,7 +1723,8 @@
         "evidenceUrl": "https://thevc.kr/pksecurity",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/pksecurity",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -1600,7 +1772,8 @@
         "evidenceUrl": "https://www.droneshowkorea.com/file/DroneShowKorea2024_Directorybook.pdf#page=79",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/wipco",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -1639,7 +1812,8 @@
         "evidenceUrl": "https://wapeople.kr/about",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/wapeople",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -1673,9 +1847,16 @@
         "business": "product",
         "classificationNote": "댄스 생성 모델을 웹앱·API·플러그인으로 제공한다.",
         "evidenceUrl": "https://aws.amazon.com/ko/blogs/tech/mvnt-event-driven-music-to-dance-ai-infrastructure/",
-        "segment": "other",
-        "segmentEvidenceUrl": "https://thevc.kr/mvnt",
-        "hiring": "unverified"
+        "segment": "startup",
+        "segmentEvidenceUrl": "https://www.mt.co.kr/future/2024/05/21/2024052113542553010",
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "seed",
+          "label": "시드 (2024.05)",
+          "source": "https://www.mt.co.kr/future/2024/05/21/2024052113542553010",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -1716,7 +1897,13 @@
         "evidenceUrl": "https://www.pivotbridge.net/home",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/pivotbridge",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,100만원 · 잡코리아 기업정보 대졸초임 (적용연도·직무 미표기)",
+          "source": "https://www.jobkorea.co.kr/company/49039462",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -1761,7 +1948,13 @@
         "evidenceUrl": "https://linkareer.com/terms",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/linkareer",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,450만원 · 잡코리아 기업정보 대졸초임 (적용연도·직무 미표기)",
+          "source": "https://www.jobkorea.co.kr/Company/1481296",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -1801,7 +1994,13 @@
         "evidenceUrl": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/kimthmr",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/adcream",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,259만원 · 잡코리아 기업정보 대졸초임 (적용연도·직무 미표기)",
+          "source": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/kimthmr",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -1846,7 +2045,14 @@
         "evidenceUrl": "https://thevc.kr/lrhr",
         "segment": "startup",
         "segmentEvidenceUrl": "https://thevc.kr/lrhr",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "A",
+          "label": "시리즈 A (2026.10)",
+          "source": "https://thevc.kr/lrhr/fundings",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -1895,7 +2101,19 @@
         "evidenceUrl": "https://thevc.kr/willog",
         "segment": "startup",
         "segmentEvidenceUrl": "https://thevc.kr/willog",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,360만원 · 잡코리아 기업정보 대졸초임 (적용연도·직무 미표기)",
+          "source": "https://www.jobkorea.co.kr/recruit/co_read/c/willog0524",
+          "asOf": "2026-12-09"
+        },
+        "funding": {
+          "stage": "B",
+          "label": "시리즈 B-2 (2026.05)",
+          "source": "https://blog.willog.io/spotlight/%EC%9C%8C%EB%A1%9C%EA%B7%B8-spotlight-vol20/",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -1948,7 +2166,14 @@
         "evidenceUrl": "https://www.wanted.co.kr/wd/387640",
         "segment": "startup",
         "segmentEvidenceUrl": "https://thevc.kr/deepauto",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "pre-A",
+          "label": "프리 시리즈 A (2025.12)",
+          "source": "https://thevc.kr/deepauto/fundings",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -1988,7 +2213,14 @@
         "evidenceUrl": "https://thevc.kr/butbeautiful",
         "segment": "startup",
         "segmentEvidenceUrl": "https://thevc.kr/butbeautiful",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "pre-A",
+          "label": "프리 시리즈 A (2026.09)",
+          "source": "https://zdnet.co.kr/view/?no=20260901100615",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -2033,7 +2265,13 @@
         "evidenceUrl": "https://thevc.kr/imcgames",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/imcgames",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,200만원 · 잡코리아 기업정보 대졸초임 (적용연도·직무 미표기)",
+          "source": "https://www.jobkorea.co.kr/company/42826517/info",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -2082,7 +2320,8 @@
         "evidenceUrl": "https://thevc.kr/chronostudio",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/chronostudio",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -2131,7 +2370,19 @@
         "evidenceUrl": "https://trustay.careers.team/job-descriptions/pVEkmvl0MB/%EB%85%B8%ED%81%AC%EC%A1%B4-%ED%94%8C%EB%9E%AB%ED%8F%BC-%EC%98%81%EC%97%85",
         "segment": "startup",
         "segmentEvidenceUrl": "https://thevc.kr/trustay",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "B",
+          "label": "시리즈 B 투자 (2025.04) · 2025.08 후속 300억원 모집은 별도",
+          "source": "https://thevc.kr/trustay/fundings",
+          "asOf": "2026-12-09"
+        },
+        "salaryReference": {
+          "label": "4,634만원 · 자소설닷컴 기업 전체 초봉(공공데이터 기반). 적용 연도·직무 미표기",
+          "source": "https://jasoseol.com/companies/15158",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -2171,7 +2422,8 @@
         "evidenceUrl": "https://clickapp.io/terms",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/memorylabs",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -2224,7 +2476,14 @@
         "evidenceUrl": "https://www.mt.co.kr/future/2026/01/21/2026012110310430300",
         "segment": "startup",
         "segmentEvidenceUrl": "https://thevc.kr/lemong",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "pre-A",
+          "label": "프리 시리즈 A (2026.01)",
+          "source": "https://www.etnews.com/20260121000082",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -2264,7 +2523,14 @@
         "evidenceUrl": "https://www.futureconnect.co.kr/",
         "segment": "startup",
         "segmentEvidenceUrl": "https://thevc.kr/futureconnect",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "A",
+          "label": "시리즈 A (2025.11)",
+          "source": "https://m.thebell.co.kr/m/newsview.asp?newskey=202511251123180560108350&svccode=",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -2311,7 +2577,13 @@
         "segmentEvidenceUrl": "https://thevc.kr/promr",
         "hiring": "rolling",
         "hiringUrl": "https://www.promr.blog/recruit",
-        "hiringChecked": "2026-12-07"
+        "hiringChecked": "2026-12-07",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,200만원 · 2026.10 마감한 신입 백엔드 공고(Kotlin/Spring Boot), 주 40시간. 현재 상시 공고 적용액 미확인",
+          "source": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55175839",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -2350,7 +2622,13 @@
         "evidenceUrl": "https://thevc.kr/goldenax",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/goldenax",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "2,850만원 · 잡코리아 기업정보 대졸초임 (적용연도·직무 미표기)",
+          "source": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/570733",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -2395,7 +2673,14 @@
         "evidenceUrl": "https://thevc.kr/streaminghouse",
         "segment": "startup",
         "segmentEvidenceUrl": "https://thevc.kr/streaminghouse",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "other",
+          "label": "전략적 투자 (2025.10) · 프리 A 모집 중 유치, 라운드 종결 미확인",
+          "source": "https://www.newsprime.co.kr/news/article/?no=707096&sec_no=",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -2461,7 +2746,19 @@
         "hiring": "dated",
         "hiringUrl": "https://m.saramin.co.kr/job-search/view?rec_idx=55741631",
         "hiringChecked": "2026-12-07",
-        "hiringUntil": "2027-02-01"
+        "hiringUntil": "2027-02-01",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,500만원 · 잡코리아 기업정보 대졸초임 (적용연도·직무 미표기)",
+          "source": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/23840849",
+          "asOf": "2026-12-09"
+        },
+        "funding": {
+          "stage": "B",
+          "label": "시리즈 B (2024.11)",
+          "source": "https://thevc.kr/aispera/fundings",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -2506,7 +2803,13 @@
         "evidenceUrl": "https://111percent.net/about/",
         "segment": "startup",
         "segmentEvidenceUrl": "https://thevc.kr/111percent",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "약 4,028만원 · 자소설닷컴 기업 전체 신입 참고액 (공공데이터 기반, 적용연도·직무 미표기)",
+          "source": "https://jasoseol.com/companies/12066",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -2544,7 +2847,8 @@
         "business": "si",
         "classificationNote": "Odoo 기반 기업용 업무 소프트웨어를 고객 환경에 구축한다.",
         "evidenceUrl": "https://www.ecodoobiz.com/partnership",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -2581,7 +2885,8 @@
       "profile": {
         "classificationNote": "게임 퍼블리싱과 기술지원을 제공한다. 신규 개발 직무의 제품·수탁 범위는 미확인이다.",
         "evidenceUrl": "https://gsp.kocca.kr/web/service/serviceSearchDetail3.do?link_g_submenu_id=623faf9f38494329be6e753218ae27f6&link_g_topmenu_id=f6&service_no=91",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -2618,7 +2923,13 @@
       "profile": {
         "classificationNote": "사업자 정보만으로 자체 제품 개발과 고객 시스템 구축 비중을 구분하기 어렵다.",
         "evidenceUrl": "https://www.incruit.com/company/1671240295/",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,200만원 · 잡코리아 기업정보 대졸초임 (적용연도·직무 미표기)",
+          "source": "https://www.jobkorea.co.kr/company/43874759",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -2667,7 +2978,8 @@
         "roleType": "other",
         "classificationNote": "기업 고객의 ERP·CRM·BI 컨설팅과 개발을 제공한다.",
         "evidenceUrl": "https://www.wanted.co.kr/company/4683",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -2716,7 +3028,8 @@
         "evidenceUrl": "https://thevc.kr/jdone",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/jdone",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -2755,7 +3068,13 @@
         "roleType": "other",
         "classificationNote": "자사 Rathon 인증 솔루션 개발 기준이다. 고객사 구축 사업도 수행한다.",
         "evidenceUrl": "https://www.rathontech.com/",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,300만원 · 잡코리아 기업정보 대졸초임 (적용연도·직무 미표기)",
+          "source": "https://www.jobkorea.co.kr/company/45584890?tabType=I",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -2797,7 +3116,13 @@
         "roleType": "other",
         "classificationNote": "공고의 REST API 클라이언트 개발만으로 회사의 사업 유형을 특정하지 못했다.",
         "evidenceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/49747782",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,300만원 · 잡코리아 기업정보 대졸초임 (적용연도·직무 미표기)",
+          "source": "https://m.jobkorea.co.kr/company/42200881",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -2844,7 +3169,13 @@
         "roleType": "other",
         "classificationNote": "병원 통합의료정보시스템 개발·유지보수 공고를 기준으로 분류했다.",
         "evidenceUrl": "https://job.career.co.kr/recruit/view/22046310",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "2,800만원 이상 · 2026.07 일반 신입 의료정보시스템 개발 공고. 경력자 협의, 병역특례 비희망",
+          "source": "https://jobtalk.hanyeong.ac.kr/front_new/index.php?act=worknet_view&g_page=job&infoSvc=VALIDATION&m_page=job01&wantedAuthNo=K120422607060035",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -2884,7 +3215,8 @@
         "evidenceUrl": "https://dxel.co.kr/about",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/dxel",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -2943,7 +3275,14 @@
         "evidenceUrl": "https://www.eugenefn.com/common/files/amail/20250225_B45_jongsun.park_2325.pdf#page=68",
         "segment": "startup",
         "segmentEvidenceUrl": "https://www.eugenefn.com/common/files/amail/20250225_B45_jongsun.park_2325.pdf#page=68",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "seed",
+          "label": "시드 (2025.11)",
+          "source": "https://thevc.kr/emct/fundings",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -2996,7 +3335,13 @@
         "evidenceUrl": "https://kr.linkedin.com/company/malgnsoft",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/malgnsoft",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,400만원 · 2025.07 일본인 신입 개발자 모집, 일본어·한국어 소통 요건",
+          "source": "https://his.uos.ac.kr/koia/web/bbs/koia_not01/41244?baCommSelec=false&baNotice=false&baOpenDay=false&baUse=true&bcId=koia_not01&cp=13&sortDirection=DESC&sortOrder=BA_REGDATE",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -3032,7 +3377,19 @@
         "evidenceUrl": "https://www.belltherapeutics.com/ko/productsandpipeline",
         "segment": "startup",
         "segmentEvidenceUrl": "https://thevc.kr/belltherapeutics",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "4,500만원 · 잡코리아 기업정보 대졸초임 (적용 연도·직군 미표기)",
+          "source": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/43842044",
+          "asOf": "2026-12-09"
+        },
+        "funding": {
+          "stage": "seed",
+          "label": "시드 (2024.06)",
+          "source": "https://thevc.kr/belltherapeutics/fundings",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -3073,7 +3430,14 @@
         "evidenceUrl": "https://www.mashupventures.co/portfolio/team-monolith/",
         "segment": "startup",
         "segmentEvidenceUrl": "https://thevc.kr/teammonolith",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "seed",
+          "label": "시드 (2022.06)",
+          "source": "https://thevc.kr/teammonolith/fundings",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -3113,7 +3477,8 @@
         "evidenceUrl": "https://thevc.kr/inno-ascend",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/inno-ascend",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -3153,7 +3518,8 @@
         "evidenceUrl": "https://thevc.kr/hempking",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/hempking",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -3193,7 +3559,8 @@
         "evidenceUrl": "https://aralelab.com/products.html",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/aralelab",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -3231,7 +3598,8 @@
         "business": "product",
         "classificationNote": "영어 평가를 위한 AI 진단·적응형 테스트 기술을 개발한다.",
         "evidenceUrl": "https://tlo.korea.ac.kr/partnership/1426",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -3268,7 +3636,8 @@
       "profile": {
         "classificationNote": "공인 IT 교육·라이선스 유통·주문형 아웃소싱을 수행한다. 개발팀의 사업 유형은 미확인이다.",
         "evidenceUrl": "https://ikss.kr/kor/business/itsolution.php",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -3327,7 +3696,19 @@
         "segmentEvidenceUrl": "https://www.saramin.co.kr/zf_user/company-info/view/csn/ZHk2WG5IOEgydmwzbVBZbWE2dTBYdz09/company_nm/%28%EC%A3%BC%29%EB%8B%B9%EA%B7%BC%EB%A7%88%EC%BC%93",
         "hiring": "open",
         "hiringUrl": "https://careers.daangn.com/jobs/role/5046757003/",
-        "hiringChecked": "2026-12-09"
+        "hiringChecked": "2026-12-09",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "월 320만원 이상 · 2026년 11월 13일 마감한 보충역 신입 백엔드 정규직 공고. 면접 후 결정, 연간 총액 미표기",
+          "source": "https://www.jobkorea.co.kr/Recruit/GI_Read/50264453",
+          "asOf": "2026-12-09"
+        },
+        "funding": {
+          "stage": "D",
+          "label": "시리즈 D (2021.08 신주 투자) · 이후 구주 거래",
+          "source": "https://www.yna.co.kr/view/AKR20210818027400017",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -3425,7 +3806,19 @@
         "evidenceUrl": "https://thevc.kr/analogueplus",
         "segment": "startup",
         "segmentEvidenceUrl": "https://thevc.kr/analogueplus",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,600만원 · 잡코리아 기업정보 대졸초임 (적용 연도·직군 미표기)",
+          "source": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/22216629",
+          "asOf": "2026-12-09"
+        },
+        "funding": {
+          "stage": "other",
+          "label": "투자 단계 비공개 (혁신의숲)",
+          "source": "https://www.innoforest.co.kr/company/CP00000749/%EC%95%84%EB%82%A0%EB%A1%9C%EA%B7%B8%ED%94%8C%EB%9F%AC%EC%8A%A4/invest",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -3469,7 +3862,8 @@
         "hiring": "dated",
         "hiringUrl": "https://work.mma.go.kr/caisBYIS/search/cygonggogeomsaekView.do?byjjeopche_cd=120210691&cygonggo_no=2000001550899",
         "hiringChecked": "2026-12-09",
-        "hiringUntil": "2026-12-31"
+        "hiringUntil": "2026-12-31",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -3506,7 +3900,8 @@
         "evidenceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50275066",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/hanssemgaon",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -3537,7 +3932,8 @@
         "roleType": "other",
         "classificationNote": "자사 보안 솔루션을 운영하고 고객의 기술 문의를 지원한다.",
         "evidenceUrl": "https://www.wanted.co.kr/company/36099",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -3575,7 +3971,16 @@
         "hiring": "dated",
         "hiringUrl": "https://work.mma.go.kr/caisBYIS/search/cygonggogeomsaekView.do?byjjeopche_cd=120210608&cygonggo_no=2000001554690",
         "hiringChecked": "2026-12-09",
-        "hiringUntil": "2026-12-24"
+        "hiringUntil": "2026-12-24",
+        "salaryChecked": "2026-12-09",
+        "segment": "startup",
+        "segmentEvidenceUrl": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01968006638826928",
+        "funding": {
+          "stage": "B",
+          "label": "시리즈 B (2024.03 발표)",
+          "source": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01968006638826928",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -3615,7 +4020,14 @@
         "hiring": "dated",
         "hiringUrl": "https://work.mma.go.kr/caisBYIS/search/cygonggogeomsaekView.do?byjjeopche_cd=120190269&cygonggo_no=2000001556308",
         "hiringChecked": "2026-12-09",
-        "hiringUntil": "2027-01-08"
+        "hiringUntil": "2027-01-08",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "D",
+          "label": "시리즈 D (2026.09)",
+          "source": "https://www.thebell.co.kr/front/newsview.asp?key=202609040915291020107532",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -3656,7 +4068,8 @@
         "evidenceUrl": "https://thevc.kr/ccr",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/ccr",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -3762,7 +4175,13 @@
         "evidenceUrl": "https://metaversealliance.or.kr/member_companies/YH%EB%8D%B0%EC%9D%B4%ED%83%80%EB%B2%A0%EC%9D%B4%EC%8A%A4?title_pure_content=YH%EB%8D%B0%EC%9D%B4%ED%83%80%EB%B2%A0%EC%9D%B4%EC%8A%A4",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/yhdatabase",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,500만원 · 잡코리아 기업정보 대졸초임 (적용 연도·직군 미표기)",
+          "source": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/127012",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -3795,7 +4214,13 @@
         "evidenceUrl": "https://thevc.kr/cotras",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/cotras",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,699만원 · 잡코리아 기업정보 대졸초임 (적용 연도·직군 미표기)",
+          "source": "https://www.jobkorea.co.kr/company/44358037",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -3894,7 +4319,19 @@
         "evidenceUrl": "https://5minlab.com/wp-content/uploads/2026/01/5%EB%AF%BC%EB%9E%A9-%ED%9A%8C%EC%82%AC%EC%86%8C%EA%B0%9C%EC%84%9C_ver.2026-01.pdf#page=3",
         "segment": "startup",
         "segmentEvidenceUrl": "https://thevc.kr/5minlab",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "4,738만원 · 잡코리아 기업정보 대졸초임 (적용 연도·직군 미표기)",
+          "source": "https://www.jobkorea.co.kr/company/43158345",
+          "asOf": "2026-12-09"
+        },
+        "funding": {
+          "stage": "other",
+          "label": "크래프톤 인수 (2022.02) · 인수 전 시리즈 A",
+          "source": "https://5minlab.com/ko/2022/02/11/220211_kr/",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -3979,7 +4416,8 @@
         "hiring": "dated",
         "hiringUrl": "https://work.mma.go.kr/caisBYIS/search/cygonggogeomsaekView.do?byjjeopche_cd=120191183&cygonggo_no=2000001353090",
         "hiringChecked": "2026-12-09",
-        "hiringUntil": "2026-12-16"
+        "hiringUntil": "2026-12-16",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -4016,7 +4454,8 @@
         "evidenceUrl": "https://thevc.kr/ngelgames",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/ngelgames",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -4054,7 +4493,8 @@
         "roleType": "other",
         "classificationNote": "방위산업 분야 XR·AI 기술 개발은 확인했다. 제품·수주사업 비중은 미확인이다.",
         "evidenceUrl": "https://metaversealliance.or.kr/member_companies/qs",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -4105,7 +4545,14 @@
         "evidenceUrl": "https://thevc.kr/opengallery?source=ranking",
         "segment": "startup",
         "segmentEvidenceUrl": "https://thevc.kr/opengallery?source=ranking",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "B",
+          "label": "시리즈 B (2019.10)",
+          "source": "https://thevc.kr/opengallery/fundings",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -4152,7 +4599,8 @@
         "hiring": "dated",
         "hiringUntil": "2027-01-30",
         "hiringUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50461660",
-        "hiringChecked": "2026-12-09"
+        "hiringChecked": "2026-12-09",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -4204,7 +4652,13 @@
         },
         "hiring": "rolling",
         "hiringChecked": "2026-12-09",
-        "hiringUrl": "https://v6xcareer.notion.site/2f61a1b40c81495eaf564cde9efc6089"
+        "hiringUrl": "https://v6xcareer.notion.site/2f61a1b40c81495eaf564cde9efc6089",
+        "funding": {
+          "stage": "B",
+          "label": "시리즈 B (2024.10)",
+          "source": "https://thevc.kr/voyagerx/fundings",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -4245,7 +4699,8 @@
         "evidenceUrl": "https://www.gnict.org/%ED%9A%8C%EC%9B%90%EC%82%AC/%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC-%EB%82%B4%EC%9D%BC%EC%9D%80%EA%B0%9C%EB%B0%9C/%ED%9A%8C%EC%82%AC%EC%86%8C%EA%B0%9C/",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/naeileun",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -4290,7 +4745,14 @@
         "evidenceUrl": "https://thevc.kr/doublemsocialcompany",
         "segment": "startup",
         "segmentEvidenceUrl": "https://thevc.kr/doublemsocialcompany",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "other",
+          "label": "성장공유형 투자 (2026.09) · 회사 발표 기준 프리 A 추진",
+          "source": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04027846645577824",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -4331,7 +4793,8 @@
         "evidenceUrl": "https://bigtablet.com/",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/bigtablet",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -4376,7 +4839,8 @@
         "evidenceUrl": "https://www.nsoft.co.kr/",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/nsoft",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -4415,9 +4879,16 @@
         "roleType": "backend",
         "classificationNote": "앱 개발을 지원하는 클라우드 mBaaS 플랫폼을 운영한다.",
         "evidenceUrl": "https://www.mbaas.kr/html/about.html",
-        "segment": "other",
-        "segmentEvidenceUrl": "https://thevc.kr/mbass",
-        "hiring": "unverified"
+        "segment": "startup",
+        "segmentEvidenceUrl": "https://www.mbaas.kr/html/story_260401.html",
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "seed",
+          "label": "시드 (2025.12)",
+          "source": "https://thevc.kr/mbass",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -4461,7 +4932,8 @@
         "roleType": "other",
         "classificationNote": "자체 AI 플랫폼과 고객사 시스템 구축을 병행하며 일반 개발 직무의 배정은 불명확하다.",
         "evidenceUrl": "https://insighton.co.kr/industry/solution/",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -4512,7 +4984,13 @@
         "evidenceUrl": "https://www.bumil.co.kr/page/infra.html",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/bumilinformation",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,150만원 · 2026.11 마감한 클라우드 인프라 엔지니어 공고, 신입·경력에 단일 금액 표기",
+          "source": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet&wantedAuthNo=KEC1002611090001",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -4553,7 +5031,14 @@
         "evidenceUrl": "https://www.innoforest.co.kr/company/CP00022945/%EC%97%90%EB%B2%84%EB%B8%94%EB%9E%99",
         "segment": "startup",
         "segmentEvidenceUrl": "https://www.innoforest.co.kr/company/CP00022945/%EC%97%90%EB%B2%84%EB%B8%94%EB%9E%99",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "seed",
+          "label": "시드 (2025.08)",
+          "source": "https://thevc.kr/everblack/fundings",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -4596,7 +5081,13 @@
         "roleType": "other",
         "classificationNote": "고객사 스마트팩토리 시스템을 구축한다. MES·상주 웹 개발 이력이 있다.",
         "evidenceUrl": "https://happyoffice.rcda.or.kr/base/board/read?boardManagementNo=7&boardNo=663&menuLevel=2&menuNo=94&page=&searchCategory=&searchType1=&searchType2=&searchType3=&searchType4=&searchType5=&searchWord=",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "2,400만원 이상 · 2022년 병역특례 신입 개발자 공고, 면접 후 조정 가능 (당시 제시액)",
+          "source": "https://www.theteams.kr/recruit/wanted/1750457",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -4634,7 +5125,13 @@
         "roleType": "other",
         "classificationNote": "과거 웹·네트워크 개발·관리 직무만 확인했으며 사업모델은 미확인이다.",
         "evidenceUrl": "https://m.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet&wantedAuthNo=K140112611190002",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,000만원 이상 · 2026.11 신입 소프트웨어 개발 공고 (11.30 마감)",
+          "source": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet&wantedAuthNo=K140112611190002",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -4677,7 +5174,14 @@
         "segmentEvidenceUrl": "https://www.innoforest.co.kr/company/CP00024583/%EC%97%90%EC%9D%B4%ED%8F%AC%EB%9E%A9",
         "hiring": "until-filled",
         "hiringUrl": "https://m.saramin.co.kr/job-search/view?rec_idx=55609556&referNonce=be0e61e6356aa8a67e44&t_category=job_recruit&t_content=SRI_M_050_2LV-JOB_MIX_RCT_NONMEM",
-        "hiringChecked": "2026-12-07"
+        "hiringChecked": "2026-12-07",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "seed",
+          "label": "시드 (2025.11)",
+          "source": "https://thevc.kr/a4lab/fundings",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -4724,7 +5228,13 @@
         "roleType": "backend",
         "classificationNote": "고객사 앱과 업무시스템 개발 프로젝트를 수행한다. 게임·콘텐츠 사업도 병행한다.",
         "evidenceUrl": "https://dreamideasoft.net/portfolio/system",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,000만원 · 잡코리아 전사 대졸초임 (2026년 12월 조회, 적용 연도·직무 미표기)",
+          "source": "https://m.jobkorea.co.kr/company/43190184/",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -4773,7 +5283,8 @@
         "evidenceUrl": "https://readymade.co.kr/services.html",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/readymade",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -4818,7 +5329,8 @@
         "evidenceUrl": "https://thevc.kr/hyperrise",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/hyperrise",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -4868,7 +5380,8 @@
         "evidenceUrl": "https://www.knlsys.com/about/greeting",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/knlinformationsystem",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -4912,7 +5425,8 @@
         "hiring": "dated",
         "hiringUrl": "https://xn--ok0bo8ff0e5b053afmbh9mnllikartl1bhh4rt9es73a8hflz9b.kr/pages/job_detail.php?id=327",
         "hiringChecked": "2026-12-09",
-        "hiringUntil": "2026-12-11"
+        "hiringUntil": "2026-12-11",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -5002,7 +5516,13 @@
         "hiring": "dated",
         "hiringUrl": "https://xn--ok0bo8ff0e5b053afmbh9mnllikartl1bhh4rt9es73a8hflz9b.kr/pages/job_detail.php?id=277",
         "hiringChecked": "2026-12-09",
-        "hiringUntil": "2026-12-11"
+        "hiringUntil": "2026-12-11",
+        "funding": {
+          "stage": "B",
+          "label": "시리즈 B (2022.01)",
+          "source": "https://thevc.kr/loadcomplete",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -5044,7 +5564,21 @@
         "hiring": "dated",
         "hiringUrl": "https://xn--ok0bo8ff0e5b053afmbh9mnllikartl1bhh4rt9es73a8hflz9b.kr/pages/job_detail.php?id=109",
         "hiringChecked": "2026-12-09",
-        "hiringUntil": "2026-12-11"
+        "hiringUntil": "2026-12-11",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "4,000만원 · 잡코리아 전사 대졸초임 (2026년 12월 조회, 적용 연도·직무 미표기)",
+          "source": "https://www.jobkorea.co.kr/company/46322835",
+          "asOf": "2026-12-09"
+        },
+        "funding": {
+          "stage": "B",
+          "label": "시리즈 B (2022.02)",
+          "source": "https://www.adriel.com/ko/news/investment",
+          "asOf": "2026-12-09"
+        },
+        "segment": "startup",
+        "segmentEvidenceUrl": "https://thevc.kr/adriel"
       }
     },
     {
@@ -5096,7 +5630,13 @@
         "evidenceUrl": "https://www.idatabank.com/index.php",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/databanksystems",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,000만원 · 잡코리아 전사 대졸초임 (2026년 12월 조회, 적용 연도·직무 미표기)",
+          "source": "https://m.jobkorea.co.kr/company/45795188/",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -5147,7 +5687,19 @@
         "evidenceUrl": "https://www.hankyung.com/article/202612040406i",
         "segment": "startup",
         "segmentEvidenceUrl": "https://thevc.kr/interx",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "기본연봉 1억원부터 · 2026.08 AX 인턴 오디션 공고. 6개월 인턴십 후 최종 S등급 정규직 전환자 한정",
+          "source": "https://www.interxlab.com/bbs/board.php?bo_table=news&wr_id=136",
+          "asOf": "2026-12-09"
+        },
+        "funding": {
+          "stage": "pre-IPO",
+          "label": "프리 IPO (2026.05)",
+          "source": "https://thevc.kr/interx/fundings",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -5180,7 +5732,14 @@
         "evidenceUrl": "https://www.blossomcloud.co.kr/doc/business3.php",
         "segment": "startup",
         "segmentEvidenceUrl": "https://thevc.kr/blossomcloud",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "pre-A",
+          "label": "프리 A (2025.07 · THE VC 분류)",
+          "source": "https://thevc.kr/blossomcloud",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -5221,7 +5780,13 @@
         "evidenceUrl": "https://www.iarkdata.com/about-us",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/arkdata",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,200만원 · 2023.08 대구 C/C++ CDC 개발자 공고, 초대졸 이상·신입 포함 단일 제시액, 식대 포함 (당시 제시액)",
+          "source": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=46419900",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -5262,7 +5827,8 @@
         "evidenceUrl": "https://www.etnews.com/20220913000036",
         "segment": "other",
         "segmentEvidenceUrl": "https://thevc.kr/igis",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -5313,7 +5879,8 @@
         "segmentEvidenceUrl": "https://thevc.kr/rhaonentertainment",
         "hiring": "pool",
         "hiringUrl": "https://www.rhaone.com/myboard/sub03_2",
-        "hiringChecked": "2026-12-09"
+        "hiringChecked": "2026-12-09",
+        "salaryChecked": "2026-12-09"
       }
     },
     {
@@ -5350,7 +5917,14 @@
         "evidenceUrl": "https://business.classum.com/",
         "segment": "startup",
         "segmentEvidenceUrl": "https://thevc.kr/classum",
-        "hiring": "unverified"
+        "hiring": "unverified",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "pre-B",
+          "label": "프리 B (2022.10 · 회사 발표)",
+          "source": "https://www.venturesquare.net/864835/",
+          "asOf": "2026-12-09"
+        }
       }
     },
     {
@@ -5385,7 +5959,14 @@
         "hiringChecked": "2026-12-09",
         "classificationNote": "노드월렛 등 자체 소프트웨어 제품 직무.",
         "evidenceUrl": "https://www.nodeinfra.com/",
-        "segmentEvidenceUrl": "https://thevc.kr/nodeinfra"
+        "segmentEvidenceUrl": "https://thevc.kr/nodeinfra",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "seed",
+          "label": "시드 (2022.07)",
+          "source": "https://thevc.kr/nodeinfra/fundings",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "서울 관악구",
       "role": "디지털자산 솔루션 엔지니어",
@@ -5427,7 +6008,19 @@
         "hiringUrl": "https://recruit.ably.team/job_posting/0Eu5yjmY",
         "hiringChecked": "2026-12-09",
         "classificationNote": "12월 9일 상시 통합 접수 버튼을 확인.",
-        "evidenceUrl": "https://recruit.ably.team/job_posting/0Eu5yjmY"
+        "evidenceUrl": "https://recruit.ably.team/job_posting/0Eu5yjmY",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "4,000만원 · 잡코리아 전사 대졸초임 (2026년 12월 조회, 적용 연도·직무 미표기)",
+          "source": "https://www.jobkorea.co.kr/company/44764666",
+          "asOf": "2026-12-09"
+        },
+        "funding": {
+          "stage": "C",
+          "label": "시리즈 C (2024년 · THE VC 분류)",
+          "source": "https://thevc.kr/abley",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "서울 서초구",
       "role": "산업기능요원 엔지니어 통합 접수 · 개별 백엔드/검색 직무 확인 필요",
@@ -5469,7 +6062,14 @@
         "hiringUrl": "https://job-boards.greenhouse.io/sendbird/jobs/8276676002",
         "hiringChecked": "2026-12-09",
         "classificationNote": "마감일 없는 인턴 공고.",
-        "evidenceUrl": "https://job-boards.greenhouse.io/sendbird/jobs/8276676002"
+        "evidenceUrl": "https://job-boards.greenhouse.io/sendbird/jobs/8276676002",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "C",
+          "label": "시리즈 C (2021.04 · 센드버드 그룹)",
+          "source": "https://sendbird.com/ko/blog/series-c-funding",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "서울 강남구",
       "role": "AI Agent Engineer 인턴 · 8~12주",
@@ -5511,7 +6111,8 @@
         "hiringUrl": "https://www.toktokhan.dev/",
         "hiringChecked": "2026-12-09",
         "classificationNote": "자사 홈페이지의 채용 메뉴는 원티드 회사 채용관으로 이동.",
-        "evidenceUrl": "https://www.toktokhan.dev/"
+        "evidenceUrl": "https://www.toktokhan.dev/",
+        "salaryChecked": "2026-12-09"
       },
       "region": "서울 마포구",
       "role": "Java 백엔드 개발 재공고 감시",
@@ -5549,7 +6150,13 @@
         "hiringUrl": "https://recruitment.worv.maum.ai/jobs/simulation-engineer/",
         "hiringChecked": "2026-12-09",
         "classificationNote": "자체 Physical AI 연구개발.",
-        "evidenceUrl": "https://recruitment.worv.maum.ai/jobs/simulation-engineer/"
+        "evidenceUrl": "https://recruitment.worv.maum.ai/jobs/simulation-engineer/",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,800만원 · 잡코리아 전사 대졸초임 (2026년 12월 조회, 적용 연도·직무 미표기)",
+          "source": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/19463557",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "제2판교 IT센터",
       "role": "WoRV Simulation Engineer",
@@ -5585,13 +6192,26 @@
       "candidate": false,
       "profile": {
         "business": "product",
-        "segment": "other",
+        "segment": "startup",
         "roleType": "other",
         "hiring": "pool",
         "hiringUrl": "https://gameduo.recruit.roundhr.com/c/e2F4T4EUVD?back=true",
         "hiringChecked": "2026-12-09",
         "classificationNote": "자사 게임 개발 및 퍼블리싱.",
-        "evidenceUrl": "https://gameduo.recruit.roundhr.com/c/e2F4T4EUVD?back=true"
+        "evidenceUrl": "https://gameduo.recruit.roundhr.com/c/e2F4T4EUVD?back=true",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,400만원 · 잡코리아 기업정보 대졸초임 (적용연도·직무 미표기)",
+          "source": "https://www.jobkorea.co.kr/company/42108509",
+          "asOf": "2026-12-09"
+        },
+        "segmentEvidenceUrl": "https://v.daum.net/v/20210426060116877?s=print_news",
+        "funding": {
+          "stage": "other",
+          "label": "외부 지분 투자 없이 성장 (2025.07 보도) · 이후 공개 라운드 미확인",
+          "source": "https://m.thebell.co.kr/m/newsview.asp?newskey=202507221647407360107566&svccode=",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "판교",
       "role": "서버·클라이언트 등 개발 인재풀",
@@ -5633,7 +6253,19 @@
         "hiringUrl": "https://www.inflearn.com/pages/withus",
         "hiringChecked": "2026-12-09",
         "classificationNote": "인프런·랠릿 운영 스타트업.",
-        "evidenceUrl": "https://www.inflearn.com/pages/withus"
+        "evidenceUrl": "https://www.inflearn.com/pages/withus",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,500만원 · 잡코리아 전사 대졸초임 (2026년 12월 조회, 적용 연도·직무 미표기)",
+          "source": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/inflearn01",
+          "asOf": "2026-12-09"
+        },
+        "funding": {
+          "stage": "A",
+          "label": "시리즈 A (2021.04)",
+          "source": "https://go.seoul.co.kr/news/newsView.php?id=20210422500111",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "판교",
       "role": "전 직군 인재풀",
@@ -5667,7 +6299,8 @@
         "hiringUrl": "https://toss.im/career/job-detail?job_id=4773428003",
         "hiringChecked": "2026-12-09",
         "classificationNote": "토스 앱의 금융 서비스 서버 설계 및 개발.",
-        "evidenceUrl": "https://toss.im/career/job-detail?job_id=4773428003"
+        "evidenceUrl": "https://toss.im/career/job-detail?job_id=4773428003",
+        "salaryChecked": "2026-12-09"
       },
       "region": "서울 강남구",
       "role": "Server Developer · Product",
@@ -5705,7 +6338,13 @@
         "hiringUrl": "https://shiftup.co.kr/recruit/recruit.php",
         "hiringChecked": "2026-12-09",
         "classificationNote": "공식 채용 목록에서 산업기능요원(보충역)을 선택하면 수시 접수 중인 일반 서버 직무가 표시된다.",
-        "evidenceUrl": "https://shiftup.co.kr/recruit/recruit.php"
+        "evidenceUrl": "https://shiftup.co.kr/recruit/recruit.php",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "4,000만원 · 잡코리아 전사 대졸초임 (2026년 12월 조회, 적용 연도·직무 미표기)",
+          "source": "https://www.jobkorea.co.kr/Company/44878716/Info",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "서울 서초구",
       "role": "게임 서버 프로그래머 (보충역)",
@@ -5739,7 +6378,19 @@
         "hiringUrl": "https://channel.io/kr/careers/fbe11a2f-63e3-4cae-b2e5-68f94886cb06",
         "hiringChecked": "2026-12-09",
         "classificationNote": "채널톡 SaaS의 서버 및 공통 도메인을 개발하는 Backend 트랙이 포함된다.",
-        "evidenceUrl": "https://channel.io/kr/careers/fbe11a2f-63e3-4cae-b2e5-68f94886cb06"
+        "evidenceUrl": "https://channel.io/kr/careers/fbe11a2f-63e3-4cae-b2e5-68f94886cb06",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "pre-IPO",
+          "label": "프리IPO (2026.12)",
+          "source": "https://www.mt.co.kr/future/2026/12/06/2026120613342967354",
+          "asOf": "2026-12-09"
+        },
+        "salaryReference": {
+          "label": "4,500만원 이상 · 2025.12 게시된 일반 신입 Software Engineer 정규직 공고. 면접 후 결정, 현재 마감",
+          "source": "https://www.jobkorea.co.kr/Recruit/GI_Read/48256255?Oem_Code=C1&sc=7",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "서울 강남구",
       "role": "Software Engineer · Backend 트랙",
@@ -5777,7 +6428,19 @@
         "hiringUrl": "https://liner.com/ko/careers/jobs/244174",
         "hiringChecked": "2026-12-09",
         "classificationNote": "경력 기준이 있는 공고.",
-        "evidenceUrl": "https://liner.com/ko/careers/jobs/244174"
+        "evidenceUrl": "https://liner.com/ko/careers/jobs/244174",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "C",
+          "label": "시리즈 C (2026.08)",
+          "source": "https://liner.com/ko/news/Liner-SeriesC",
+          "asOf": "2026-12-09"
+        },
+        "salaryReference": {
+          "label": "8,500만원 · 잡코리아 기업정보에 기재된 대졸초임. 적용 연도·직무·보충역 조건 미표기",
+          "source": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/getliner",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "서울 마포구",
       "role": "Backend Engineer · Platform",
@@ -5820,7 +6483,14 @@
         "hiringChecked": "2026-12-09",
         "classificationNote": "시선 추적 소프트웨어 SeeSo 개발사.",
         "evidenceUrl": "https://visual.camp/",
-        "hiringUntil": "2027-01-31"
+        "hiringUntil": "2027-01-31",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "B",
+          "label": "시리즈 B (2023년 서울AI허브 백서 기준)",
+          "source": "https://www.seoulaihub.kr/down/2023_ko.pdf#page=32",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "서울 서초구",
       "role": "웹 프론트엔드 개발",
@@ -5854,7 +6524,14 @@
         "hiringChecked": "2026-12-09",
         "hiringUrl": "https://sionicai.career.greetinghr.com/o/174048",
         "classificationNote": "자체 기업용 AI 에이전트 플랫폼의 백엔드를 개발한다.",
-        "evidenceUrl": "https://sionicai.career.greetinghr.com/o/174048"
+        "evidenceUrl": "https://sionicai.career.greetinghr.com/o/174048",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "A",
+          "label": "시리즈 A (2025년 유치, 2026년 B 추진)",
+          "source": "https://www.thebell.co.kr/front/newsview.asp?code=0202&key=202609161421030840104474",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "서울 강남구",
       "role": "ML Backend Engineer · 산업기능요원 보충역",
@@ -5897,7 +6574,19 @@
         "hiringChecked": "2026-12-09",
         "classificationNote": "식자재 주문 플랫폼 키친보드의 서버·API·인프라 개발.",
         "evidenceUrl": "https://spoqa.co.kr/careers/",
-        "segmentEvidenceUrl": "https://thevc.kr/spoqa"
+        "segmentEvidenceUrl": "https://thevc.kr/spoqa",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "B",
+          "label": "시리즈 B (2016.05)",
+          "source": "https://thevc.kr/spoqa/fundings",
+          "asOf": "2026-12-09"
+        },
+        "salaryReference": {
+          "label": "3,457만원 · 자소설닷컴 기업 전체 초봉(공공데이터 기반). 적용 연도·직무 미표기",
+          "source": "https://jasoseol.com/companies/5572",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "서울 강남구",
       "role": "키친보드 백엔드 프로그래머 · 보충역 신입",
@@ -5939,7 +6628,14 @@
         "hiringUrl": "https://dalpha-recruiting.career.greetinghr.com/ko/o/232406",
         "hiringChecked": "2026-12-09",
         "classificationNote": "회사가 대학 게시판에 공지한 모집 기간은 상시.",
-        "evidenceUrl": "https://dalpha-recruiting.career.greetinghr.com/ko/o/232406"
+        "evidenceUrl": "https://dalpha-recruiting.career.greetinghr.com/ko/o/232406",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "pre-A",
+          "label": "프리시리즈 A (2024.04)",
+          "source": "https://startuprecipe.co.kr/invest?m_month=04&m_year=2024",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "서울 관악구",
       "role": "AI Researcher · Foundation Model 연구",
@@ -5977,7 +6673,8 @@
         "hiringUrl": "https://www.wanted.co.kr/wd/379536",
         "hiringChecked": "2026-12-09",
         "classificationNote": "영상 및 센서를 이용하는 자체 안전관리 솔루션의 AI 모델 개발·운영.",
-        "evidenceUrl": "https://www.wanted.co.kr/wd/379536"
+        "evidenceUrl": "https://www.wanted.co.kr/wd/379536",
+        "salaryChecked": "2026-12-09"
       },
       "region": "서울 서초구",
       "role": "AI Research Engineer · 신입 인턴",
@@ -6019,7 +6716,14 @@
         "hiringUrl": "https://muhayu.ninehire.site/job_posting/i9MqJgge",
         "hiringChecked": "2026-12-09",
         "classificationNote": "AI SaaS 카피킬러 등의 소프트웨어 품질검증.",
-        "evidenceUrl": "https://muhayu.ninehire.site/job_posting/i9MqJgge"
+        "evidenceUrl": "https://muhayu.ninehire.site/job_posting/i9MqJgge",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "pre-IPO",
+          "label": "프리IPO (2023.11)",
+          "source": "https://www.newsis.com/view/NISX20231101_0002505189",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "서울 성동구",
       "role": "QC 담당자 · 보충역 계약직",
@@ -6057,7 +6761,14 @@
         "hiringUrl": "https://team.alwayz.co/job_posting/SyAVKJwe",
         "hiringChecked": "2026-12-09",
         "classificationNote": "올웨이즈 커머스 백엔드와 키링 인턴은 별도 포지션.",
-        "evidenceUrl": "https://team.alwayz.co/job_posting/SyAVKJwe"
+        "evidenceUrl": "https://team.alwayz.co/job_posting/SyAVKJwe",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "B",
+          "label": "시리즈 B (2023.06)",
+          "source": "https://team.alwayz.co/intro",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "서울 관악구",
       "role": "올웨이즈 Sr. Product Engineer (Backend)",
@@ -6091,7 +6802,13 @@
         "hiringUrl": "https://recruit.eloicube.com/3041c2d9-78fb-464b-a262-ed62118e1162",
         "hiringChecked": "2026-12-09",
         "classificationNote": "자체 솔루션에 쓰이는 플레이북 코드를 개발·개선.",
-        "evidenceUrl": "https://recruit.eloicube.com/3041c2d9-78fb-464b-a262-ed62118e1162"
+        "evidenceUrl": "https://recruit.eloicube.com/3041c2d9-78fb-464b-a262-ed62118e1162",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,500만원 · 잡코리아 대졸초임, 직군·금액 기준연도 미표시",
+          "source": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/39490705",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "서울 서초구",
       "role": "백엔드(C#) · 플레이북 및 서비스 개발",
@@ -6125,7 +6842,14 @@
         "hiringUrl": "https://www.wanted.co.kr/wd/299607",
         "hiringChecked": "2026-12-09",
         "classificationNote": "AI 플랫폼 백엔드.",
-        "evidenceUrl": "https://www.wanted.co.kr/wd/299607"
+        "evidenceUrl": "https://www.wanted.co.kr/wd/299607",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "C",
+          "label": "시리즈 C (2026.08)",
+          "source": "https://www.yna.co.kr/view/AKR20260826033200017",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "서울 서초구",
       "role": "Backend Engineer",
@@ -6172,7 +6896,19 @@
         "hiringUrl": "https://recruit.ab180.co/job_posting/yTlPR6Ki",
         "evidenceUrl": "https://recruit.ab180.co/job_posting/yTlPR6Ki",
         "classificationNote": "자체 광고 성과 측정 솔루션 Airbridge의 이벤트 처리와 API를 개발한다.",
-        "segmentEvidenceUrl": "https://groupby.kr/startups/1368"
+        "segmentEvidenceUrl": "https://groupby.kr/startups/1368",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "C",
+          "label": "시리즈 C (2026.07)",
+          "source": "https://www.mt.co.kr/future/2026/07/01/2026070108523082477",
+          "asOf": "2026-12-09"
+        },
+        "salaryReference": {
+          "label": "5,240만원 · 잡코리아 전사 신입 초봉, 직군·금액 기준연도 미표시",
+          "source": "https://m.jobkorea.co.kr/Recruit/Co_Read/C/23917749",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "서울 강남구",
       "role": "Backend Engineer · Attribution / Integration",
@@ -6215,7 +6951,14 @@
         "hiringUrl": "https://jobs.ashbyhq.com/friendliai/5fd918c3-70c8-44f1-b080-2aef9520b312",
         "evidenceUrl": "https://jobs.ashbyhq.com/friendliai/5fd918c3-70c8-44f1-b080-2aef9520b312",
         "classificationNote": "자체 AI 추론 플랫폼의 서버, 인증, 과금, API를 개발한다.",
-        "segmentEvidenceUrl": "https://thevc.kr/compare/friendliai"
+        "segmentEvidenceUrl": "https://thevc.kr/compare/friendliai",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "seed",
+          "label": "시드 후속 (2025.08)",
+          "source": "https://friendli.ai/blog/friendliai-raises-20m-in-seed-extension-round",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "서울 강남구",
       "role": "Senior Backend Engineer · AI 추론 플랫폼",
@@ -6257,7 +7000,13 @@
         "hiringChecked": "2026-12-09",
         "hiringUrl": "https://job-boards.greenhouse.io/krafton/jobs/8815857002",
         "evidenceUrl": "https://job-boards.greenhouse.io/krafton/jobs/8815857002",
-        "classificationNote": "자체 게임·AI 제품 개발. AI 추론을 서비스에 연결하며 백엔드 개발 역량을 필수로 본다."
+        "classificationNote": "자체 게임·AI 제품 개발. AI 추론을 서비스에 연결하며 백엔드 개발 역량을 필수로 본다.",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "6,000만원 · 2021년 회사 발표 기준, 대졸 신입 개발직. 현재 공고 적용액 미확인",
+          "source": "https://www.yna.co.kr/amp/view/AKR20210225074400017",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "서울 강남구",
       "role": "AI Native Full Stack Engineer · AI Frontier",
@@ -6304,7 +7053,19 @@
         "hiringUrl": "https://careers.payhere.in/job_posting/IZXsROUQ",
         "evidenceUrl": "https://careers.payhere.in/job_posting/IZXsROUQ",
         "classificationNote": "자체 포스 및 매장 관리 서비스의 제품 인프라 직무.",
-        "segmentEvidenceUrl": "https://thevc.kr/payhere"
+        "segmentEvidenceUrl": "https://thevc.kr/payhere",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "C",
+          "label": "시리즈 C (2025.12)",
+          "source": "https://thevc.kr/payhere/fundings",
+          "asOf": "2026-12-09"
+        },
+        "salaryReference": {
+          "label": "3,575만원 · 잡코리아 기업 전체 신입 초봉. 적용 연도와 DevOps 직무 금액 미표기",
+          "source": "https://www.jobkorea.co.kr/company/42970196/salary",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "서울 강남구",
       "role": "Product DevOps 엔지니어",
@@ -6347,7 +7108,19 @@
         "hiringUrl": "https://buzzvil.career.greetinghr.com/o/247266",
         "evidenceUrl": "https://buzzvil.career.greetinghr.com/o/247266",
         "classificationNote": "자체 리워드 광고 제품의 운영 도구와 API·비즈니스 로직을 개발한다.",
-        "segmentEvidenceUrl": "https://thevc.kr/buzzvil"
+        "segmentEvidenceUrl": "https://thevc.kr/buzzvil",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "C",
+          "label": "시리즈 C (2025.07)",
+          "source": "https://thevc.kr/buzzvil?source=ranking",
+          "asOf": "2026-12-09"
+        },
+        "salaryReference": {
+          "label": "3,924만원 · 자소설닷컴 기업 전체 초봉(공공데이터 기반). 적용 연도·직무 미표기",
+          "source": "https://jasoseol.com/companies/13882",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "서울 송파구",
       "role": "Frontier 백엔드 개발자",
@@ -6394,7 +7167,14 @@
         "hiringUrl": "https://cashwalk12.career.greetinghr.com/o/223660",
         "evidenceUrl": "https://cashwalk12.career.greetinghr.com/o/223660",
         "classificationNote": "넛지헬스케어 통합 채용 사이트에 킬로 법인의 백엔드 공고가 별도로 올라와 있다.",
-        "segmentEvidenceUrl": "https://thevc.kr/kilo"
+        "segmentEvidenceUrl": "https://thevc.kr/kilo",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "seed",
+          "label": "시드 (2022.01 발표)",
+          "source": "https://www.mt.co.kr/future/2022/01/25/2022012510444515788",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "서울 강남구",
       "role": "백엔드 개발 산업기능요원",
@@ -6436,7 +7216,8 @@
         "hiringChecked": "2026-12-09",
         "hiringUrl": "https://cashwalk12.career.greetinghr.com/o/187923",
         "evidenceUrl": "https://cashwalk12.career.greetinghr.com/o/187923",
-        "classificationNote": "캐시워크 서비스의 서버를 개발하는 직무. 넛지헬스케어 통합 채용 사이트에서 소속 법인을 별도로 명시한다."
+        "classificationNote": "캐시워크 서비스의 서버를 개발하는 직무. 넛지헬스케어 통합 채용 사이트에서 소속 법인을 별도로 명시한다.",
+        "salaryChecked": "2026-12-09"
       },
       "region": "서울 강남구",
       "role": "백엔드 개발 산업기능요원",
@@ -6483,7 +7264,14 @@
         "hiringUrl": "https://medistream.career.greetinghr.com/o/240084",
         "evidenceUrl": "https://medistream.career.greetinghr.com/o/240084",
         "classificationNote": "자체 한의원용 전자의무기록 제품 업스트림 차트의 프런트엔드와 백엔드를 함께 개발한다.",
-        "segmentEvidenceUrl": "https://thevc.kr/integration"
+        "segmentEvidenceUrl": "https://thevc.kr/integration",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "C",
+          "label": "시리즈 C2 (2025.12)",
+          "source": "https://www.mt.co.kr/future/2025/12/24/2025122409220443777",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "서울 강남구",
       "role": "ClinicOps Product Engineer · 풀스택",
@@ -6573,7 +7361,8 @@
         "segment": "other",
         "roleType": "backend",
         "hiringChecked": "2026-12-09",
-        "classificationNote": "고객사 디지털 서비스 구축·운영을 하는 에이전시."
+        "classificationNote": "고객사 디지털 서비스 구축·운영을 하는 에이전시.",
+        "salaryChecked": "2026-12-09"
       },
       "region": "서울 강남구",
       "role": "Backend Developer · 신입·경력 모집 안내",
@@ -6615,7 +7404,13 @@
         "segment": "other",
         "roleType": "other",
         "hiringChecked": "2026-12-09",
-        "classificationNote": "SI와 솔루션 사업을 병행한다."
+        "classificationNote": "SI와 솔루션 사업을 병행한다.",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,300만원 · 잡코리아 대졸초임, 직군·금액 기준연도 미표시",
+          "source": "https://www.jobkorea.co.kr/company/45878847",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "서울 서초구",
       "role": "SW 개발 등 상시 인재풀 등록",
@@ -6661,7 +7456,8 @@
         "segment": "other",
         "roleType": "other",
         "hiringChecked": "2026-12-09",
-        "classificationNote": "고객 정보시스템 보안 컨설팅과 자체 보안제품을 병행한다."
+        "classificationNote": "고객 정보시스템 보안 컨설팅과 자체 보안제품을 병행한다.",
+        "salaryChecked": "2026-12-09"
       },
       "region": "서울 금천구",
       "role": "정보보호 컨설턴트",
@@ -6704,7 +7500,19 @@
         "hiringUrl": "https://career.infludeo.com/job_posting/UHQHf7l2",
         "evidenceUrl": "https://career.infludeo.com/job_posting/UHQHf7l2",
         "classificationNote": "자체 K-POP 포토카드 거래 플랫폼의 거래·결제 백엔드를 개발한다. 근무지는 영등포 타임스퀘어 A동이다.",
-        "segmentEvidenceUrl": "https://thevc.kr/infludeo"
+        "segmentEvidenceUrl": "https://thevc.kr/infludeo",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "A",
+          "label": "시리즈 A (2023.06)",
+          "source": "https://groupby.kr/startups/1074",
+          "asOf": "2026-12-09"
+        },
+        "salaryReference": {
+          "label": "2,503만원 · 잡코리아 기업정보 대졸초임. 적용 연도·직무 미표기, 2026년 공고 제시액 미확인",
+          "source": "https://www.jobkorea.co.kr/company/44253942",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "서울 영등포구",
       "role": "POCA MARKET 백엔드 엔지니어",
@@ -6750,7 +7558,13 @@
         "hiringChecked": "2026-12-09",
         "hiringUrl": "https://www.team42.co.kr/job-posts/db",
         "evidenceUrl": "https://www.team42.co.kr/job-posts/db",
-        "classificationNote": "자사 게임 마피아42의 데이터 파이프라인과 웨어하우스를 구축한다. 공덕역 마포 사무실 근무."
+        "classificationNote": "자사 게임 마피아42의 데이터 파이프라인과 웨어하우스를 구축한다. 공덕역 마포 사무실 근무.",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "4,200만원 · 잡코리아 대졸초임, 직군·금액 기준연도 미표시",
+          "source": "https://m.jobkorea.co.kr/Recruit/Co_Read/C/mafia42?Oem_Code=C1",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "서울 마포구",
       "role": "마피아42 데이터 엔지니어",
@@ -6792,7 +7606,13 @@
         "hiringChecked": "2026-12-09",
         "hiringUrl": "https://estfamily.career.greetinghr.com/o/241259",
         "evidenceUrl": "https://estfamily.career.greetinghr.com/o/241259",
-        "classificationNote": "인터넷디스크·시큐어디스크의 파일 전송과 문서 보안 서버를 개발한다. 서울 서초구 반포대로 3, 이스트빌딩 근무."
+        "classificationNote": "인터넷디스크·시큐어디스크의 파일 전송과 문서 보안 서버를 개발한다. 서울 서초구 반포대로 3, 이스트빌딩 근무.",
+        "salaryChecked": "2026-12-09",
+        "salaryReference": {
+          "label": "3,100만원 · 잡코리아 기업정보 기준 이스트시큐리티 대졸초임. 적용 연도·개발직·보충역 조건 미표기",
+          "source": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/21659496?Oem_Code=C1",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "서울 서초구",
       "role": "리눅스 C/C++ 서버 개발자 · 별도 신입 커널 개발",
@@ -6839,7 +7659,14 @@
         "hiringUrl": "https://recruit.whitecube.co.kr/ko/o/234643",
         "evidenceUrl": "https://recruit.whitecube.co.kr/ko/o/231969",
         "segmentEvidenceUrl": "https://thevc.kr/whitecube",
-        "classificationNote": "자체 플랫폼 챌린저스의 서비스 백엔드 및 커머스 데이터 수집을 개발한다."
+        "classificationNote": "자체 플랫폼 챌린저스의 서비스 백엔드 및 커머스 데이터 수집을 개발한다.",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "A",
+          "label": "시리즈 A (2021.01, B는 모집 중)",
+          "source": "https://thevc.kr/whitecube?source=ranking",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "서울 강남구 테헤란로 427",
       "role": "챌린저스 백엔드 개발자 · Web Scraping 백엔드 개발자 (산업기능요원)",
@@ -6875,7 +7702,8 @@
         "hiringChecked": "2026-12-09",
         "hiringUrl": "https://blog.hayyimsecurity.com/2e720dae54e781da99d8d707ff336307",
         "evidenceUrl": "https://blog.hayyimsecurity.com/Hiring",
-        "classificationNote": "회사 연구진의 보안 연구 업무를 모집한다. 직무 원문만으로 자체 제품 개발과 고객사 구축·운영 여부를 구분하기 어렵다."
+        "classificationNote": "회사 연구진의 보안 연구 업무를 모집한다. 직무 원문만으로 자체 제품 개발과 고객사 구축·운영 여부를 구분하기 어렵다.",
+        "salaryChecked": "2026-12-09"
       },
       "region": "서울 강남구 테헤란로 (병무청 지정사업장 기준 · 공고상 실제 근무지 확인 필요)",
       "role": "경력 보안 연구원 · 가상머신 연구 등",
@@ -6926,7 +7754,19 @@
         "hiringUrl": "https://job-boards.greenhouse.io/moloco/jobs/8007407003",
         "evidenceUrl": "https://job-boards.greenhouse.io/moloco/jobs/8007407003",
         "classificationNote": "자사 모바일 광고 플랫폼에서 대규모 트래픽을 처리하는 서버를 개발한다. 겨울 인턴과 별도로 백엔드 서비스·API를 담당하는 Staff 직무도 모집한다.",
-        "segmentEvidenceUrl": "https://www.yna.co.kr/view/AKR20231207113400017"
+        "segmentEvidenceUrl": "https://www.yna.co.kr/view/AKR20231207113400017",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "C",
+          "label": "시리즈 C (글로벌 본사·2021년, 2023년은 구주 거래)",
+          "source": "https://www.moloco.com/press-releases/moloco-welcomes-new-investors",
+          "asOf": "2026-12-09"
+        },
+        "salaryReference": {
+          "label": "약 5,020만원 · 자소설닷컴 국내 법인 전체 초봉(공공데이터 기반). 적용 연도·개발직·인턴 급여 미표기",
+          "source": "https://jasoseol.com/companies/14014",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "서울 강남구",
       "role": "서버 소프트웨어 엔지니어 인턴 · 별도 스태프 백엔드",
@@ -6969,7 +7809,14 @@
         "hiringUrl": "https://www.wanted.co.kr/wd/401166",
         "evidenceUrl": "https://www.wanted.co.kr/wd/401166",
         "classificationNote": "자체 숙박시설 관리 플랫폼 VPMS의 백엔드와 백오피스·내부 개발 도구를 함께 개발하는 풀스택 직무다.",
-        "segmentEvidenceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464035"
+        "segmentEvidenceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50464035",
+        "salaryChecked": "2026-12-09",
+        "funding": {
+          "stage": "pre-A",
+          "label": "프리시리즈 A (2024.05)",
+          "source": "https://www.mt.co.kr/future/2024/05/24/2024052409394797694",
+          "asOf": "2026-12-09"
+        }
       },
       "region": "서울 서초구",
       "role": "숙박관리 플랫폼 풀스택 엔지니어 · 백엔드 포함",
@@ -10260,6 +11107,54 @@
       "action": "이전 공고의 신입·학력 조건은 새 공고에서 재확인.",
       "url": "https://www.wanted.co.kr/wd/63780",
       "sourceLabel": "확인 원문"
+    },
+    {
+      "id": "2026-12-09-pay-rounds-eactive",
+      "date": "2026-12-09",
+      "companyId": "eactive",
+      "type": "추가",
+      "title": "보충역 Java 신입 제시액 확인",
+      "before": "회사 카드에 신입 급여 금액 미기재",
+      "after": "2,800~3,000만원 · 2026 보충역 Java 신입, 이공계 대졸 이상 · 퇴직연금",
+      "action": "이공계 대졸 이상 조건과 박람회 공고를 함께 확인하세요.",
+      "url": "https://xn--ok0bo8ff0e5b053afmbh9mnllikartl1bhh4rt9es73a8hflz9b.kr/pages/job_detail.php?id=312",
+      "sourceLabel": "채용 공고"
+    },
+    {
+      "id": "2026-12-09-pay-rounds-bio",
+      "date": "2026-12-09",
+      "companyId": "bio",
+      "type": "추가",
+      "title": "이전 보충역 ERP 신입 공고의 급여 확인",
+      "before": "회사 카드에 신입 급여 금액 미기재",
+      "after": "3,000만~3,200만원 · 2026년 보충역 ERP 신입 개발·유지보수 공고. 대학 휴학 이상, 11월 30일 마감",
+      "action": "해당 공고는 11월 30일 마감됐습니다.",
+      "url": "https://ksearch.co.kr/job/2000001531900",
+      "sourceLabel": "채용 공고"
+    },
+    {
+      "id": "2026-12-09-pay-rounds-promr",
+      "date": "2026-12-09",
+      "companyId": "promr",
+      "type": "추가",
+      "title": "지난 신입 백엔드 공고의 급여 확인",
+      "before": "회사 카드에 신입 급여 금액 미기재",
+      "after": "3,200만원 · 2026.10 마감한 신입 백엔드 공고(Kotlin/Spring Boot), 주 40시간. 현재 상시 공고 적용액 미확인",
+      "action": "상시채용에 적용될 처우는 별도로 확인하세요.",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55175839",
+      "sourceLabel": "채용 공고"
+    },
+    {
+      "id": "2026-12-09-pay-rounds-liner",
+      "date": "2026-12-09",
+      "companyId": "liner",
+      "type": "추가",
+      "title": "라이너 시리즈 C 확인",
+      "before": "회사 카드에 투자 단계 미기재",
+      "after": "시리즈 C (2026.08)",
+      "action": "투자 단계와 공고의 경력 요건을 함께 확인하세요.",
+      "url": "https://liner.com/ko/news/Liner-SeriesC",
+      "sourceLabel": "투자 발표"
     }
   ],
   "runs": [
@@ -10919,8 +11814,8 @@
     {
       "id": "roster-junior-hiring-2026-12-09",
       "date": "2026-12-09",
-      "summary": "지정사업장 612곳 대조 · 회사 40곳 추가",
-      "coverage": "병무청 산업기능요원 정보처리·게임S/W·애니메이션·통신기기·영상게임 5개 업종 801개 사업장을 지역별로 대조했다. 기존 희망지역 및 판교 판별용 성남 사업장 612곳 중 보충역 배정 필터에 포함된 512곳(지역 일치 465, 판교권 도로 28, 성남 추가 확인 19)을 회사명별로 검색했다. 병역일터 전체 채용 목록 485건을 대조하고 기업 채용 페이지·공식 접수처·공개 채용공고와 보충역 박람회의 직무 및 신입 급여를 확인했다. 512곳 중 자사 홈페이지나 회사가 지정한 채용 경로를 열어 링크를 제공한 곳은 467곳이다. 나머지 45곳은 자사 채용 경로를 직접 확인하지 못했다. 병역일터나 구인 사이트에서 확인한 직무는 별도로 수록했다. 명부는 사업장 단위이며 실제 직무·신입 모집·신규 편입과 별개다. 성남 주소만으로 판교 근무를 확정하지 않았다. 급여는 신입 공고 제시액이고 상여·학력 조건은 원문 표기를 따랐다.",
+      "summary": "지정사업장 612곳 대조 · 회사 40곳 추가 · 신입 초봉·투자 단계 보강",
+      "coverage": "병무청 산업기능요원 정보처리·게임S/W·애니메이션·통신기기·영상게임 5개 업종 801개 사업장을 지역별로 대조했다. 기존 희망지역 및 판교 판별용 성남 사업장 612곳 중 보충역 배정 필터에 포함된 512곳(지역 일치 465, 판교권 도로 28, 성남 추가 확인 19)을 회사명별로 검색했다. 병역일터 전체 채용 목록 485건을 대조하고 기업 채용 페이지·공식 접수처·공개 채용공고와 보충역 박람회의 직무 및 신입 급여를 확인했다. 512곳 중 자사 홈페이지나 회사가 지정한 채용 경로를 열어 링크를 제공한 곳은 467곳이다. 나머지 45곳은 자사 채용 경로를 직접 확인하지 못했다. 병역일터나 구인 사이트에서 확인한 직무는 별도로 수록했다. 명부는 사업장 단위이며 실제 직무·신입 모집·신규 편입과 별개다. 성남 주소만으로 판교 근무를 확정하지 않았다. 급여는 신입 공고 제시액이고 상여·학력 조건은 원문 표기를 따랐다.\n초봉 금액이 비어 있던 145곳의 신입 공고와 기업별 초임 자료를 검색해 59곳에 금액을 추가했다. 채용 카드 163곳 중 해당 직무 신입 제시액 19곳, 과거 공고·기업 전체 등 참고 초봉 58곳, 금액 미확인 86곳이다. 금액의 적용 연도와 조회일을 구분했다. 스타트업 68곳 중 62곳은 비교할 수 있는 공개 투자 단계를 확인했다. 투자 라운드는 직원 수가 아닌 공개 투자 이력을 뜻한다.",
       "checkedCompanyIds": [
         "nodeinfra",
         "ably",
@@ -11011,6 +11906,18 @@
         {
           "label": "보충역 채용박람회 공지",
           "url": "https://work.mma.go.kr/caisBYIS/board/boardView.do?gesipan_gbcd=13&ilryeon_no=2001931395&menu_id=m_m8_6&tmpl_id=1"
+        },
+        {
+          "label": "이액티브 보충역 신입 제시액",
+          "url": "https://xn--ok0bo8ff0e5b053afmbh9mnllikartl1bhh4rt9es73a8hflz9b.kr/pages/job_detail.php?id=312"
+        },
+        {
+          "label": "프로엠알 신입 백엔드 과거 공고",
+          "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55175839"
+        },
+        {
+          "label": "라이너 시리즈 C 발표",
+          "url": "https://liner.com/ko/news/Liner-SeriesC"
         }
       ]
     }

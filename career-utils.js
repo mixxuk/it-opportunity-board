@@ -19,6 +19,15 @@ export function validateCareers(data) {
     ids.add(c.id);
     for(const k of ['name','region','role','stack','status','eligibility','military','deadline','note'])if(typeof c[k]!=='string')fail(k);
     if(!c.name||!isDate(c.checked)||c.checked>data.lastResearchDate||!careerStatuses.includes(c.status)||typeof c.candidate!=='boolean')fail('company conditions');
+    for (const key of ['salary','salaryReference','funding']) {
+      const fact = c.profile?.[key];
+      if (fact === undefined) continue;
+      if (!fact || typeof fact.label !== 'string' || !fact.label.trim() || !safeLink(fact.source) ||
+          !isDate(fact.asOf) || fact.asOf > data.lastResearchDate) fail(key);
+      if (key === 'funding' && (typeof fact.stage !== 'string' || !fact.stage.trim())) fail('funding stage');
+    }
+    if (c.profile?.salaryChecked !== undefined &&
+        (!isDate(c.profile.salaryChecked) || c.profile.salaryChecked > data.lastResearchDate)) fail('salary check date');
     if(c.deadlineSort!==undefined){
       const s=c.deadlineSort;
       if(!s||typeof s.source!=='string'||!Array.isArray(s.dates)||!s.dates.length||!s.dates.every(isDate)||new Set(s.dates).size!==s.dates.length)fail('deadline sort dates');
@@ -152,9 +161,14 @@ function category(labels,value) {
   return Object.hasOwn(labels,value) ? value : 'unknown';
 }
 
-// The list has already been sorted by the user's chosen secondary sort.
-// Each company belongs to exactly one role section, business and segment.
-export function groupCareerCompanies(companies,today=careerToday()) {
+// Unclassified investments cannot be placed on the lettered series scale.
+const fundingOrder = ['pre-IPO','H','G','F','E','D','pre-D','C','pre-C','B','pre-B','A','pre-A','seed'];
+function fundingRank(company) {
+  const index = fundingOrder.indexOf(company.profile?.funding?.stage);
+  return index < 0 ? fundingOrder.length : index;
+}
+
+export function groupCareerCompanies(companies,today=careerToday(),sort='priority') {
   const sections=[{backend:true,companies:[]},{backend:false,companies:[]}];
   for(const company of companies) sections[isOpenBackend(company,today)?0:1].companies.push(company);
   return sections.filter(section=>section.companies.length).map(section=>({
@@ -162,9 +176,13 @@ export function groupCareerCompanies(companies,today=careerToday()) {
     count:section.companies.length,
     businesses:Object.keys(businessLabels).map(business=>{
       const rows=section.companies.filter(c=>category(businessLabels,c.profile?.business)===business);
-      const segments=Object.keys(segmentLabels).map(segment=>({
-        segment, companies:rows.filter(c=>category(segmentLabels,c.profile?.segment)===segment)
-      })).filter(group=>group.companies.length);
+      const segments=Object.keys(segmentLabels).map(segment=>{
+        const companies=rows.filter(c=>category(segmentLabels,c.profile?.segment)===segment);
+        if (segment==='startup' && sort==='priority') {
+          companies.sort((a,b)=>fundingRank(a)-fundingRank(b));
+        }
+        return {segment,companies};
+      }).filter(group=>group.companies.length);
       return {business,count:rows.length,segments};
     }).filter(group=>group.count)
   }));

@@ -70,15 +70,17 @@ function renderCompanies(current){
   const regions=['서울','판교','용인','수원','화성',...Object.keys(regionGroups)];
   q('#career-content').innerHTML=`
     ${current==='candidates'?'<div class="notice"><span>ⓘ</span><span>신규 지정 절차를 추적한 사업장이에요. 회사별 최종 선정 결과와 시행일, 신규 편입 수용 여부는 개별 기록에서 확인하세요.</span></div>':''}
-    <div class="career-list-intro"><div><h2>${title}</h2><p>사업 유형과 기업 분류별로 탐색하세요. 초봉은 원문에서 신입에게 제시한 연봉을 확인한 경우에 표시해요.</p></div>
+    <div class="career-list-intro"><div><h2>${title}</h2><p>스타트업은 각 그룹 안에서 최근 공개된 투자 라운드가 높은 순으로 보여요.</p></div>
     <details class="career-legend"><summary>분류 · 조사 범위</summary>
     <dl><dt>Product-driven · SI/SM</dt><dd>해당 직무에서 자체 제품을 개발·운영하는지, 고객사 시스템을 구축·운영하는지에 따라 분류해요.</dd>
     <dt>빅테크 · 스타트업 · 그 외</dt><dd>대규모 기술 플랫폼 운영사는 빅테크로, 기업 소개나 기업 자료에서 스타트업으로 확인된 회사는 스타트업으로 표시해요. 근거가 부족한 회사는 분류 확인 중으로 남겨요.</dd>
+    <dt>투자 단계</dt><dd>기본 정렬에서는 후기 투자부터 시리즈 C, B, A, 초기 투자 순으로 보여요. 단계를 비교하기 어려운 회사는 그룹 끝에 모아요.</dd>
+    <dt>신입 제시 연봉 · 참고 초봉</dt><dd>해당 직무의 신입 제시액과 회사 단위 초봉·과거 공고 등 참고 자료를 구분해요. 금액 옆에서 출처와 조사일을 확인할 수 있어요.</dd>
     <dt>상시채용</dt><dd>모집 원문에서 상시채용을 명시한 회사는 청록색으로 표시해요. 채용 시 마감과 기한 미표시는 따로 표시해요.</dd>
     <dt>지원 검토 · 조건 확인</dt><dd>채용 접수, 신입·학력 조건, 병역지정 및 신규 편입 여부는 각각 확인해요. 회사 상세에서 검토 근거를 볼 수 있어요.</dd>
     <dt>조사 범위 · ${researchDate}</dt><dd>${esc(data.coverage)}</dd></dl></details></div>
     <div class="toolbar career-toolbar"><label class="search-wrap"><span aria-hidden="true">⌕</span><input type="search" id="career-search" placeholder="회사, 기술, 근무지로 검색" aria-label="채용 회사 검색" value="${esc(filters.query)}"></label>
-    ${selectFilter('sort','그룹 내 정렬',[['priority','검토 순서'],['deadline','마감일 가까운 순'],['checked','최근 확인순'],['name','회사 이름순']])}</div>
+    ${selectFilter('sort','그룹 내 정렬',[['priority','기본 · 스타트업 투자 단계순'],['deadline','마감일 가까운 순'],['checked','최근 확인순'],['name','회사 이름순']])}</div>
     <div class="career-filter-row">
     ${selectFilter('business','사업 유형',[['','전체 유형'],...Object.entries(businessLabels)])}
     ${selectFilter('segment','기업 분류',[['','전체 기업'],...Object.entries(segmentLabels)])}
@@ -97,11 +99,23 @@ function renderCompanies(current){
     q('#career-'+key).addEventListener('change',e=>{filters[key]=e.target.value;renderCompanyList(current);});
   }
 }
-function salarySummary(c){
-  const salary=c.profile?.salary;
-  if(!salary?.label||!safeLink(salary.source))return '<span class="career-salary-unknown">금액 미확인</span>';
-  return `<strong>${esc(salary.label)}</strong> ${href(salary.source,'연봉 근거','career-inline-source')}
-    ${salary.asOf?`<small>${esc(salary.asOf)} 기준</small>`:''}`;
+function sourcedFact(fact) {
+  return `<strong>${esc(fact.label)}</strong> ${href(fact.source,'출처','career-inline-source')}
+    <small>${esc(fact.asOf)} 조사</small>`;
+}
+function profileFacts(profile={}) {
+  const checked=profile.salaryChecked ? ` <small>${esc(profile.salaryChecked)} 조사</small>` : '';
+  const facts=[['신입 제시 연봉', profile.salary ? sourcedFact(profile.salary) :
+    `<span class="career-salary-unknown">금액 미확인</span>${checked}`]];
+  if (profile.salaryReference) facts.push(['참고 초봉',sourcedFact(profile.salaryReference)]);
+  if (profile.segment==='startup') {
+    facts.push(['공개 투자 단계',profile.funding ? sourcedFact(profile.funding) : '단계 미확인']);
+  }
+  return facts;
+}
+function profileRows(profile,detail=false) {
+  return profileFacts(profile).map(([label,value])=>
+    `<div${detail?' class="detail-item full"':''}><dt>${label}</dt><dd>${value}</dd></div>`).join('');
 }
 function hiringLabel(c,today){
   const state=hiringStatus(c,today);
@@ -116,7 +130,7 @@ function companyCard(c,today,latest){
     <h5><button class="card-title" data-career-open="${c.id}">${esc(c.name)}</button></h5>
     <p class="career-role">${esc(c.role)}</p>
     <dl class="career-card-facts">
-    <div><dt>신입 제시 연봉</dt><dd>${salarySummary(c)}</dd></div>
+    ${profileRows(profile)}
     <div><dt>신입 지원 조건</dt><dd>${esc(c.eligibility)}</dd></div>
     <div><dt>보충역 편입</dt><dd>${esc(c.military)}</dd></div>
     <div><dt>근무지</dt><dd>${esc(c.region)}</dd></div>
@@ -128,7 +142,7 @@ function companyCard(c,today,latest){
 }
 function renderCompanyList(current=view()){
   const today=careerToday(),list=selectCompanies(data,{...filters,view:current,saved,today});
-  const sections=groupCareerCompanies(list,today);
+  const sections=groupCareerCompanies(list,today,filters.sort);
   q('#career-result-count').innerHTML=`<strong>${list.length}개</strong> 회사 · 전체 기록 ${data.companies.length}개`;
   const latest=new Map(data.events.filter(e=>e.date===data.lastResearchDate).map(e=>[e.companyId,e]));
   q('#career-results').innerHTML=sections.map(section=>`<section class="career-role-section">
@@ -181,7 +195,7 @@ function renderRegistryList(){
   q('#registry-count').textContent=sites.length?`${sites.length}개 사업장 중 ${start+1}–${Math.min(start+pageSize,sites.length)}번째`:'검색 결과 0개';
   const detail=(c)=>companies.has(c.companyId)?`<button class="detail-btn" data-career-open="${esc(c.companyId)}">회사 기록 보기 ↗</button>`:'';
   const listing=sites.slice(start,start+pageSize).map(c=>`<li>
-    <div class="registry-company"><strong>${esc(c.name)}</strong><span>${esc(c.address)}</span><span>${esc([c.sector,c.product].filter(Boolean).join(' · '))}</span><span>신입 제시 연봉 · ${salarySummary(companies.get(c.companyId)||{})}</span></div>
+    <div class="registry-company"><strong>${esc(c.name)}</strong><span>${esc(c.address)}</span><span>${esc([c.sector,c.product].filter(Boolean).join(' · '))}</span>${profileFacts(companies.get(c.companyId)?.profile).map(([label,value])=>`<span>${label} · ${value}</span>`).join('')}</div>
     <div class="registry-checks"><span>${c.supplementaryAvailable?'보충역 배정 필터 일치':'보충역 배정 필터 미포함'}</span>
     <span>${c.mmaPosting?'배정 · 공고 필터 동시 일치':'배정 · 공고 필터 동시 일치 외'}</span></div>
     <div class="registry-source"><span>${esc(c.lookupStatus||'개별 채용 확인 전')}</span>
@@ -215,7 +229,7 @@ function openCompany(id){
   const segmentEvidence=href(profile.segmentEvidenceUrl,'기업 분류 근거','career-inline-source');
   const classification=`<div class="detail-item full"><dt>사업 유형 · 기업 분류</dt>
     <dd>${esc(business)} · ${esc(segment)}${profile.classificationNote?`<br>${esc(profile.classificationNote)}`:''} ${evidence} ${segmentEvidence}</dd></div>`;
-  const salary=`<div class="detail-item full"><dt>신입 제시 연봉</dt><dd>${salarySummary(c)}</dd></div>`;
+  const salary=profileRows(profile,true);
   const hiring=`<div class="detail-item full"><dt>접수 확인</dt><dd>${hiringLabel(c,careerToday())}
     ${profile.hiringChecked?`<small>${esc(profile.hiringChecked)} 확인</small>`:''} ${href(profile.hiringUrl,'모집 근거','career-inline-source')}</dd></div>`;
   const history=data.events.filter(e=>e.companyId===id).sort((a,b)=>b.date.localeCompare(a.date));

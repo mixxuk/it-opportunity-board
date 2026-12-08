@@ -144,3 +144,35 @@ test('registry keeps worksites separate from listings and validates linked compa
   assert.throws(()=>validateCareers({...withRegistry,registry:{...withRegistry.registry,companies:[{...site,companyId:'absent-worksite'}]}}),/registry company link/);
   assert.throws(()=>validateCareers({...withRegistry,registry:{...withRegistry.registry,companies:[{...site,careersUrl:'javascript:bad'}]}}),/registry careers link/);
 });
+
+test('default startup order follows funding stage within each group and respects explicit sorts',()=>{
+  const row=(id,stage,segment='startup')=>({
+    ...filterFixture.companies[0],id,name:id,profile:{business:'product',segment,
+      funding:stage?{stage,label:stage,source:'https://example.com/round',asOf:'2026-12-09'}:undefined}
+  });
+  const companies=[row('a','A'),row('b',null),row('c','B'),row('d','C'),row('e','B'),row('f','D'),
+    row('g','seed'),row('h','pre-A'),row('i','pre-B'),row('other1','A','other'),row('other2','D','other')];
+  const groups=(sort)=>groupCareerCompanies(companies,'2026-12-09',sort)[0].businesses[0].segments;
+  const ids=group=>group.companies.map(c=>c.id);
+  assert.deepEqual(ids(groups('priority')[0]),['f','d','c','e','i','a','h','g','b']);
+  assert.deepEqual(ids(groups('priority')[1]),['other1','other2']);
+  for(const sort of ['name','deadline','checked'])assert.deepEqual(ids(groups(sort)[0]),['a','b','c','d','e','f','g','h','i']);
+});
+
+test('sourced compensation and funding facts reject unsafe URLs and impossible check dates',()=>{
+  const fixture=structuredClone(data);
+  const profile=fixture.companies[0].profile={};
+  const fact={label:'기업 신입 초봉',source:'https://example.com/salary',asOf:fixture.lastResearchDate};
+  profile.salaryReference=fact;
+  profile.funding={...fact,stage:'B'};
+  profile.salaryChecked=fixture.lastResearchDate;
+  assert.equal(validateCareers(fixture),fixture);
+  profile.salaryReference={...fact,source:'javascript:bad'};
+  assert.throws(()=>validateCareers(fixture),/salaryReference/);
+  delete profile.salaryReference;
+  profile.salaryChecked='2026-02-30';
+  assert.throws(()=>validateCareers(fixture),/salary check date/);
+  delete profile.salaryChecked;
+  profile.funding={...fact,stage:''};
+  assert.throws(()=>validateCareers(fixture),/funding stage/);
+});
