@@ -1,8 +1,12 @@
 import {isDate} from './catalog-utils.js';
 export const careerStatuses=['지원 검토','조건 확인','예외 문의','원문 재확인','재공고 감시','지정 대기'];
 export const careerEventTypes=['추가','변경','정정','마감','재확인','확인 필요'];
-export function safeLink(value) {
-  try {return typeof value==='string' && new URL(value).protocol==='https:';} catch {return false;}
+export function safeLink(value, allowHttp=false) {
+  try {
+    const url=new URL(value);
+    return typeof value==='string' && !url.username && !url.password &&
+      (url.protocol==='https:' || (allowHttp && url.protocol==='http:'));
+  } catch {return false;}
 }
 export function validateCareers(data) {
   const fail=key=>{throw new Error('Invalid careers: '+key);};
@@ -20,6 +24,17 @@ export function validateCareers(data) {
       if(!s||typeof s.source!=='string'||!Array.isArray(s.dates)||!s.dates.length||!s.dates.every(isDate)||new Set(s.dates).size!==s.dates.length)fail('deadline sort dates');
     }
     if(!Array.isArray(c.links)||c.links.some(x=>typeof x.label!=='string'||!safeLink(x.url)))fail('company links');
+  }
+  if(data.registry){
+    const registry=data.registry;
+    if(!isDate(registry.asOf)||!safeLink(registry.sourceUrl)||typeof registry.scope!=='string'||!Array.isArray(registry.companies))fail('registry');
+    for(const site of registry.companies){
+      if(!site||!site.name||typeof site.name!=='string'||typeof site.address!=='string'||typeof site.sector!=='string'||
+         typeof site.supplementaryAvailable!=='boolean'||typeof site.mmaPosting!=='boolean')fail('registry site');
+      if(site.careersUrl&&!safeLink(site.careersUrl,true))fail('registry careers link');
+      if(site.registryUrl&&!safeLink(site.registryUrl))fail('registry source link');
+      if(site.companyId&&!ids.has(site.companyId))fail('registry company link');
+    }
   }
   const events=new Set();
   for(const e of data.events){
@@ -105,12 +120,62 @@ export function nextCareerDeadline(company,today=careerToday()) {
   // current public description for legacy records or unmatched metadata.
   const s=company.deadlineSort;
   const dates=s?.source===company.deadline&&Array.isArray(s.dates)?s.dates:parseCareerDeadlines(company.deadline);
-  return dates.filter(d=>isDate(d)&&d>=today).sort()[0]??null;
+  const profile=company.profile;
+  const verified=profile?.hiring==='dated'&&safeLink(profile.hiringUrl)&&isDate(profile.hiringChecked)&&
+    profile.hiringChecked<=today&&isDate(profile.hiringUntil)?[profile.hiringUntil]:[];
+  return [...dates,...verified].filter(d=>isDate(d)&&d>=today).sort()[0]??null;
 }
-export function selectCompanies(data,{view='all',query='',status='',region='',stack='',sort='priority',saved=new Set(),today=careerToday()}={}) {
+export const businessLabels = {product:'Product-driven', si:'SI/SM', unknown:'사업 유형 확인 중'};
+export const segmentLabels = {bigtech:'빅테크', startup:'스타트업', other:'그 외', unknown:'기업 분류 확인 중'};
+export const hiringLabels = {
+  rolling:'상시채용', 'until-filled':'채용 시 마감', dated:'기간 모집', open:'접수 확인',
+  pool:'인재풀', closed:'모집 종료', expired:'기한 경과', unverified:'접수 미확인'
+};
+
+export function hiringStatus(company, today=careerToday()) {
+  const profile = company.profile;
+  if (company.status === '재공고 감시' && !['closed','pool'].includes(profile?.hiring)) return 'unverified';
+  if (!profile || !Object.hasOwn(hiringLabels, profile.hiring) ||
+      !safeLink(profile.hiringUrl) || !isDate(profile.hiringChecked) || profile.hiringChecked > today) return 'unverified';
+  if (profile.hiring !== 'dated') return profile.hiring;
+  if (isDate(profile.hiringUntil)) return profile.hiringUntil < today ? 'expired' : 'dated';
+  if (nextCareerDeadline(company,today)) return 'dated';
+  return nextCareerDeadline(company,'0001-01-01') ? 'expired' : 'unverified';
+}
+
+export function isOpenBackend(company,today=careerToday()) {
+  return company.profile?.roleType === 'backend' &&
+    ['rolling','until-filled','dated','open'].includes(hiringStatus(company,today));
+}
+
+function category(labels,value) {
+  return Object.hasOwn(labels,value) ? value : 'unknown';
+}
+
+// The list has already been sorted by the user's chosen secondary sort.
+// Each company belongs to exactly one role section, business and segment.
+export function groupCareerCompanies(companies,today=careerToday()) {
+  const sections=[{backend:true,companies:[]},{backend:false,companies:[]}];
+  for(const company of companies) sections[isOpenBackend(company,today)?0:1].companies.push(company);
+  return sections.filter(section=>section.companies.length).map(section=>({
+    backend:section.backend,
+    count:section.companies.length,
+    businesses:Object.keys(businessLabels).map(business=>{
+      const rows=section.companies.filter(c=>category(businessLabels,c.profile?.business)===business);
+      const segments=Object.keys(segmentLabels).map(segment=>({
+        segment, companies:rows.filter(c=>category(segmentLabels,c.profile?.segment)===segment)
+      })).filter(group=>group.companies.length);
+      return {business,count:rows.length,segments};
+    }).filter(group=>group.count)
+  }));
+}
+
+export function selectCompanies(data,{view='all',query='',status='',region='',stack='',business='',segment='',hiring='',sort='priority',saved=new Set(),today=careerToday()}={}) {
   const q=query.trim().toLocaleLowerCase();
   const companies=data.companies.filter(c=>
     (view!=='candidates'||c.candidate)&&(view!=='saved'||saved.has(c.id))&&
+    (!business||category(businessLabels,c.profile?.business)===business)&&
+    (!segment||category(segmentLabels,c.profile?.segment)===segment)&&(!hiring||hiringStatus(c,today)===hiring)&&
     (!status||c.status===status)&&(!region||(regionGroups[region]||[region]).some(city=>c.region.includes(city)))&&
     (!stack||(stack==='java'?/java|spring|kotlin/i.test(c.stack):stack==='node'?/node|nest|typescript|express/i.test(c.stack):/C\+\+|C#|C\/C|게임|보안|OS|Python|QA|SE\b/i.test(c.stack+' '+c.role)))&&
     (!q||[c.name,c.region,c.role,c.stack,c.eligibility,c.military,c.note].join(' ').toLocaleLowerCase().includes(q))

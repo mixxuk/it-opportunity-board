@@ -1,10 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {validateCareers,selectCompanies,careerToday,nextCareerDeadline,parseCareerDeadlines,loadCareers,safeLink} from './career-utils.js';
+import {validateCareers,selectCompanies,careerToday,nextCareerDeadline,parseCareerDeadlines,loadCareers,safeLink,hiringStatus,groupCareerCompanies,isOpenBackend} from './career-utils.js';
 import {nextScheduledRun,updateIsOverdue} from './catalog-utils.js';
 const data=JSON.parse(readFileSync(new URL('careers.json',import.meta.url),'utf8'));
-const filterFixture={companies:[{...data.companies[0],id:'sample',name:'예시기업',region:'서울',stack:'Java Spring',status:'지원 검토',candidate:true},{...data.companies[0],id:'watch',name:'감시기업',region:'수원',stack:'Python',status:'재공고 감시',candidate:false}]};
+const filterFixture={companies:[{...data.companies[0],profile:undefined,id:'sample',name:'예시기업',region:'서울',stack:'Java Spring',status:'지원 검토',candidate:true},{...data.companies[0],profile:undefined,id:'watch',name:'감시기업',region:'수원',stack:'Python',status:'재공고 감시',candidate:false}]};
 test('company history retains identity and rejects unsafe or orphaned data',()=>{
   assert.equal(validateCareers(data),data);
   const duplicate=structuredClone(data);duplicate.companies.push(duplicate.companies[0]);assert.throws(()=>validateCareers(duplicate));
@@ -82,6 +82,8 @@ test('legacy narrative deadlines work without a data migration',()=>{
 });
 test('optional deadline metadata is validated and stale metadata never affects ordering',()=>{
   const fixture=structuredClone(data),company=fixture.companies[0];
+  delete company.profile;
+  company.deadline='접수 기한 미표시';
   company.deadlineSort={source:company.deadline,dates:['2026-02-30']};
   assert.throws(()=>validateCareers(fixture),/deadline sort dates/);
   company.deadlineSort={source:company.deadline,dates:['2027-01-03','2027-01-03']};
@@ -109,3 +111,36 @@ test('fresh source is loaded independently of event data',async()=>{
   assert.equal(result.fallback,false);assert.equal(calls.length,1);assert(calls[0].endsWith('/careers.json?t=0'));
 });
 
+
+test('only sourced, open backend roles lead the business and segment groups',()=>{
+  const profile={business:'product',segment:'startup',roleType:'backend',hiring:'rolling',
+    hiringChecked:'2026-12-01',hiringUrl:'https://example.com/job'};
+  const row=(id,patch={})=>({...filterFixture.companies[0],id,profile:{...profile,...patch}});
+  const product=row('p'),si=row('si',{business:'si',segment:'other',hiring:'until-filled'});
+  const closed=row('closed',{hiring:'closed'}),mixed=row('mixed',{roleType:'mixed'});
+  const expired=row('expired',{hiring:'dated',hiringUntil:'2026-12-08'});
+  const due=row('due',{hiring:'dated',hiringUntil:'2026-12-09'});
+  const unsourced=row('unsourced',{hiringUrl:''});
+  const unknown={...row('legacy'),profile:undefined,deadline:'이전 공고 상시채용'};
+  const companies=[mixed,expired,si,unknown,closed,unsourced,product,due];
+  const today='2026-12-09';
+  const groups=groupCareerCompanies(companies,today);
+  assert.deepEqual(groups.map(s=>s.count),[3,5]);
+  assert.deepEqual(groups[0].businesses.map(g=>g.business),['product','si']);
+  assert.deepEqual(groups[0].businesses[0].segments[0].companies.map(c=>c.id),['p','due']);
+  assert.equal(groups[1].businesses.at(-1).segments[0].segment,'unknown');
+  assert.equal(nextCareerDeadline({...due,deadline:'원문에 별도 표기',deadlineSort:undefined},today),'2026-12-09');
+  assert.equal(hiringStatus(expired,today),'expired');
+  assert.equal(hiringStatus(unknown,today),'unverified');
+  assert.equal(isOpenBackend({...product,status:'재공고 감시'},today),false);
+  assert.deepEqual(selectCompanies({companies},{today,business:'product',segment:'startup',hiring:'rolling'}).map(c=>c.id).sort(),['mixed','p']);
+});
+
+test('registry keeps worksites separate from listings and validates linked company identities',()=>{
+  const site={name:'회사',address:'서울',sector:'정보처리',area:'서울',supplementaryAvailable:true,mmaPosting:false,
+    careersUrl:'https://example.com/careers',companyId:data.companies[0].id};
+  const withRegistry={...data,registry:{asOf:data.lastResearchDate,scope:'서울',sourceUrl:'https://example.com/registry',companies:[site]}};
+  assert.equal(validateCareers(withRegistry),withRegistry);
+  assert.throws(()=>validateCareers({...withRegistry,registry:{...withRegistry.registry,companies:[{...site,companyId:'absent-worksite'}]}}),/registry company link/);
+  assert.throws(()=>validateCareers({...withRegistry,registry:{...withRegistry.registry,companies:[{...site,careersUrl:'javascript:bad'}]}}),/registry careers link/);
+});
