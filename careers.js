@@ -1,5 +1,4 @@
-import {loadCareers,validateCareers,selectCompanies,careerToday,nextCareerDeadline,careerStatuses,regionGroups,safeLink,groupCareerCompanies,isOpenBackend,hiringStatus,hiringLabels,businessLabels,segmentLabels} from './career-utils.js';
-import {nextScheduledRun,updateIsOverdue} from './catalog-utils.js';
+import {loadCareers,validateCareers,selectCompanies,careerToday,careerScheduleStatus,nextCareerDeadline,careerStatuses,regionGroups,safeLink,groupCareerCompanies,isOpenBackend,hiringStatus,hiringLabels,businessLabels,segmentLabels} from './career-utils.js';
 const q=(s,root=document)=>root.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const opt=(v,label,current)=>`<option value="${esc(v)}"${v===current?' selected':''}>${esc(label)}</option>`;
@@ -18,10 +17,11 @@ export function renderCareerStatus(){
   const panel=q('#update-status');if(!panel)return;
   panel.hidden=false;
   if(!data){panel.innerHTML=`<div class="update-status-main"><span class="update-tag">채용 조사 자료 ${failed?'연결 확인 필요':'불러오는 중'}</span><a href="#/all">활동 공고 보기 →</a></div>`;return;}
-  const next=nextScheduledRun(data.automation);
-  const overdue=updateIsOverdue({automation:data.automation,lastResearchAt:data.updatedAt});
+  const {next,overdue,daysLabel}=careerScheduleStatus(data.automation,data.updatedAt);
+  const time=next?new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',hour:'numeric',minute:'2-digit'}).format(next):'';
+  const scheduleDescription=next?`채용은 매주 ${daysLabel} ${time} 전후, 해커톤·부트캠프·공모전은 3일마다 별도로 조사해요.`:'해커톤·부트캠프·공모전은 3일마다 별도로 조사해요.';
   const date=next?new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',month:'numeric',day:'numeric',weekday:'short',hour:'numeric',minute:'2-digit'}).format(next):'';
-  panel.innerHTML=`<div class="update-status-main"><div><span class="update-tag${failed||overdue?' delayed':''}">↻ ${failed?'새 자료 연결 확인 필요':overdue?'채용 갱신 확인 필요':data.automation?.enabled?'매주 월요일 채용 조사':'채용 조사 기록'}</span><span class="update-date">마지막 조사 <strong>${esc(data.lastResearchDate)}</strong></span>${next?`<span class="update-date">다음 예정 <strong>${esc(date)} 전후</strong> · 한국시간</span>`:''}</div><button class="refresh-data" data-career-refresh ${busy?'disabled':''}>${busy?'불러오는 중…':'최신 채용 목록 불러오기 ↻'}</button></div><p class="update-description">${failed?'새 자료를 불러오지 못해 마지막 자료를 유지해요.':overdue?'예정 시각 이후 새 조사 기록이 없어요. 마지막 조사일을 확인해 주세요.':fallback?'현재 사이트에 보관된 자료를 표시해요. 최신 자료 연결은 다시 확인해 주세요.':'채용은 매주 월요일 오전 9시 전후, 해커톤·부트캠프·공모전은 3일마다 별도로 조사해요.'}</p>`;
+  panel.innerHTML=`<div class="update-status-main"><div><span class="update-tag${failed||overdue?' delayed':''}">↻ ${failed?'새 자료 연결 확인 필요':overdue?'채용 갱신 확인 필요':next?`매주 ${daysLabel} 채용 조사`:'채용 조사 기록'}</span><span class="update-date">마지막 조사 <strong>${esc(data.lastResearchDate)}</strong></span>${next?`<span class="update-date">다음 예정 <strong>${esc(date)} 전후</strong> · 한국시간</span>`:''}</div><button class="refresh-data" data-career-refresh ${busy?'disabled':''}>${busy?'불러오는 중…':'최신 채용 목록 불러오기 ↻'}</button></div><p class="update-description">${failed?'새 자료를 불러오지 못해 마지막 자료를 유지해요.':overdue?'예정 시각 이후 새 조사 기록이 없어요. 마지막 조사일을 확인해 주세요.':fallback?'현재 사이트에 보관된 자료를 표시해요. 최신 자료 연결은 다시 확인해 주세요.':scheduleDescription}</p>`;
   q('#footer-note').textContent=`채용 마지막 조사 ${data.lastResearchDate} · 회사 기록 ${data.companies.length}개 · 회사별 확인일은 서로 달라요.`;
 }
 export async function refreshCareers(manual=false){
@@ -75,6 +75,7 @@ function renderCompanies(current){
     <dl><dt>Product-driven · SI/SM</dt><dd>해당 직무에서 자체 제품을 개발·운영하는지, 고객사 시스템을 구축·운영하는지에 따라 분류해요.</dd>
     <dt>빅테크 · 스타트업 · 그 외</dt><dd>대규모 기술 플랫폼 운영사는 빅테크로, 기업 소개나 기업 자료에서 스타트업으로 확인된 회사는 스타트업으로 표시해요. 근거가 부족한 회사는 분류 확인 중으로 남겨요.</dd>
     <dt>투자 단계</dt><dd>기본 정렬에서는 후기 투자부터 시리즈 C, B, A, 초기 투자 순으로 보여요. 단계를 비교하기 어려운 회사는 그룹 끝에 모아요.</dd>
+    <dt>개발 신입 예상 초봉</dt><dd>개발 경력 0년을 기준으로 추정한 세전 연봉 범위예요. 적용 직무를 함께 표시하며, 회사 상세에서 산정 근거와 출처를 확인할 수 있어요.</dd>
     <dt>신입 제시 연봉 · 참고 초봉</dt><dd>해당 직무의 신입 제시액과 회사 단위 초봉·과거 공고 등 참고 자료를 구분해요. 금액 옆에서 출처와 조사일을 확인할 수 있어요.</dd>
     <dt>상시채용</dt><dd>모집 원문에서 상시채용을 명시한 회사는 청록색으로 표시해요. 채용 시 마감과 기한 미표시는 따로 표시해요.</dd>
     <dt>지원 검토 · 조건 확인</dt><dd>채용 접수, 신입·학력 조건, 병역지정 및 신규 편입 여부는 각각 확인해요. 회사 상세에서 검토 근거를 볼 수 있어요.</dd>
@@ -103,10 +104,23 @@ function sourcedFact(fact) {
   return `<strong>${esc(fact.label)}</strong> ${href(fact.source,'출처','career-inline-source')}
     <small>${esc(fact.asOf)} 조사</small>`;
 }
-function profileFacts(profile={}) {
+function estimateSummary(estimate,detail) {
+  const amount=n=>n.toLocaleString('ko-KR');
+  const range=estimate.low===estimate.high ? amount(estimate.low) : `${amount(estimate.low)}~${amount(estimate.high)}`;
+  const summary=`<strong>세전 연 ${range}만원</strong><small>개발 경력 0년 · ${esc(estimate.scope)} · 신뢰도 ${esc(estimate.confidence)}</small>`;
+  if (!detail) return summary;
+  const links=estimate.sourceUrls.map((url,i)=>{
+    const domain=new URL(url).hostname.replace(/^www\./,'');
+    return href(url,`근거 ${i+1} · ${domain}`,'career-inline-source');
+  }).join(' ');
+  return `${summary}<p>${esc(estimate.basis)}</p><small>${esc(estimate.checkedAt)} 산정 · ${links}</small>`;
+}
+function profileFacts(profile={},detail=false) {
   const checked=profile.salaryChecked ? ` <small>${esc(profile.salaryChecked)} 조사</small>` : '';
   const facts=[['신입 제시 연봉', profile.salary ? sourcedFact(profile.salary) :
     `<span class="career-salary-unknown">금액 미확인</span>${checked}`]];
+  if (profile.salaryEstimate) facts.push(['개발 신입 예상 초봉',estimateSummary(profile.salaryEstimate,detail)]);
+  if (detail && !profile.salaryEstimate && profile.salaryEstimateNote) facts.push(['개발 신입 예상 초봉',esc(profile.salaryEstimateNote)]);
   if (profile.salaryReference) facts.push(['참고 초봉',sourcedFact(profile.salaryReference)]);
   if (profile.segment==='startup') {
     facts.push(['공개 투자 단계',profile.funding ? sourcedFact(profile.funding) : '단계 미확인']);
@@ -114,7 +128,7 @@ function profileFacts(profile={}) {
   return facts;
 }
 function profileRows(profile,detail=false) {
-  return profileFacts(profile).map(([label,value])=>
+  return profileFacts(profile,detail).map(([label,value])=>
     `<div${detail?' class="detail-item full"':''}><dt>${label}</dt><dd>${value}</dd></div>`).join('');
 }
 function hiringLabel(c,today){

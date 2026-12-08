@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {validateCareers,selectCompanies,careerToday,nextCareerDeadline,parseCareerDeadlines,loadCareers,safeLink,hiringStatus,groupCareerCompanies,isOpenBackend} from './career-utils.js';
-import {nextScheduledRun,updateIsOverdue} from './catalog-utils.js';
+import {careerScheduleStatus} from './career-utils.js';
 const data=JSON.parse(readFileSync(new URL('careers.json',import.meta.url),'utf8'));
 const filterFixture={companies:[{...data.companies[0],profile:undefined,id:'sample',name:'예시기업',region:'서울',stack:'Java Spring',status:'지원 검토',candidate:true},{...data.companies[0],profile:undefined,id:'watch',name:'감시기업',region:'수원',stack:'Python',status:'재공고 감시',candidate:false}]};
 test('company history retains identity and rejects unsafe or orphaned data',()=>{
@@ -94,12 +94,28 @@ test('optional deadline metadata is validated and stale metadata never affects o
   delete company.deadlineSort;
   assert.equal(validateCareers(fixture),fixture);
 });
-test('weekly schedule remains separate from the three-day event schedule',()=>{
-  const now=Date.parse('2026-11-07T12:00:00+09:00');
-  assert.equal(nextScheduledRun(data.automation,now).toISOString(),'2026-11-09T00:00:00.000Z');
-  assert.equal(nextScheduledRun(data.automation,Date.parse('2026-11-09T10:00:00+09:00')).toISOString(),'2026-11-16T00:00:00.000Z');
-  assert.equal(updateIsOverdue({automation:data.automation,lastResearchAt:'2026-11-02T09:26:07+09:00'},now),false);
-  assert.equal(updateIsOverdue({automation:data.automation,lastResearchAt:'2026-11-02T09:26:07+09:00'},Date.parse('2026-11-10T12:00:00+09:00')),true);
+test('career schedule follows Seoul weekdays and retains the weekly legacy format',()=>{
+  const schedule={enabled:true,weekdays:[1,3,5],timeZone:'Asia/Seoul',anchorAt:'2026-12-09T09:00:00+09:00'};
+  const checked='2026-12-09T09:26:07+09:00';
+  const status=(time)=>careerScheduleStatus(schedule,checked,Date.parse(time+'+09:00'));
+  assert.ok(validateCareers({...data,automation:schedule}));
+  for(const weekdays of [[],[1,1],[0,3],[3,8],['5']]){
+    assert.throws(()=>validateCareers({...data,automation:{...schedule,weekdays}}),/automation/);
+  }
+  assert.equal(status('2026-12-08T12:00').next.toISOString(),'2026-12-09T00:00:00.000Z');
+  assert.equal(status('2026-12-09T12:00').next.toISOString(),'2026-12-11T00:00:00.000Z');
+  assert.equal(status('2026-12-11T12:00').next.toISOString(),'2026-12-14T00:00:00.000Z');
+  assert.equal(status('2026-12-14T12:00').next.toISOString(),'2026-12-16T00:00:00.000Z');
+  assert.equal(status('2026-12-11T12:00').daysLabel,'월·수·금요일');
+  assert.equal(status('2026-12-11T12:00').overdue,false);
+  assert.equal(status('2026-12-12T12:00').overdue,true);
+  const legacy={enabled:true,intervalDays:7,timeZone:'Asia/Seoul',anchorAt:'2026-11-02T09:00:00+09:00'};
+  assert.ok(validateCareers({...data,automation:legacy}));
+  const legacyStatus=(time)=>careerScheduleStatus(legacy,'2026-11-02T09:26:07+09:00',Date.parse(time+'+09:00'));
+  assert.equal(legacyStatus('2026-11-07T12:00').next.toISOString(),'2026-11-09T00:00:00.000Z');
+  assert.equal(legacyStatus('2026-11-09T10:00').next.toISOString(),'2026-11-16T00:00:00.000Z');
+  assert.equal(legacyStatus('2026-11-07T12:00').overdue,false);
+  assert.equal(legacyStatus('2026-11-10T12:00').overdue,true);
 });
 test('invalid remote data falls back to validated local history and never changes research dates',async()=>{
   let calls=0;const result=await loadCareers({fetcher:async()=>({ok:true,json:async()=>++calls===1?{}:data})});
@@ -175,4 +191,20 @@ test('sourced compensation and funding facts reject unsafe URLs and impossible c
   delete profile.salaryChecked;
   profile.funding={...fact,stage:''};
   assert.throws(()=>validateCareers(fixture),/funding stage/);
+});
+
+test('new graduate developer estimates require an ordered annual range, scope, basis, date and sources',()=>{
+  const fixture=structuredClone(data);
+  const profile=fixture.companies[0].profile={};
+  const estimate={low:3200,high:3700,scope:'웹 백엔드 개발',confidence:'보통',
+    basis:'같은 회사의 개발 신입 공고',checkedAt:fixture.lastResearchDate,sourceUrls:['https://example.com/job']};
+  profile.salaryEstimate=estimate;
+  assert.equal(validateCareers(fixture),fixture);
+  for(const patch of [{low:0},{high:3100},{high:3700.25},{scope:''},{basis:''},{confidence:''},
+    {checkedAt:'2050-01-01'},{sourceUrls:[]},{sourceUrls:['javascript:bad']}]) {
+    profile.salaryEstimate={...estimate,...patch};
+    assert.throws(()=>validateCareers(fixture),/salary estimate/);
+  }
+  delete profile.salaryEstimate;
+  assert.equal(validateCareers(fixture),fixture);
 });

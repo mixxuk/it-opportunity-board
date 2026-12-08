@@ -28,6 +28,15 @@ export function validateCareers(data) {
     }
     if (c.profile?.salaryChecked !== undefined &&
         (!isDate(c.profile.salaryChecked) || c.profile.salaryChecked > data.lastResearchDate)) fail('salary check date');
+    const estimate=c.profile?.salaryEstimate;
+    if (estimate!==undefined) {
+      if (!estimate || !Number.isSafeInteger(estimate.low) || !Number.isSafeInteger(estimate.high) ||
+          estimate.low<=0 || estimate.high<estimate.low) fail('salary estimate range');
+      if (![estimate.scope,estimate.confidence,estimate.basis].every(text=>typeof text==='string' && text.trim()) ||
+          !isDate(estimate.checkedAt) || estimate.checkedAt>data.lastResearchDate) fail('salary estimate context');
+      if (!Array.isArray(estimate.sourceUrls) || !estimate.sourceUrls.length ||
+          !estimate.sourceUrls.every(url=>safeLink(url))) fail('salary estimate sources');
+    }
     if(c.deadlineSort!==undefined){
       const s=c.deadlineSort;
       if(!s||typeof s.source!=='string'||!Array.isArray(s.dates)||!s.dates.length||!s.dates.every(isDate)||new Set(s.dates).size!==s.dates.length)fail('deadline sort dates');
@@ -62,7 +71,11 @@ export function validateCareers(data) {
   if(!data.runs.some(r=>r.date===data.lastResearchDate))fail('latest run missing');
   if(data.automation){
     const a=data.automation;
-    if(typeof a.enabled!=='boolean'||a.intervalDays!==7||a.timeZone!=='Asia/Seoul'||!Number.isFinite(Date.parse(a.anchorAt)))fail('automation');
+    const validWeek = a.weekdays === undefined ? a.intervalDays === 7 :
+      Array.isArray(a.weekdays) && a.weekdays.length > 0 &&
+      a.weekdays.every(day => Number.isInteger(day) && day >= 1 && day <= 7) &&
+      new Set(a.weekdays).size === a.weekdays.length;
+    if(typeof a.enabled!=='boolean'||!validWeek||a.timeZone!=='Asia/Seoul'||!Number.isFinite(Date.parse(a.anchorAt)))fail('automation');
   }
   if(JSON.stringify(data).includes('\ufffd'))fail('encoding');
   return data;
@@ -72,6 +85,27 @@ export const regionGroups = {
   '대구권': ['대구', '경산', '영천', '칠곡', '구미', '청도'],
 };
 export const careerToday=(now=Date.now())=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Seoul'}).format(now);
+export function careerScheduleStatus(automation, updatedAt, now=Date.now()) {
+  if (!automation?.enabled) return {next:null, overdue:false, daysLabel:''};
+  const dayMs = 86400000, weekMs = 7 * dayMs;
+  const anchor = Date.parse(automation.anchorAt);
+  const anchorDay = new Date(careerToday(anchor) + 'T00:00:00Z').getUTCDay() || 7;
+  const days = [...(automation.weekdays ?? [anchorDay])].sort((a,b) => a-b);
+  const names = ['월','화','수','목','금','토','일'];
+  const daysLabel = days.map(day => names[day-1]).join('·') + '요일';
+  let next = Infinity, due = -Infinity;
+  for (const day of days) {
+    const first = anchor + ((day - anchorDay + 7) % 7) * dayMs;
+    if (now < first) {
+      next = Math.min(next, first);
+      continue;
+    }
+    const latest = first + Math.floor((now - first) / weekMs) * weekMs;
+    due = Math.max(due, latest);
+    next = Math.min(next, now === anchor && latest === anchor ? anchor : latest + weekMs);
+  }
+  return {next:new Date(next), overdue:now - due > dayMs && Date.parse(updatedAt) < due, daysLabel};
+}
 const fullDate=String.raw`\b\d{4}[-./]\d{1,2}[-./]\d{1,2}(?!\d)`;
 const shortDate=String.raw`(?:\d{4}[-./])?\d{1,2}[-./]\d{1,2}(?!\d)`;
 const time=String.raw`(?:\s+\d{1,2}:\d{2})?`;
