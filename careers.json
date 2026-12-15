@@ -9957,10 +9957,6 @@
         {
           "label": "사람인 마감 공고",
           "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55706416"
-        },
-        {
-          "label": "회사 홈페이지",
-          "url": "http://www.ydns.co.kr"
         }
       ],
       "profile": {
@@ -10315,10 +10311,6 @@
         {
           "label": "사람인 마감 공고",
           "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55132451"
-        },
-        {
-          "label": "회사 홈페이지",
-          "url": "http://www.direa.co.kr"
         }
       ],
       "profile": {
@@ -15458,7 +15450,7 @@
       "date": "2026-12-15",
       "id": "2026-12-15-jeonneung-new-mma",
       "companyId": "jeonneung",
-      "type": "새 공고",
+      "type": "추가",
       "title": "보충역 신입 개발자 병역일터 재공고",
       "before": "원티드 상시 경로만 확인 · 병역일터 직전 공고 11/30 종료",
       "after": "2027-01-31 마감 · 신입 3명 이상 · 연 3,400~3,600만원 · 대학 휴학 이상",
@@ -15470,7 +15462,7 @@
       "date": "2026-12-15",
       "id": "2026-12-15-gamespring-deadline",
       "companyId": "gamespring",
-      "type": "마감 변경",
+      "type": "변경",
       "title": "게임 AI 보충역 공고 마감 연장",
       "before": "2026-12-16",
       "after": "2026-12-30",
@@ -15482,7 +15474,7 @@
       "date": "2026-12-15",
       "id": "2026-12-15-opengallery-repost",
       "companyId": "opengallery",
-      "type": "재공고",
+      "type": "추가",
       "title": "AX 개발자 산업기능요원 재공고",
       "before": "12/07 경로 종료·현재 상태 미확인",
       "after": "2026-12-16 14:00까지 접수 중",
@@ -15494,7 +15486,7 @@
       "date": "2026-12-15",
       "id": "2026-12-15-fetching-verified",
       "companyId": "fetching",
-      "type": "모집 확인",
+      "type": "재확인",
       "title": "주니어 보충역 백엔드 접수 상태 확인",
       "before": "공식 상세 JS 본문 미수집으로 접수 상태 일부 미검증",
       "after": "랠릿 지원 버튼·채용 시 마감·신입/경력무관 확인",
@@ -15506,7 +15498,7 @@
       "date": "2026-12-15",
       "id": "2026-12-15-nudge-verified",
       "companyId": "nudge",
-      "type": "모집 확인",
+      "type": "재확인",
       "title": "킬로 백엔드 모집 기한 확정",
       "before": "기업 직접 접수 여부·마감일 일부 미확인",
       "after": "2027-01-02 마감 · 경력·학력 제한 없음 · 산업기능요원 포함",
