@@ -122,6 +122,28 @@ test('invalid remote data falls back to validated local history and never change
   assert.equal(result.fallback,true);assert.equal(result.data.updatedAt,data.updatedAt);assert.equal(result.data.lastResearchDate,data.lastResearchDate);
   await assert.rejects(loadCareers({fetcher:async()=>{throw Error('offline');}}));
 });
+test('HTTP company links and known event aliases do not block the board',async()=>{
+  const fixture=structuredClone(data);
+  const links=fixture.companies[0].links;
+  links.push({label:'회사 홈페이지',url:'http://example.com'});
+  const aliases=['새 공고','재공고','마감 변경','모집 확인'];
+  aliases.forEach((type,i)=>{fixture.events[i].type=type;});
+  const fetcher=async()=>({ok:true,json:async()=>fixture});
+  assert.throws(()=>validateCareers(fixture),/company links/);
+  const result=await loadCareers({fetcher});
+  assert.equal(result.fallback,false);
+  assert.equal(result.data.companies.length,data.companies.length);
+  assert.deepEqual(result.data.companies[0].links,data.companies[0].links);
+  assert.equal(result.data.events.length,data.events.length);
+  assert.deepEqual(result.data.events.slice(0,4).map(e=>e.type),['추가','추가','변경','재확인']);
+  links.pop();
+  assert.throws(()=>validateCareers(fixture),/event date or type/);
+  links.push({label:'unsafe',url:'javascript:alert(1)'});
+  await assert.rejects(loadCareers({fetcher}),/company links/);
+  links.pop();
+  fixture.events[0].type='unknown';
+  await assert.rejects(loadCareers({fetcher}),/event date or type/);
+});
 test('fresh source is loaded independently of event data',async()=>{
   const calls=[];const result=await loadCareers({now:0,fetcher:async url=>{calls.push(url);return {ok:true,json:async()=>data};}});
   assert.equal(result.fallback,false);assert.equal(calls.length,1);assert(calls[0].endsWith('/careers.json?t=0'));

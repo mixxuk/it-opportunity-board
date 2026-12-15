@@ -247,6 +247,21 @@ export function selectCompanies(data,{view='all',query='',status='',region='',st
   }
   return companies.sort(sort==='name'?byName:sort==='checked'?byChecked:byPriority);
 }
+// Tolerate known feed variations at read time only. Publishing checks stay strict.
+const eventAliases = new Map([
+  ['새 공고','추가'], ['재공고','추가'], ['마감 변경','변경'], ['모집 확인','재확인']
+]);
+function readCareerFeed(data) {
+  if (!Array.isArray(data?.companies) || !Array.isArray(data.events)) return validateCareers(data);
+  const companies = data.companies.map(company => {
+    if (!Array.isArray(company?.links)) return company;
+    const links = company.links.filter(link => !/^http:\/\//i.test(link?.url));
+    return links.length === company.links.length ? company : {...company,links};
+  });
+  const events = data.events.map(event => eventAliases.has(event?.type)
+    ? {...event,type:eventAliases.get(event.type)} : event);
+  return validateCareers({...data,companies,events});
+}
 export async function loadCareers({fetcher=fetch,now=Date.now()}={}) {
   const paths=['https://raw.githubusercontent.com/mixxuk/it-opportunity-board/main/careers.json?t='+Math.floor(now/60000),'./careers.json'];
   let error;
@@ -254,7 +269,7 @@ export async function loadCareers({fetcher=fetch,now=Date.now()}={}) {
     try{
       const response=await fetcher(paths[i],{cache:'no-store',signal:AbortSignal.timeout(12000)});
       if(!response.ok)throw Error('HTTP '+response.status);
-      return {data:validateCareers(await response.json()),fallback:i>0};
+      return {data:readCareerFeed(await response.json()),fallback:i>0};
     }catch(e){error=e;}
   }
   throw error;
